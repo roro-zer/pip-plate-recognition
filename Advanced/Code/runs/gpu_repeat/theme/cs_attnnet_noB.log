@@ -1,9 +1,9 @@
 device: cuda
 
 === cs_attnnet_noB | fold 0 | train 990 / test 96 ===
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+<project>\Advanced\Code\train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
   rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+<project>\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   scaler.step(opt); scaler.update(); sched.step()
     epoch   1/12  loss 3.9188
     epoch   2/12  loss 2.8970
@@ -23,7 +23,7 @@ C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate
 | cs_attnnet_noB | 1 | 990 | 96.0 ± 0.0 | 13.5 ± 0.0 | 2.2 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 29.5 ± 0.0 | 39.1 ± 0.0 |
 
 === cs_attnnet_noB | fold 1 | train 1031 / test 81 ===
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+<project>\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   scaler.step(opt); scaler.update(); sched.step()
     epoch   1/12  loss 3.9982
     epoch   2/12  loss 2.7518
@@ -43,7 +43,7 @@ C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate
 | cs_attnnet_noB | 2 | 990 | 88.5 ± 7.5 | 9.9 ± 3.7 | 1.6 ± 0.6 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 29.1 ± 0.3 | 39.1 ± 0.0 |
 
 === cs_attnnet_noB | fold 2 | train 1047 / test 79 ===
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+<project>\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   scaler.step(opt); scaler.update(); sched.step()
     epoch   1/12  loss 4.0555
     epoch   2/12  loss 2.8905
@@ -63,7 +63,7 @@ C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate
 | cs_attnnet_noB | 3 | 990 | 85.3 ± 7.6 | 9.5 ± 3.0 | 1.6 ± 0.5 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 28.9 ± 0.4 | 39.1 ± 0.0 |
 
 === cs_attnnet_noB | fold 3 | train 1007 / test 87 ===
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+<project>\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   scaler.step(opt); scaler.update(); sched.step()
     epoch   1/12  loss 4.1341
     epoch   2/12  loss 2.8956

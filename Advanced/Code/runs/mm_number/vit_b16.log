@@ -1,6 +1,6 @@
 
 === vit_b16 | number split 0 | train 1550 Kaggle + 510 MM / test 128 MM ===
-C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_mmhallu.py:89: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+<project>\Advanced\Code\train_mmhallu.py:89: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   scaler.step(opt); scaler.update(); sched.step()
     epoch 1/12 loss 2.8604
     epoch 3/12 loss 1.1532
