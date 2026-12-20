@@ -1,0 +1,61 @@
+\section{Method}
+\label{sec:method}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig/architecture.pdf}
+\caption{\textbf{CS-AttnNet.} A plate is white-balanced and turned into two aligned inputs: Stream~A (chromatic opponent residuals, 3 channels) and Stream~B (edge density at 3 scales and circular-Hough dot maps, 6 channels). Each stream is encoded by a residual CNN of stride 16. Two fusion blocks exchange information through guided cross-attention: A$\to$B attention is gated by the chromatic confidence map $c_A$, B$\to$A attention by the spatial reliability map $s_B$, and both carry a learnable Gaussian locality prior. A learnable-query attention pool feeds a 37-way character head (0--9, A--Z, Null) and an auxiliary plate-type head.}
+\label{fig:arch}
+\end{figure*}
+
+\subsection{Pre-processing}
+Every plate is white-balanced with a von Kries scaling that maps the paper background (median of the four image corners) to white, which removes global illuminant casts and brightness changes.
+A plate mask $M$ is obtained by thresholding the colour distance to the background, keeping the largest component and filling holes.
+The image is then resized to $S\times S$ ($S=112$ in all experiments).
+
+\subsection{Stream A: chromatic opponency}
+Let $(L^*, a^*, b^*)$ be the CIELAB coordinates~\cite{fairchild2013color}. $L^*$ is \emph{discarded}: on an isoluminant plate it only carries the adversarial lightness jitter.
+To make the representation independent of the plate palette (which changes between plate themes and between normal and CVD viewing), we express chroma as robust residuals with respect to the plate itself:
+\begin{equation}
+\Delta a^* = \tfrac{1}{\kappa}\,\mathrm{clip}\!\left(\frac{a^* - \operatorname{med}_M a^*}{1.4826\,\mathrm{MAD}_M(a^*)}, -\kappa, \kappa\right),
+\end{equation}
+and likewise for $\Delta b^*$, with $\kappa = 3$. The third channel is the wrapped hue residual $\Delta H = \angle e^{i(h - \bar h)}/\pi$, where $h=\operatorname{atan2}(b^*,a^*)$ and $\bar h$ is the chroma-weighted circular mean hue of the plate; it is damped by $\min(1, C^*/10)$ because the hue of near-grey pixels is meaningless. All channels lie in $[-1,1]$ and are zero outside $M$.
+
+\subsection{Stream B: spatial topology}
+Stream B describes the dot lattice, independently of which dots belong to the figure.
+Canny edges~\cite{canny1986} are computed on each CIELAB channel and OR-ed; their local density is measured with box filters at three scales (7, 15, 31 px at $S=224$, scaled with $S$).
+Circles are detected with the circular Hough transform~\cite{duda1972hough} on the full-resolution plate and rasterised into three smooth maps: dot-centre density, local mean radius and local radius standard deviation (Gaussian-weighted).
+Using dense maps rather than raw detections makes Stream B tolerant to missed or duplicated circles.
+
+\subsection{Encoders}
+Each stream has its own residual CNN (stem $3{\times}3$/2 followed by residual blocks of widths 32, 64, 96, 128, total stride 16), giving two $h\times w$ grids of $D=128$-dimensional tokens ($7\times7$ at $S=112$).
+A shared learned 2-D positional embedding is added to both token sets $T_A, T_B \in \mathbb{R}^{N\times D}$.
+Two light heads ($1\times1$ conv, GELU, $1\times1$ conv, sigmoid) predict per-token maps from the encoder features: a \emph{chromatic confidence} $c_A \in (0,1)^N$ from Stream~A and a \emph{spatial reliability} $s_B \in (0,1)^N$ from Stream~B.
+
+\subsection{Guided cross-attention fusion}
+Standard cross-attention lets queries of one stream pool values of the other with weights $\operatorname{softmax}_j(q_i^\top k_j/\sqrt{d})$.
+We add two biases to the logits of head $\eta$:
+\begin{equation}
+\ell^{(\eta)}_{ij} = \frac{q_i^\top k_j}{\sqrt{d_\eta}} + \beta_\eta \log g_j - \frac{\lVert p_i - p_j \rVert^2}{2\sigma_\eta^2},
+\label{eq:guided}
+\end{equation}
+where $p_i$ is the grid position of token $i$.
+\emph{Guidance} $g_j$ is a per-key gate: in the A$\to$B direction (chromatic queries, spatial keys) $g = c_A$, so spatial evidence is pooled mainly where the chromatic stream is confident that a figure dot lies; in the B$\to$A direction $g = s_B$, so chromatic evidence is pooled where the dot lattice is regular and reliable.
+Because $\log g_j$ enters additively, a gate of $g_j\!\to\!0$ removes a key, while $\beta_\eta\geq0$ (learned, initialised at 1) lets each head decide how much guidance to use.
+The \emph{locality prior} has one learnable width $\sigma_\eta$ per head, initialised log-uniformly between 2 and 40 tokens, so that some heads aggregate neighbouring dots and others the whole plate.
+A fusion block applies pre-norm guided cross-attention in both directions in parallel, followed by a feed-forward layer on each stream; we stack two blocks.
+
+\subsection{Pooling and heads}
+The fused token sets are concatenated and projected back to $D$ dimensions; a single learnable query attends over the $N$ tokens~\cite{lee2019set} to produce the plate embedding $z$.
+The character head predicts 37 classes: digits 0--9, letters A--Z and \emph{Null} (no visible figure, as on transformation and vanishing plates).
+An auxiliary head predicts the plate type, which acts as a multi-task regulariser~\cite{caruana1997multitask}.
+The loss is
+\begin{equation}
+\mathcal{L} = \mathrm{CE}_{w}(y, \hat y) + \lambda\, \mathrm{CE}(t, \hat t),
+\end{equation}
+with label smoothing 0.05~\cite{szegedy2016rethinking}, a class weight $w_{\text{Null}} = 2$ (a false alarm on a Null plate is the costliest clinical error) and $\lambda = 0.3$.
+The model has 2.19\,M parameters, $10\times$ fewer than ResNet-50 and $39\times$ fewer than ViT-B/16.
+
+\subsection{Null plates and the rendering shortcut}
+Real plate collections contain few or no figure-free plates. We synthesise them from real plates: all dots are detected, their colours are randomly permuted and the plate is redrawn. Palette, dot geometry and colour statistics are unchanged; only the spatial arrangement that encodes the figure is destroyed.
+A network can, however, learn ``redrawn $\Rightarrow$ Null'' from rendering artefacts. We therefore also add, for every Null plate, a \emph{redrawn control}: the same plate redrawn with colours in place, which keeps its true digit. Both kinds of synthetic plates are always in the same fold as their source.

@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.aux
+*.log
+!Advanced/Code/runs/**/*.log
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.out
+*.synctex.gz

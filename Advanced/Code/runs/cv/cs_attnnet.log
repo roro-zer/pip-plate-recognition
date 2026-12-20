@@ -1,0 +1,93 @@
+device: cpu
+
+=== cs_attnnet | fold 0 | train 1352 / test 348 ===
+/home/user/Maison-Delite/Group17/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/12  loss 2.7552
+    epoch   2/12  loss 2.3020
+    epoch   3/12  loss 2.1911
+    epoch   4/12  loss 2.0339
+    epoch   5/12  loss 1.7754
+    epoch   6/12  loss 1.4952
+    epoch   7/12  loss 1.1943
+    epoch   8/12  loss 0.8512
+    epoch   9/12  loss 0.6555
+    epoch  10/12  loss 0.5407
+    epoch  11/12  loss 0.4951
+    epoch  12/12  loss 0.4772
+    {'model': 'cs_attnnet', 'fold': 0, 'n_train': 1352, 'n_test': 348, 'acc': 0.9828, 'macro_f1': 0.9835, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 180.9, 'acc_clean_raw': 0.98, 'acc_illuminant': 0.87, 'dacc_illuminant': -0.11, 'acc_noise': 0.98, 'dacc_noise': 0.0, 'acc_jpeg': 0.98, 'dacc_jpeg': 0.0, 'acc_downsample': 0.98, 'dacc_downsample': 0.0, 'latency_ms': 21.1918}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 1 | 1,352 | 348.0 ± 0.0 | 98.3 ± 0.0 | 98.4 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 180.9 ± 0.0 | 98.0 ± 0.0 | 87.0 ± 0.0 | -11.0 ± 0.0 | 98.0 ± 0.0 | 0.0 ± 0.0 | 98.0 ± 0.0 | 0.0 ± 0.0 | 98.0 ± 0.0 | 0.0 ± 0.0 | 21.2 ± 0.0 |
+
+=== cs_attnnet | fold 1 | train 1354 / test 346 ===
+    epoch   1/12  loss 2.6753
+    epoch   2/12  loss 2.2052
+    epoch   3/12  loss 1.9480
+    epoch   4/12  loss 1.5906
+    epoch   5/12  loss 1.2446
+    epoch   6/12  loss 0.8206
+    epoch   7/12  loss 0.6215
+    epoch   8/12  loss 0.5023
+    epoch   9/12  loss 0.4419
+    epoch  10/12  loss 0.4206
+    epoch  11/12  loss 0.4105
+    epoch  12/12  loss 0.4036
+    {'model': 'cs_attnnet', 'fold': 1, 'n_train': 1354, 'n_test': 346, 'acc': 0.9884, 'macro_f1': 0.988, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 131.1, 'acc_clean_raw': 0.99, 'acc_illuminant': 0.87, 'dacc_illuminant': -0.12, 'acc_noise': 0.99, 'dacc_noise': 0.0, 'acc_jpeg': 0.97, 'dacc_jpeg': -0.02, 'acc_downsample': 0.99, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 2 | 1,352 | 347.0 ± 1.0 | 98.6 ± 0.3 | 98.6 ± 0.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 156.0 ± 24.9 | 98.5 ± 0.5 | 87.0 ± 0.0 | -11.5 ± 0.5 | 98.5 ± 0.5 | 0.0 ± 0.0 | 97.5 ± 0.5 | -1.0 ± 1.0 | 98.5 ± 0.5 | 0.0 ± 0.0 | 21.2 ± 0.0 |
+
+=== cs_attnnet | fold 2 | train 1384 / test 316 ===
+    epoch   1/12  loss 2.7159
+    epoch   2/12  loss 2.2131
+    epoch   3/12  loss 2.0556
+    epoch   4/12  loss 1.8035
+    epoch   5/12  loss 1.4851
+    epoch   6/12  loss 1.1860
+    epoch   7/12  loss 0.8535
+    epoch   8/12  loss 0.5964
+    epoch   9/12  loss 0.5136
+    epoch  10/12  loss 0.4536
+    epoch  11/12  loss 0.4262
+    epoch  12/12  loss 0.4171
+    {'model': 'cs_attnnet', 'fold': 2, 'n_train': 1384, 'n_test': 316, 'acc': 0.9873, 'macro_f1': 0.9879, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 135.2, 'acc_clean_raw': 0.99, 'acc_illuminant': 0.86, 'dacc_illuminant': -0.13, 'acc_noise': 0.98, 'dacc_noise': -0.01, 'acc_jpeg': 0.97, 'dacc_jpeg': -0.02, 'acc_downsample': 0.99, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 3 | 1,352 | 336.7 ± 14.6 | 98.6 ± 0.2 | 98.6 ± 0.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 149.1 ± 22.6 | 98.7 ± 0.5 | 86.7 ± 0.5 | -12.0 ± 0.8 | 98.3 ± 0.5 | -0.3 ± 0.5 | 97.3 ± 0.5 | -1.3 ± 0.9 | 98.7 ± 0.5 | 0.0 ± 0.0 | 21.2 ± 0.0 |
+
+=== cs_attnnet | fold 3 | train 1342 / test 358 ===
+    epoch   1/12  loss 2.7643
+    epoch   2/12  loss 2.2636
+    epoch   3/12  loss 1.9006
+    epoch   4/12  loss 1.6382
+    epoch   5/12  loss 1.1836
+    epoch   6/12  loss 0.8038
+    epoch   7/12  loss 0.5755
+    epoch   8/12  loss 0.4781
+    epoch   9/12  loss 0.4246
+    epoch  10/12  loss 0.4089
+    epoch  11/12  loss 0.3979
+    epoch  12/12  loss 0.3931
+    {'model': 'cs_attnnet', 'fold': 3, 'n_train': 1342, 'n_test': 358, 'acc': 0.9525, 'macro_f1': 0.9567, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 127.0, 'acc_clean_raw': 0.96, 'acc_illuminant': 0.89, 'dacc_illuminant': -0.07, 'acc_noise': 0.96, 'dacc_noise': 0.0, 'acc_jpeg': 0.97, 'dacc_jpeg': 0.01, 'acc_downsample': 0.96, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 4 | 1,352 | 342.0 ± 15.7 | 97.8 ± 1.5 | 97.9 ± 1.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 143.6 ± 21.8 | 98.0 ± 1.2 | 87.2 ± 1.1 | -10.7 ± 2.3 | 97.8 ± 1.1 | -0.3 ± 0.4 | 97.2 ± 0.4 | -0.8 ± 1.3 | 98.0 ± 1.2 | 0.0 ± 0.0 | 21.2 ± 0.0 |
+
+=== cs_attnnet | fold 4 | train 1368 / test 332 ===
+    epoch   1/12  loss 2.8225
+    epoch   2/12  loss 2.2199
+    epoch   3/12  loss 1.9858
+    epoch   4/12  loss 1.6328
+    epoch   5/12  loss 1.2189
+    epoch   6/12  loss 0.7722
+    epoch   7/12  loss 0.6177
+    epoch   8/12  loss 0.5092
+    epoch   9/12  loss 0.4743
+    epoch  10/12  loss 0.4347
+    epoch  11/12  loss 0.4206
+    epoch  12/12  loss 0.4152
+    {'model': 'cs_attnnet', 'fold': 4, 'n_train': 1368, 'n_test': 332, 'acc': 0.991, 'macro_f1': 0.9913, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 130.6, 'acc_clean_raw': 0.98, 'acc_illuminant': 0.91, 'dacc_illuminant': -0.07, 'acc_noise': 0.99, 'dacc_noise': 0.01, 'acc_jpeg': 0.98, 'dacc_jpeg': 0.0, 'acc_downsample': 0.98, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 5 | 1,352 | 340.0 ± 14.6 | 98.0 ± 1.4 | 98.1 ± 1.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 141.0 ± 20.1 | 98.0 ± 1.1 | 88.0 ± 1.8 | -10.0 ± 2.5 | 98.0 ± 1.1 | 0.0 ± 0.6 | 97.4 ± 0.5 | -0.6 ± 1.2 | 98.0 ± 1.1 | 0.0 ± 0.0 | 21.2 ± 0.0 |

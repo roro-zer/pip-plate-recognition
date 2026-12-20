@@ -1,0 +1,3 @@
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 5 | 1,352 | 340.0 ± 14.6 | 98.0 ± 1.4 | 98.1 ± 1.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 141.0 ± 20.1 | 98.0 ± 1.1 | 88.0 ± 1.8 | -10.0 ± 2.5 | 98.0 ± 1.1 | 0.0 ± 0.6 | 97.4 ± 0.5 | -0.6 ± 1.2 | 98.0 ± 1.1 | 0.0 ± 0.0 | 21.2 ± 0.0 |

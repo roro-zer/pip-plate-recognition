@@ -1,0 +1,19 @@
+\section{Introduction}
+\label{sec:intro}
+
+Pseudoisochromatic plates (PIPs) such as the Ishihara test~\cite{ishihara1917} are the most widely used screening instrument for colour vision deficiency (CVD)~\cite{birch1997ishihara}.
+A plate is a disc filled with hundreds of coloured dots of random size; a numeral is encoded only by the \emph{hue} of a subset of the dots, while dot lightness is randomised so that figure and background are close to \emph{isoluminant}.
+This design is exactly what makes the plates hard for machines: the glyph has no luminance edges, no continuous strokes and no texture boundary.
+Commercial OCR engines~\cite{smith2007tesseract,baek2019craft}, which assume dark continuous strokes on a uniform background, essentially never read a plate (2.9\% top-1 on our data, \cref{sec:exp}).
+
+Automatic plate reading is useful in its own right (self-administered screening on phones, quality control of printed or displayed plates, generation of new plates with a guaranteed answer) and as a controlled probe of what a vision model attends to: a network that solves the task must group distant dots by chromatic similarity while ignoring a deliberately adversarial luminance channel.
+
+Generic image classifiers can in principle learn this grouping from RGB, but ImageNet-style backbones~\cite{he2016resnet,dosovitskiy2021vit} are known to be biased towards local texture~\cite{geirhos2019texture}, which on a PIP is pure noise.
+We therefore ask whether \emph{explicit} inductive biases---a luminance-free chromatic representation and an explicit description of the dot lattice---help, and when.
+
+\paragraph{Contributions.}
+\begin{itemize}
+\item We propose \textbf{CS-AttnNet}, a dual-stream network whose chromatic stream sees only palette-normalised opponent residuals $(\Delta a^*, \Delta b^*, \Delta H)$ and whose spatial stream sees multi-scale edge-density and circular-Hough dot maps. The streams are fused by a new \emph{guided} bidirectional cross-attention in which each direction is gated by a confidence map predicted by the other stream and biased by a learnable Gaussian locality prior (\cref{sec:method}).
+\item We add a \emph{Null} class (plate without a figure) built by colour-permuting real plates, together with \emph{redrawn controls} that remove a rendering shortcut, and an auxiliary plate-type head.
+\item We compare CS-AttnNet with a from-scratch ResNet-50~\cite{he2016resnet} and an ImageNet-pretrained ViT-B/16~\cite{dosovitskiy2021vit} under four protocols---font-grouped 5-fold cross-validation, an unseen-colour-theme split, a 10\% low-data regime and four image corruptions---and ablate each stream.
+\end{itemize}

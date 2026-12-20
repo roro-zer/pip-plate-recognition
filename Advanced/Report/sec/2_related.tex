@@ -1,0 +1,17 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Colour vision tests.}
+The Ishihara plates~\cite{ishihara1917} hide numerals in isoluminant dot patterns; their screening efficiency is well documented~\cite{birch1997ishihara}.
+Physiological CVD simulation~\cite{machado2009cvd} makes it possible to render how a plate appears to protan, deutan or tritan observers, and recent benchmarks use such plates to probe vision--language models~\cite{colorblindnesseval}.
+Public plate collections include clinical scans~\cite{krzywinski_ishihara} and procedurally generated cards~\cite{kaggle_ishihara}.
+
+\paragraph{OCR and classical pipelines.}
+Tesseract~\cite{smith2007tesseract} and CRAFT-based detectors~\cite{baek2019craft} need stroke-like glyphs.
+A classical alternative (our companion traditional report) first clusters dots in CIELAB chroma~\cite{fairchild2013color}, reconstructs strokes with Delaunay triangulation and morphology, and then calls OCR; it works but is brittle to hand-tuned thresholds.
+
+\paragraph{Multi-stream networks and cross-attention.}
+Two-stream architectures process complementary modalities separately before fusion~\cite{simonyan2014twostream}.
+Cross-attention~\cite{vaswani2017attention} is a standard fusion operator, \eg between scales in CrossViT~\cite{chen2021crossvit}.
+Additive biases on attention logits encode locality or distance~\cite{liu2021swin,press2022alibi}; learnable-query pooling follows Set Transformer~\cite{lee2019set}.
+Our fusion combines these ingredients in a form specific to PIPs: the bias is a \emph{content-dependent} confidence map produced by the other stream.
