@@ -5,3 +5,71 @@ device: cpu
   rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
     epoch   1/12  loss 2.8357
     epoch   2/12  loss 2.3235
+    epoch   3/12  loss 2.0679
+    epoch   4/12  loss 1.8599
+    epoch   5/12  loss 1.6736
+    epoch   6/12  loss 1.5034
+    epoch   7/12  loss 1.2135
+    epoch   8/12  loss 0.9090
+    epoch   9/12  loss 0.7099
+    epoch  10/12  loss 0.5725
+    epoch  11/12  loss 0.5239
+    epoch  12/12  loss 0.5009
+    {'model': 'cs_attnnet_noB', 'fold': 0, 'n_train': 990, 'n_test': 96, 'acc': 0.8646, 'macro_f1': 0.8629, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 100.0, 'latency_ms': 22.6102}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noB | 1 | 990 | 96.0 ± 0.0 | 86.5 ± 0.0 | 86.3 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 100.0 ± 0.0 | 22.6 ± 0.0 |
+
+=== cs_attnnet_noB | fold 1 | train 1031 / test 81 ===
+    epoch   1/12  loss 2.6957
+    epoch   2/12  loss 2.1567
+    epoch   3/12  loss 1.8170
+    epoch   4/12  loss 1.4906
+    epoch   5/12  loss 1.1917
+    epoch   6/12  loss 0.9174
+    epoch   7/12  loss 0.7223
+    epoch   8/12  loss 0.5639
+    epoch   9/12  loss 0.5101
+    epoch  10/12  loss 0.4700
+    epoch  11/12  loss 0.4466
+    epoch  12/12  loss 0.4470
+    {'model': 'cs_attnnet_noB', 'fold': 1, 'n_train': 1031, 'n_test': 81, 'acc': 0.9753, 'macro_f1': 0.977, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 107.7}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noB | 2 | 990 | 88.5 ± 7.5 | 92.0 ± 5.5 | 92.0 ± 5.7 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 103.8 ± 3.9 | 22.6 ± 0.0 |
+
+=== cs_attnnet_noB | fold 2 | train 1047 / test 79 ===
+    epoch   1/12  loss 2.7689
+    epoch   2/12  loss 2.1136
+    epoch   3/12  loss 1.7816
+    epoch   4/12  loss 1.5428
+    epoch   5/12  loss 1.2484
+    epoch   6/12  loss 0.8957
+    epoch   7/12  loss 0.6821
+    epoch   8/12  loss 0.5053
+    epoch   9/12  loss 0.4610
+    epoch  10/12  loss 0.4308
+    epoch  11/12  loss 0.4195
+    epoch  12/12  loss 0.4151
+    {'model': 'cs_attnnet_noB', 'fold': 2, 'n_train': 1047, 'n_test': 79, 'acc': 0.8861, 'macro_f1': 0.8887, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 2190442, 'train_s': 106.9}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noB | 3 | 990 | 85.3 ± 7.6 | 90.9 ± 4.8 | 91.0 ± 4.9 | 0.0 ± 0.0 | 0.0 ± 0.0 | 2,190,442 | 104.9 ± 3.5 | 22.6 ± 0.0 |
+
+=== cs_attnnet_noB | fold 3 | train 1007 / test 87 ===
+    epoch   1/12  loss 2.7873
+    epoch   2/12  loss 2.1098
+    epoch   3/12  loss 1.6610
+    epoch   4/12  loss 1.3140
+    epoch   5/12  loss 0.8902
+    epoch   6/12  loss 0.7117
+    epoch   7/12  loss 0.5684
+    epoch   8/12  loss 0.5026
+    epoch   9/12  loss 0.4307
+    epoch  10/12  loss 0.4133
+    epoch  11/12  loss 0.4020
+    epoch  12/12  loss 0.4031
+    {'model': 'cs_attnnet_noB', 'fold': 3, 'n_train': 1007, 'n_test': 87, 'acc': 0.5057, 'macro_f1': 0.5036, 'null_fa': 0.0, 'null_miss': 0.1852, 'params': 2190442, 'train_s': 102.1}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noB | 4 | 990 | 85.8 ± 6.6 | 80.8 ± 17.9 | 80.8 ± 18.1 | 0.0 ± 0.0 | 4.6 ± 8.0 | 2,190,442 | 104.2 ± 3.2 | 22.6 ± 0.0 |

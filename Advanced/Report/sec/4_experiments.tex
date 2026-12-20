@@ -44,7 +44,7 @@ ResNet-50 (scratch) & 96.3\,$\pm$\,2.4 & 96.4\,$\pm$\,2.2 & 0.0\,$\pm$\,0.0 & 56
 ViT-B/16 (ImageNet) & \textbf{99.1\,$\pm$\,1.0} & \textbf{99.2\,$\pm$\,0.9} & \textbf{0.0\,$\pm$\,0.0} & \textbf{99.2\,$\pm$\,0.9} & \TODO{} & 85.8\,M & 44 \\
 \textbf{CS-AttnNet (ours)} & 98.0\,$\pm$\,1.4 & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & 73.8\,$\pm$\,22.9 & \TODO{} & 2.2\,M & 21 \\
 \quad w/o Stream A (chromatic) & 18.1\,$\pm$\,0.5 & 13.1\,$\pm$\,1.7 & 4.7\,$\pm$\,1.7 & \TODO{} & -- & 2.2\,M & 26 \\
-\quad w/o Stream B (spatial) & 96.3\,$\pm$\,2.9 & 96.4\,$\pm$\,2.9 & 0.0\,$\pm$\,0.0 & \TODO{} & -- & 2.2\,M & 24 \\
+\quad w/o Stream B (spatial) & 96.3\,$\pm$\,2.9 & 96.4\,$\pm$\,2.9 & 0.0\,$\pm$\,0.0 & 80.8\,$\pm$\,17.9 & -- & 2.2\,M & 24 \\
 \bottomrule
 \end{tabular}
 \caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Latency: one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study.}
@@ -68,7 +68,7 @@ An unseen colour theme (P2) is much harder than an unseen font. CS-AttnNet reads
 \subsection{Ablation: what each stream contributes}
 Removing the chromatic stream collapses accuracy from 98.0\,\% to 18.1\,\% (\cref{tab:main}): the dot layout alone barely beats chance (9.1\,\% for 11 classes), because the glyph is encoded only by colour.
 This agrees with a linear probe on the raw inputs (\cref{tab:probe}): the palette-normalised Stream A features are linearly far more informative than raw RGB (67.4 vs.\ 39.0\,\%), whereas Stream B alone carries little (20.7\,\%).
-Removing the spatial stream instead costs only 1.7 points (96.3\,\%) but doubles the fold-to-fold spread ($\pm$2.9 vs.\ $\pm$1.4) and makes the model more fragile: JPEG compression now costs 3.8 points instead of 0.6, and the illuminant shift 11.6 instead of 10.0. Stream B is therefore not where the glyph comes from; it stabilises the reading by telling the attention where dot boundaries are, which matters most when compression smears the colours. \TODO{Confirm with the P2 numbers.}
+Removing the spatial stream instead costs only 1.7 points (96.3\,\%) but doubles the fold-to-fold spread ($\pm$2.9 vs.\ $\pm$1.4) and makes the model more fragile: JPEG compression now costs 3.8 points instead of 0.6, and the illuminant shift 11.6 instead of 10.0. Stream B is therefore not where the glyph comes from; it stabilises the reading by telling the attention where dot boundaries are, which matters most when compression smears the colours. On unseen themes, however, the model \emph{without} Stream B transfers better (80.8 vs.\ 73.8\,\%; 50.6 vs.\ 35.6\,\% on theme 4): Stream B's edge and Hough maps are computed on the grey-level plate, so their statistics follow the luminance contrast of each palette and give the fusion a theme-specific cue that does not carry over. Computing them from the dot geometry alone, independent of the palette, is a natural fix.
 The probe also revealed a shortcut that motivated the redrawn controls: without them, a classifier can label any re-rendered plate as Null from rendering artefacts.
 
 \begin{table}[t]

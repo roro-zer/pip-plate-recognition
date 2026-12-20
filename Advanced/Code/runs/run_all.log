@@ -7,3 +7,4 @@
 === 11:19:45 runs/theme/resnet50 --protocol theme --folds 0 1 2 3 --skip-robustness
 === 11:39:32 runs/theme/vit_b16 --protocol theme --folds 0 1 2 3 --skip-robustness
 === 12:30:40 runs/theme/cs_attnnet_noB --protocol theme --folds 0 1 2 3 --skip-robustness
+=== 12:37:41 runs/theme/cs_attnnet_noA --protocol theme --folds 0 1 2 3 --skip-robustness
