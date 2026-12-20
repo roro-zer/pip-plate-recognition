@@ -4,3 +4,72 @@ device: cpu
 /home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
   rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
     epoch   1/12  loss 2.9983
+    epoch   2/12  loss 2.7034
+    epoch   3/12  loss 2.6283
+    epoch   4/12  loss 2.6023
+    epoch   5/12  loss 2.5433
+    epoch   6/12  loss 2.5250
+    epoch   7/12  loss 2.4499
+    epoch   8/12  loss 2.3844
+    epoch   9/12  loss 2.3698
+    epoch  10/12  loss 2.3452
+    epoch  11/12  loss 2.3238
+    epoch  12/12  loss 2.3116
+    {'model': 'cs_attnnet_noA', 'fold': 0, 'n_train': 990, 'n_test': 96, 'acc': 0.2083, 'macro_f1': 0.0688, 'null_fa': 0.0, 'null_miss': 0.2771, 'params': 2190442, 'train_s': 107.6, 'latency_ms': 23.5575}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 1 | 990 | 96.0 ± 0.0 | 20.8 ± 0.0 | 6.9 ± 0.0 | 0.0 ± 0.0 | 27.7 ± 0.0 | 2,190,442 | 107.6 ± 0.0 | 23.6 ± 0.0 |
+
+=== cs_attnnet_noA | fold 1 | train 1031 / test 81 ===
+    epoch   1/12  loss 2.9399
+    epoch   2/12  loss 2.6715
+    epoch   3/12  loss 2.6132
+    epoch   4/12  loss 2.5642
+    epoch   5/12  loss 2.5199
+    epoch   6/12  loss 2.4982
+    epoch   7/12  loss 2.4554
+    epoch   8/12  loss 2.3933
+    epoch   9/12  loss 2.3918
+    epoch  10/12  loss 2.3255
+    epoch  11/12  loss 2.3052
+    epoch  12/12  loss 2.3229
+    {'model': 'cs_attnnet_noA', 'fold': 1, 'n_train': 1031, 'n_test': 81, 'acc': 0.1358, 'macro_f1': 0.1119, 'null_fa': 0.2, 'null_miss': 0.0263, 'params': 2190442, 'train_s': 117.2}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 2 | 990 | 88.5 ± 7.5 | 17.2 ± 3.6 | 9.0 ± 2.2 | 10.0 ± 10.0 | 15.2 ± 12.5 | 2,190,442 | 112.4 ± 4.8 | 23.6 ± 0.0 |
+
+=== cs_attnnet_noA | fold 2 | train 1047 / test 79 ===
+    epoch   1/12  loss 3.0285
+    epoch   2/12  loss 2.7053
+    epoch   3/12  loss 2.5865
+    epoch   4/12  loss 2.5694
+    epoch   5/12  loss 2.5266
+    epoch   6/12  loss 2.4813
+    epoch   7/12  loss 2.4995
+    epoch   8/12  loss 2.4175
+    epoch   9/12  loss 2.3638
+    epoch  10/12  loss 2.3299
+    epoch  11/12  loss 2.2745
+    epoch  12/12  loss 2.2594
+    {'model': 'cs_attnnet_noA', 'fold': 2, 'n_train': 1047, 'n_test': 79, 'acc': 0.1646, 'macro_f1': 0.1554, 'null_fa': 0.4286, 'null_miss': 0.0, 'params': 2190442, 'train_s': 109.6}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 3 | 990 | 85.3 ± 7.6 | 17.0 ± 3.0 | 11.2 ± 3.5 | 21.0 ± 17.5 | 10.1 ± 12.5 | 2,190,442 | 111.5 ± 4.1 | 23.6 ± 0.0 |
+
+=== cs_attnnet_noA | fold 3 | train 1007 / test 87 ===
+    epoch   1/12  loss 3.0070
+    epoch   2/12  loss 2.5891
+    epoch   3/12  loss 2.4677
+    epoch   4/12  loss 2.4067
+    epoch   5/12  loss 2.3496
+    epoch   6/12  loss 2.3679
+    epoch   7/12  loss 2.3182
+    epoch   8/12  loss 2.2998
+    epoch   9/12  loss 2.2755
+    epoch  10/12  loss 2.2324
+    epoch  11/12  loss 2.2386
+    epoch  12/12  loss 2.1965
+    {'model': 'cs_attnnet_noA', 'fold': 3, 'n_train': 1007, 'n_test': 87, 'acc': 0.1379, 'macro_f1': 0.0577, 'null_fa': 0.0, 'null_miss': 0.4691, 'params': 2190442, 'train_s': 120.5}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 4 | 990 | 85.8 ± 6.6 | 16.2 ± 2.9 | 9.8 ± 3.9 | 15.7 ± 17.7 | 19.3 ± 19.3 | 2,190,442 | 113.7 ± 5.3 | 23.6 ± 0.0 |
