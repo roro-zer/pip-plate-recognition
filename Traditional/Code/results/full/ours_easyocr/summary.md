@@ -1,4 +1,4 @@
-**Overall: 96.3%** (n = 1400) vs raw-Tesseract baseline 0.0%
+**Overall: 96.3%** (n = 1400)
 
 Plates answered NULL (no digit accepted): 1 / 1400
 
@@ -37,4 +37,4 @@ Plates answered NULL (no digit accepted): 1 / 1400
 
 Latency per plate (CPU, 1 core): median 0.68 s, p95 0.86 s
 
-Most common errors (truth -> prediction): 
+Most common errors (truth -> prediction): 4->0 x11, 8->0 x11, 4->6 x7, 7->1 x6, 6->0 x3, 3->9 x2, 6->8 x2, 7->8 x2, 9->0 x2, 1->NULL x1, 3->0 x1, 3->8 x1

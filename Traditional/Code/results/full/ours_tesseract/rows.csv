@@ -950,3 +950,624 @@ file,digit,theme,type,pred,ok,score,ocr_conf,source,base_pred,base_ok,runtime_s
 5_Imprima-Regulartheme_1 type_1.png,5,1,1,5,1,0.75,95.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.81
 5_Imprima-Regulartheme_2 type_2.png,5,2,2,5,1,0.679,86.0,kmeans k=3 cluster {1} | closing x1.8,,0,1.73
 5_Imprima-Regulartheme_3 type_3.png,5,3,3,5,1,0.771,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.77
+5_Imprima-Regulartheme_4 type_3.png,5,4,3,5,1,0.335,96.0,otsu axis 45deg <= | closing x1.8,,0,1.84
+5_K2D-Lighttheme_1 type_1.png,5,1,1,5,1,0.464,91.0,otsu axis 165deg <= | closing x1.3,,0,1.84
+5_K2D-Lighttheme_2 type_2.png,5,2,2,5,1,0.234,54.0,kmeans k=4 cluster {2} | closing x1.3,,0,1.82
+5_K2D-Lighttheme_3 type_3.png,5,3,3,0,0,0.244,32.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.88
+5_K2D-Lighttheme_4 type_3.png,5,4,3,5,1,0.178,93.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.97
+5_LiberationMono-Boldtheme_1 type_1.png,5,1,1,5,1,0.799,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.86
+5_LiberationMono-Boldtheme_2 type_2.png,5,2,2,5,1,0.792,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.86
+5_LiberationMono-Boldtheme_3 type_3.png,5,3,3,5,1,0.789,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.89
+5_LiberationMono-Boldtheme_4 type_3.png,5,4,3,5,1,0.466,96.0,kmeans k=4 cluster {2} | closing x1.3,,0,1.91
+5_LikhanNormaltheme_1 type_1.png,5,1,1,5,1,0.753,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.84
+5_LikhanNormaltheme_2 type_2.png,5,2,2,5,1,0.732,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.73
+5_LikhanNormaltheme_3 type_3.png,5,3,3,5,1,0.743,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.75
+5_LikhanNormaltheme_4 type_3.png,5,4,3,5,1,0.313,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.9
+5_Mate-Regulartheme_1 type_1.png,5,1,1,5,1,0.716,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.75
+5_Mate-Regulartheme_2 type_2.png,5,2,2,5,1,0.677,89.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.1
+5_Mate-Regulartheme_3 type_3.png,5,3,3,5,1,0.55,72.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.72
+5_Mate-Regulartheme_4 type_3.png,5,4,3,5,1,0.299,90.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.94
+5_Phetsarath_OTtheme_1 type_1.png,5,1,1,5,1,0.264,54.0,otsu axis 165deg <= | closing x1.3,,0,2.02
+5_Phetsarath_OTtheme_2 type_2.png,5,2,2,5,1,0.527,96.0,otsu axis 105deg > | closing x1.3,,0,2.19
+5_Phetsarath_OTtheme_3 type_3.png,5,3,3,5,1,0.48,82.0,kmeans k=4 cluster {1} | closing x1.3,,0,2.52
+5_Phetsarath_OTtheme_4 type_3.png,5,4,3,5,1,0.33,92.0,otsu axis 45deg <= | closing x1.3,,0,2.01
+5_PlayfairDisplaySC-Italictheme_1 type_1.png,5,1,1,5,1,0.733,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.86
+5_PlayfairDisplaySC-Italictheme_2 type_2.png,5,2,2,5,1,0.687,95.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.76
+5_PlayfairDisplaySC-Italictheme_3 type_3.png,5,3,3,5,1,0.735,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.73
+5_PlayfairDisplaySC-Italictheme_4 type_3.png,5,4,3,5,1,0.253,96.0,otsu axis 45deg <= | closing x0.9,,0,1.83
+5_PortLligatSlab-Regulartheme_1 type_1.png,5,1,1,5,1,0.362,95.0,otsu axis 0deg (a*) > | closing x1.3,,0,1.89
+5_PortLligatSlab-Regulartheme_2 type_2.png,5,2,2,5,1,0.756,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.85
+5_PortLligatSlab-Regulartheme_3 type_3.png,5,3,3,3,0,0.204,96.0,"otsu PC1(a*,b*) > | closing x0.9",,0,1.92
+5_PortLligatSlab-Regulartheme_4 type_3.png,5,4,3,5,1,0.367,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.87
+5_Ramaraja-Regulartheme_1 type_1.png,5,1,1,5,1,0.781,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.8
+5_Ramaraja-Regulartheme_2 type_2.png,5,2,2,5,1,0.785,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.75
+5_Ramaraja-Regulartheme_3 type_3.png,5,3,3,5,1,0.786,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.78
+5_Ramaraja-Regulartheme_4 type_3.png,5,4,3,5,1,0.36,96.0,otsu axis 45deg <= | closing x0.9,,0,1.91
+5_Spectral-Mediumtheme_1 type_1.png,5,1,1,5,1,0.649,84.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.12
+5_Spectral-Mediumtheme_2 type_2.png,5,2,2,5,1,0.746,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.78
+5_Spectral-Mediumtheme_3 type_3.png,5,3,3,5,1,0.75,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.8
+5_Spectral-Mediumtheme_4 type_3.png,5,4,3,5,1,0.347,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.83
+5_SpectralSC-ExtraBoldItalictheme_1 type_1.png,5,1,1,5,1,0.79,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.92
+5_SpectralSC-ExtraBoldItalictheme_2 type_2.png,5,2,2,3,0,0.473,91.0,otsu axis 105deg > | closing x1.3,,0,1.82
+5_SpectralSC-ExtraBoldItalictheme_3 type_3.png,5,3,3,5,1,0.798,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.82
+5_SpectralSC-ExtraBoldItalictheme_4 type_3.png,5,4,3,5,1,0.411,96.0,otsu axis 45deg <= | closing x1.8,,0,2.01
+5_Tillana-Boldtheme_1 type_1.png,5,1,1,5,1,0.803,95.0,kmeans k=3 cluster {1} | closing x1.8,,0,2.34
+5_Tillana-Boldtheme_2 type_2.png,5,2,2,5,1,0.809,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.08
+5_Tillana-Boldtheme_3 type_3.png,5,3,3,5,1,0.737,87.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.96
+5_Tillana-Boldtheme_4 type_3.png,5,4,3,5,1,0.436,95.0,otsu axis 0deg (a*) <= | closing x1.8,,0,2.02
+5_TitilliumWeb-SemiBoldItalictheme_1 type_1.png,5,1,1,5,1,0.78,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.85
+5_TitilliumWeb-SemiBoldItalictheme_2 type_2.png,5,2,2,5,1,0.78,96.0,otsu axis 45deg <= | closing x0.9,,0,1.79
+5_TitilliumWeb-SemiBoldItalictheme_3 type_3.png,5,3,3,5,1,0.785,96.0,"kmeans k=3 clusters {1,2} | closing x0.9",,0,1.99
+5_TitilliumWeb-SemiBoldItalictheme_4 type_3.png,5,4,3,5,1,0.386,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.05
+5_TlwgTypewriter-Obliquetheme_1 type_1.png,5,1,1,5,1,0.679,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.74
+5_TlwgTypewriter-Obliquetheme_2 type_2.png,5,2,2,5,1,0.707,96.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.79
+5_TlwgTypewriter-Obliquetheme_3 type_3.png,5,3,3,5,1,0.696,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.79
+5_TlwgTypewriter-Obliquetheme_4 type_3.png,5,4,3,5,1,0.286,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.93
+5_TlwgTypisttheme_1 type_1.png,5,1,1,5,1,0.661,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.79
+5_TlwgTypisttheme_2 type_2.png,5,2,2,5,1,0.52,72.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.67
+5_TlwgTypisttheme_3 type_3.png,5,3,3,5,1,0.695,96.0,otsu axis 30deg > | closing x1.3,,0,1.74
+5_TlwgTypisttheme_4 type_3.png,5,4,3,5,1,0.173,74.0,otsu axis 60deg <= | closing x0.9,,0,1.81
+5_Umpush-LightObliquetheme_1 type_1.png,5,1,1,5,1,0.181,96.0,"kmeans k=4 clusters {2,3} | closing x1.3",,0,1.94
+5_Umpush-LightObliquetheme_2 type_2.png,5,2,2,5,1,0.438,88.0,kmeans k=4 cluster {2} | closing x1.8,,0,1.82
+5_Umpush-LightObliquetheme_3 type_3.png,5,3,3,5,1,0.116,96.0,"kmeans k=3 clusters {1,2} | closing x1.3",,0,1.89
+5_Umpush-LightObliquetheme_4 type_3.png,5,4,3,3,0,0.129,68.0,"kmeans k=4 clusters {0,3} | closing x1.8",,0,1.97
+5_Varela-Regulartheme_1 type_1.png,5,1,1,5,1,0.734,92.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.93
+5_Varela-Regulartheme_2 type_2.png,5,2,2,5,1,0.765,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.79
+5_Varela-Regulartheme_3 type_3.png,5,3,3,5,1,0.747,95.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.9
+5_Varela-Regulartheme_4 type_3.png,5,4,3,5,1,0.372,92.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,2.0
+5_VeraMoBItheme_1 type_1.png,5,1,1,5,1,0.811,97.0,kmeans k=3 cluster {2} | closing x1.8,,0,2.0
+5_VeraMoBItheme_2 type_2.png,5,2,2,5,1,0.796,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.93
+5_VeraMoBItheme_3 type_3.png,5,3,3,5,1,0.8,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.91
+5_VeraMoBItheme_4 type_3.png,5,4,3,5,1,0.418,96.0,otsu axis 45deg <= | closing x0.9,,0,1.99
+5_Waree-Obliquetheme_1 type_1.png,5,1,1,5,1,0.77,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.82
+5_Waree-Obliquetheme_2 type_2.png,5,2,2,5,1,0.764,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.8
+5_Waree-Obliquetheme_3 type_3.png,5,3,3,5,1,0.776,97.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.89
+5_Waree-Obliquetheme_4 type_3.png,5,4,3,5,1,0.332,96.0,otsu axis 45deg <= | closing x1.3,,0,1.9
+6_Asap-MediumItalictheme_1 type_1.png,6,1,1,6,1,0.796,97.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.94
+6_Asap-MediumItalictheme_2 type_2.png,6,2,2,6,1,0.784,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.87
+6_Asap-MediumItalictheme_3 type_3.png,6,3,3,6,1,0.793,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.91
+6_Asap-MediumItalictheme_4 type_3.png,6,4,3,6,1,0.386,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.92
+6_AveriaLibre-LightItalictheme_1 type_1.png,6,1,1,6,1,0.751,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.85
+6_AveriaLibre-LightItalictheme_2 type_2.png,6,2,2,6,1,0.767,96.0,otsu axis 120deg > | closing x0.9,,0,1.78
+6_AveriaLibre-LightItalictheme_3 type_3.png,6,3,3,6,1,0.746,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.77
+6_AveriaLibre-LightItalictheme_4 type_3.png,6,4,3,6,1,0.325,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.92
+6_AveriaSerifLibre-Regulartheme_1 type_1.png,6,1,1,6,1,0.784,97.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.98
+6_AveriaSerifLibre-Regulartheme_2 type_2.png,6,2,2,6,1,0.765,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.8
+6_AveriaSerifLibre-Regulartheme_3 type_3.png,6,3,3,6,1,0.787,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.81
+6_AveriaSerifLibre-Regulartheme_4 type_3.png,6,4,3,6,1,0.428,97.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.85
+6_BalooThambi-Regulartheme_1 type_1.png,6,1,1,0,0,0.477,84.0,otsu axis 15deg <= | closing x1.3,,0,1.95
+6_BalooThambi-Regulartheme_2 type_2.png,6,2,2,6,1,0.827,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.77
+6_BalooThambi-Regulartheme_3 type_3.png,6,3,3,6,1,0.83,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.81
+6_BalooThambi-Regulartheme_4 type_3.png,6,4,3,6,1,0.497,96.0,otsu axis 45deg <= | closing x0.9,,0,1.91
+6_Changa-Boldtheme_1 type_1.png,6,1,1,6,1,0.816,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.99
+6_Changa-Boldtheme_2 type_2.png,6,2,2,5,0,0.29,60.0,otsu axis 105deg > | closing x1.3,,0,1.85
+6_Changa-Boldtheme_3 type_3.png,6,3,3,6,1,0.54,95.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.87
+6_Changa-Boldtheme_4 type_3.png,6,4,3,6,1,0.524,95.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.14
+6_ChangaOne-Regulartheme_1 type_1.png,6,1,1,6,1,0.822,94.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.0
+6_ChangaOne-Regulartheme_2 type_2.png,6,2,2,6,1,0.845,96.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.96
+6_ChangaOne-Regulartheme_3 type_3.png,6,3,3,6,1,0.831,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.85
+6_ChangaOne-Regulartheme_4 type_3.png,6,4,3,0,0,0.468,89.0,otsu axis 45deg > | closing x1.8,,0,1.94
+6_Chilanka-Regulartheme_1 type_1.png,6,1,1,6,1,0.744,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.82
+6_Chilanka-Regulartheme_2 type_2.png,6,2,2,6,1,0.748,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.97
+6_Chilanka-Regulartheme_3 type_3.png,6,3,3,6,1,0.741,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.77
+6_Chilanka-Regulartheme_4 type_3.png,6,4,3,6,1,0.33,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.87
+6_DejaVuSansCondensed-Obliquetheme_1 type_1.png,6,1,1,6,1,0.766,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.87
+6_DejaVuSansCondensed-Obliquetheme_2 type_2.png,6,2,2,6,1,0.761,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.86
+6_DejaVuSansCondensed-Obliquetheme_3 type_3.png,6,3,3,6,1,0.762,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.94
+6_DejaVuSansCondensed-Obliquetheme_4 type_3.png,6,4,3,6,1,0.392,96.0,otsu axis 45deg <= | closing x0.9,,0,1.98
+6_DejaVuSanstheme_1 type_1.png,6,1,1,6,1,0.766,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.01
+6_DejaVuSanstheme_2 type_2.png,6,2,2,6,1,0.777,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.97
+6_DejaVuSanstheme_3 type_3.png,6,3,3,6,1,0.776,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.03
+6_DejaVuSanstheme_4 type_3.png,6,4,3,6,1,0.386,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,2.05
+6_DejaVuSerifCondensed-Italictheme_1 type_1.png,6,1,1,6,1,0.746,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.03
+6_DejaVuSerifCondensed-Italictheme_2 type_2.png,6,2,2,6,1,0.749,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.9
+6_DejaVuSerifCondensed-Italictheme_3 type_3.png,6,3,3,6,1,0.746,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.93
+6_DejaVuSerifCondensed-Italictheme_4 type_3.png,6,4,3,6,1,0.351,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.09
+6_Domine-Boldtheme_1 type_1.png,6,1,1,5,0,0.371,79.0,otsu axis 165deg <= | closing x1.3,,0,2.02
+6_Domine-Boldtheme_2 type_2.png,6,2,2,6,1,0.405,86.0,otsu axis 105deg > | closing x1.3,,0,1.88
+6_Domine-Boldtheme_3 type_3.png,6,3,3,8,0,0.658,81.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.97
+6_Domine-Boldtheme_4 type_3.png,6,4,3,NULL,0,0.0,0.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.15
+6_EagleLake-Regulartheme_1 type_1.png,6,1,1,6,1,0.76,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.96
+6_EagleLake-Regulartheme_2 type_2.png,6,2,2,6,1,0.766,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.05
+6_EagleLake-Regulartheme_3 type_3.png,6,3,3,6,1,0.76,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.12
+6_EagleLake-Regulartheme_4 type_3.png,6,4,3,6,1,0.405,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.86
+6_EncodeSans-Lighttheme_1 type_1.png,6,1,1,6,1,0.699,95.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.89
+6_EncodeSans-Lighttheme_2 type_2.png,6,2,2,6,1,0.682,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.81
+6_EncodeSans-Lighttheme_3 type_3.png,6,3,3,6,1,0.716,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.92
+6_EncodeSans-Lighttheme_4 type_3.png,6,4,3,6,1,0.285,95.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.93
+6_Exo-BlackItalictheme_1 type_1.png,6,1,1,6,1,0.522,96.0,otsu axis 165deg <= | closing x1.8,,0,2.01
+6_Exo-BlackItalictheme_2 type_2.png,6,2,2,6,1,0.826,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.96
+6_Exo-BlackItalictheme_3 type_3.png,6,3,3,6,1,0.837,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.96
+6_Exo-BlackItalictheme_4 type_3.png,6,4,3,6,1,0.53,96.0,otsu axis 45deg <= | closing x0.9,,0,2.15
+6_Fahkwang-Regulartheme_1 type_1.png,6,1,1,6,1,0.735,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.99
+6_Fahkwang-Regulartheme_2 type_2.png,6,2,2,6,1,0.726,96.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.95
+6_Fahkwang-Regulartheme_3 type_3.png,6,3,3,6,1,0.732,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.03
+6_Fahkwang-Regulartheme_4 type_3.png,6,4,3,6,1,0.371,93.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.06
+6_Fahkwang-SemiBoldItalictheme_1 type_1.png,6,1,1,6,1,0.736,92.0,kmeans k=3 cluster {1} | closing x1.8,,0,2.02
+6_Fahkwang-SemiBoldItalictheme_2 type_2.png,6,2,2,6,1,0.766,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.03
+6_Fahkwang-SemiBoldItalictheme_3 type_3.png,6,3,3,6,1,0.736,92.0,kmeans k=2 cluster {0} | closing x1.8,,0,1.85
+6_Fahkwang-SemiBoldItalictheme_4 type_3.png,6,4,3,6,1,0.425,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.99
+6_Imprima-Regulartheme_1 type_1.png,6,1,1,6,1,0.776,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.87
+6_Imprima-Regulartheme_2 type_2.png,6,2,2,6,1,0.226,96.0,"otsu PC1(a*,b*) <= | closing x1.8",,0,1.86
+6_Imprima-Regulartheme_3 type_3.png,6,3,3,6,1,0.767,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.88
+6_Imprima-Regulartheme_4 type_3.png,6,4,3,6,1,0.413,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.97
+6_K2D-Lighttheme_1 type_1.png,6,1,1,6,1,0.714,89.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.2
+6_K2D-Lighttheme_2 type_2.png,6,2,2,6,1,0.743,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.47
+6_K2D-Lighttheme_3 type_3.png,6,3,3,6,1,0.738,94.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.02
+6_K2D-Lighttheme_4 type_3.png,6,4,3,0,0,0.307,83.0,otsu axis 45deg <= | closing x0.9,,0,1.97
+6_LiberationMono-Boldtheme_1 type_1.png,6,1,1,6,1,0.514,96.0,otsu axis 15deg > | closing x1.3,,0,2.23
+6_LiberationMono-Boldtheme_2 type_2.png,6,2,2,6,1,0.8,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.3
+6_LiberationMono-Boldtheme_3 type_3.png,6,3,3,6,1,0.802,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.98
+6_LiberationMono-Boldtheme_4 type_3.png,6,4,3,6,1,0.457,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.02
+6_LikhanNormaltheme_1 type_1.png,6,1,1,6,1,0.76,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.85
+6_LikhanNormaltheme_2 type_2.png,6,2,2,6,1,0.735,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.86
+6_LikhanNormaltheme_3 type_3.png,6,3,3,6,1,0.732,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.95
+6_LikhanNormaltheme_4 type_3.png,6,4,3,6,1,0.339,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.85
+6_Oldenburg-Regulartheme_1 type_1.png,6,1,1,6,1,0.246,94.0,"kmeans k=4 clusters {1,2} | closing x1.8",,0,2.18
+6_Oldenburg-Regulartheme_2 type_2.png,6,2,2,55,0,0.229,47.0,otsu axis 105deg > | closing x1.8,,0,2.26
+6_Oldenburg-Regulartheme_3 type_3.png,6,3,3,6,1,0.718,93.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.47
+6_Oldenburg-Regulartheme_4 type_3.png,6,4,3,6,1,0.182,81.0,"kmeans k=4 clusters {1,3} | closing x0.9",,0,2.49
+6_Phetsarath_OTtheme_1 type_1.png,6,1,1,6,1,0.433,96.0,otsu axis 15deg > | closing x1.3,,0,2.13
+6_Phetsarath_OTtheme_2 type_2.png,6,2,2,6,1,0.764,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.89
+6_Phetsarath_OTtheme_3 type_3.png,6,3,3,6,1,0.717,90.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.97
+6_Phetsarath_OTtheme_4 type_3.png,6,4,3,6,1,0.418,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.11
+6_PlayfairDisplaySC-Italictheme_1 type_1.png,6,1,1,6,1,0.724,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.02
+6_PlayfairDisplaySC-Italictheme_2 type_2.png,6,2,2,6,1,0.735,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.21
+6_PlayfairDisplaySC-Italictheme_3 type_3.png,6,3,3,6,1,0.729,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.01
+6_PlayfairDisplaySC-Italictheme_4 type_3.png,6,4,3,6,1,0.326,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.08
+6_PortLligatSlab-Regulartheme_1 type_1.png,6,1,1,6,1,0.427,96.0,otsu axis 15deg > | closing x1.3,,0,2.0
+6_PortLligatSlab-Regulartheme_2 type_2.png,6,2,2,6,1,0.736,93.0,otsu axis 120deg > | closing x0.9,,0,1.95
+6_PortLligatSlab-Regulartheme_3 type_3.png,6,3,3,6,1,0.48,86.0,kmeans k=3 cluster {1} | closing x1.8,,0,2.23
+6_PortLligatSlab-Regulartheme_4 type_3.png,6,4,3,6,1,0.384,92.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.14
+6_Ramaraja-Regulartheme_1 type_1.png,6,1,1,6,1,0.797,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.09
+6_Ramaraja-Regulartheme_2 type_2.png,6,2,2,6,1,0.789,96.0,otsu axis 120deg > | closing x0.9,,0,1.78
+6_Ramaraja-Regulartheme_3 type_3.png,6,3,3,6,1,0.787,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.85
+6_Ramaraja-Regulartheme_4 type_3.png,6,4,3,6,1,0.389,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.89
+6_SpectralSC-ExtraBoldItalictheme_1 type_1.png,6,1,1,6,1,0.812,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.91
+6_SpectralSC-ExtraBoldItalictheme_2 type_2.png,6,2,2,6,1,0.828,97.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.91
+6_SpectralSC-ExtraBoldItalictheme_3 type_3.png,6,3,3,6,1,0.811,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.88
+6_SpectralSC-ExtraBoldItalictheme_4 type_3.png,6,4,3,6,1,0.452,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.93
+6_Tillana-Boldtheme_1 type_1.png,6,1,1,6,1,0.806,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.98
+6_Tillana-Boldtheme_2 type_2.png,6,2,2,6,1,0.803,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.91
+6_Tillana-Boldtheme_3 type_3.png,6,3,3,6,1,0.813,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.09
+6_Tillana-Boldtheme_4 type_3.png,6,4,3,6,1,0.81,96.0,kmeans k=4 cluster {3} | closing x0.9,,0,2.02
+6_TitilliumWeb-SemiBoldItalictheme_1 type_1.png,6,1,1,6,1,0.793,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.92
+6_TitilliumWeb-SemiBoldItalictheme_2 type_2.png,6,2,2,6,1,0.791,97.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.86
+6_TitilliumWeb-SemiBoldItalictheme_3 type_3.png,6,3,3,6,1,0.775,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.81
+6_TitilliumWeb-SemiBoldItalictheme_4 type_3.png,6,4,3,6,1,0.415,96.0,otsu axis 45deg <= | closing x1.3,,0,1.95
+6_TlwgTypisttheme_1 type_1.png,6,1,1,6,1,0.694,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.79
+6_TlwgTypisttheme_2 type_2.png,6,2,2,6,1,0.705,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.86
+6_TlwgTypisttheme_3 type_3.png,6,3,3,6,1,0.714,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.01
+6_TlwgTypisttheme_4 type_3.png,6,4,3,6,1,0.267,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,2.03
+6_Umpush-LightObliquetheme_1 type_1.png,6,1,1,6,1,0.746,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.02
+6_Umpush-LightObliquetheme_2 type_2.png,6,2,2,6,1,0.751,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.94
+6_Umpush-LightObliquetheme_3 type_3.png,6,3,3,6,1,0.747,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.85
+6_Umpush-LightObliquetheme_4 type_3.png,6,4,3,6,1,0.365,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.93
+6_Varela-Regulartheme_1 type_1.png,6,1,1,6,1,0.772,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.89
+6_Varela-Regulartheme_2 type_2.png,6,2,2,6,1,0.777,96.0,kmeans k=3 cluster {2} | closing x1.8,,0,2.34
+6_Varela-Regulartheme_3 type_3.png,6,3,3,6,1,0.769,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.38
+6_Varela-Regulartheme_4 type_3.png,6,4,3,6,1,0.379,96.0,otsu axis 45deg <= | closing x1.3,,0,2.33
+6_VeraMoBItheme_1 type_1.png,6,1,1,6,1,0.818,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.12
+6_VeraMoBItheme_2 type_2.png,6,2,2,6,1,0.82,97.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.98
+6_VeraMoBItheme_3 type_3.png,6,3,3,6,1,0.807,97.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.02
+6_VeraMoBItheme_4 type_3.png,6,4,3,6,1,0.461,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.0
+6_Waree-Obliquetheme_1 type_1.png,6,1,1,6,1,0.776,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.91
+6_Waree-Obliquetheme_2 type_2.png,6,2,2,6,1,0.77,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.97
+6_Waree-Obliquetheme_3 type_3.png,6,3,3,6,1,0.765,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.88
+6_Waree-Obliquetheme_4 type_3.png,6,4,3,6,1,0.411,96.0,otsu axis 45deg <= | closing x0.9,,0,2.12
+7_AveriaLibre-LightItalictheme_1 type_1.png,7,1,1,7,1,0.348,95.0,otsu axis 15deg > | closing x1.3,,0,2.06
+7_AveriaLibre-LightItalictheme_2 type_2.png,7,2,2,7,1,0.611,75.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.74
+7_AveriaLibre-LightItalictheme_3 type_3.png,7,3,3,7,1,0.269,34.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.85
+7_AveriaLibre-LightItalictheme_4 type_3.png,7,4,3,7,1,0.179,55.0,otsu axis 45deg <= | closing x1.3,,0,2.02
+7_AveriaSerifLibre-Regulartheme_1 type_1.png,7,1,1,7,1,0.772,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.88
+7_AveriaSerifLibre-Regulartheme_2 type_2.png,7,2,2,7,1,0.772,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.76
+7_AveriaSerifLibre-Regulartheme_3 type_3.png,7,3,3,7,1,0.786,95.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.79
+7_AveriaSerifLibre-Regulartheme_4 type_3.png,7,4,3,7,1,0.296,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.71
+7_BalooThambi-Regulartheme_1 type_1.png,7,1,1,7,1,0.803,91.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.42
+7_BalooThambi-Regulartheme_2 type_2.png,7,2,2,7,1,0.818,94.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.99
+7_BalooThambi-Regulartheme_3 type_3.png,7,3,3,7,1,0.832,94.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.81
+7_BalooThambi-Regulartheme_4 type_3.png,7,4,3,7,1,0.416,87.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.92
+7_Changa-Boldtheme_1 type_1.png,7,1,1,7,1,0.756,87.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.84
+7_Changa-Boldtheme_2 type_2.png,7,2,2,7,1,0.83,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.91
+7_Changa-Boldtheme_3 type_3.png,7,3,3,7,1,0.547,96.0,otsu axis 60deg > | closing x1.3,,0,1.96
+7_Changa-Boldtheme_4 type_3.png,7,4,3,7,1,0.467,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.96
+7_ChangaOne-Regulartheme_1 type_1.png,7,1,1,7,1,0.824,94.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.97
+7_ChangaOne-Regulartheme_2 type_2.png,7,2,2,7,1,0.843,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.93
+7_ChangaOne-Regulartheme_3 type_3.png,7,3,3,7,1,0.835,95.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.14
+7_ChangaOne-Regulartheme_4 type_3.png,7,4,3,7,1,0.467,93.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.94
+7_CormorantGaramond-Lighttheme_1 type_1.png,7,1,1,NULL,0,0.0,16.0,otsu axis 15deg > | closing x1.3,,0,1.77
+7_CormorantGaramond-Lighttheme_2 type_2.png,7,2,2,NULL,0,0.0,26.0,kmeans k=4 cluster {3} | closing x1.3,,0,1.74
+7_CormorantGaramond-Lighttheme_3 type_3.png,7,3,3,7,1,0.677,96.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.75
+7_CormorantGaramond-Lighttheme_4 type_3.png,7,4,3,7,1,0.176,95.0,otsu axis 45deg <= | closing x0.9,,0,1.9
+7_DejaVuSansCondensed-Obliquetheme_1 type_1.png,7,1,1,7,1,0.25,31.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.9
+7_DejaVuSansCondensed-Obliquetheme_2 type_2.png,7,2,2,NULL,0,0.0,0.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,2.18
+7_DejaVuSansCondensed-Obliquetheme_3 type_3.png,7,3,3,3,0,0.12,87.0,kmeans k=4 cluster {3} | closing x1.3,,0,1.89
+7_DejaVuSansCondensed-Obliquetheme_4 type_3.png,7,4,3,NULL,0,0.0,32.0,"kmeans k=4 clusters {0,2} | closing x1.3",,0,2.04
+7_DejaVuSanstheme_1 type_1.png,7,1,1,7,1,0.768,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.94
+7_DejaVuSanstheme_2 type_2.png,7,2,2,7,1,0.777,95.0,otsu axis 120deg > | closing x1.3,,0,1.83
+7_DejaVuSanstheme_3 type_3.png,7,3,3,7,1,0.786,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.82
+7_DejaVuSanstheme_4 type_3.png,7,4,3,7,1,0.329,96.0,otsu axis 15deg <= | closing x0.9,,0,1.95
+7_DejaVuSerifCondensed-Italictheme_1 type_1.png,7,1,1,7,1,0.756,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.19
+7_DejaVuSerifCondensed-Italictheme_2 type_2.png,7,2,2,7,1,0.739,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.85
+7_DejaVuSerifCondensed-Italictheme_3 type_3.png,7,3,3,7,1,0.739,95.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.91
+7_DejaVuSerifCondensed-Italictheme_4 type_3.png,7,4,3,7,1,0.26,92.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.99
+7_Domine-Boldtheme_1 type_1.png,7,1,1,7,1,0.786,95.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.96
+7_Domine-Boldtheme_2 type_2.png,7,2,2,7,1,0.778,94.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.78
+7_Domine-Boldtheme_3 type_3.png,7,3,3,7,1,0.743,89.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.03
+7_Domine-Boldtheme_4 type_3.png,7,4,3,7,1,0.35,89.0,otsu axis 0deg (a*) <= | closing x1.8,,0,1.97
+7_EagleLake-Regulartheme_1 type_1.png,7,1,1,7,1,0.76,94.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.15
+7_EagleLake-Regulartheme_2 type_2.png,7,2,2,7,1,0.764,94.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.02
+7_EagleLake-Regulartheme_3 type_3.png,7,3,3,5,0,0.101,68.0,otsu axis 30deg > | closing x1.3,,0,1.93
+7_EagleLake-Regulartheme_4 type_3.png,7,4,3,7,1,0.291,94.0,otsu axis 45deg <= | closing x1.8,,0,2.25
+7_EncodeSans-Lighttheme_1 type_1.png,7,1,1,7,1,0.289,96.0,otsu axis 0deg (a*) > | closing x1.3,,0,2.15
+7_EncodeSans-Lighttheme_2 type_2.png,7,2,2,7,1,0.719,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.81
+7_EncodeSans-Lighttheme_3 type_3.png,7,3,3,7,1,0.712,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.03
+7_EncodeSans-Lighttheme_4 type_3.png,7,4,3,7,1,0.228,96.0,otsu axis 45deg <= | closing x0.9,,0,2.44
+7_Exo-BlackItalictheme_1 type_1.png,7,1,1,7,1,0.803,92.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.29
+7_Exo-BlackItalictheme_2 type_2.png,7,2,2,7,1,0.457,86.0,kmeans k=4 cluster {2} | closing x1.3,,0,1.97
+7_Exo-BlackItalictheme_3 type_3.png,7,3,3,0,0,0.138,79.0,kmeans k=4 cluster {0} | closing x1.3,,0,2.03
+7_Exo-BlackItalictheme_4 type_3.png,7,4,3,7,1,0.441,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.0
+7_Fahkwang-SemiBoldItalictheme_1 type_1.png,7,1,1,7,1,0.395,95.0,otsu axis 15deg > | closing x1.3,,0,2.08
+7_Fahkwang-SemiBoldItalictheme_2 type_2.png,7,2,2,7,1,0.702,87.0,otsu axis 135deg > | closing x1.3,,0,1.82
+7_Fahkwang-SemiBoldItalictheme_3 type_3.png,7,3,3,7,1,0.644,79.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.88
+7_Fahkwang-SemiBoldItalictheme_4 type_3.png,7,4,3,7,1,0.348,92.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.99
+7_FreeSerifBoldItalictheme_1 type_1.png,7,1,1,7,1,0.767,96.0,otsu axis 0deg (a*) > | closing x1.3,,0,1.8
+7_FreeSerifBoldItalictheme_2 type_2.png,7,2,2,7,1,0.762,92.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.89
+7_FreeSerifBoldItalictheme_3 type_3.png,7,3,3,7,1,0.761,94.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.84
+7_FreeSerifBoldItalictheme_4 type_3.png,7,4,3,7,1,0.328,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.47
+7_HindGuntur-Boldtheme_1 type_1.png,7,1,1,7,1,0.456,93.0,otsu axis 15deg > | closing x1.3,,0,2.01
+7_HindGuntur-Boldtheme_2 type_2.png,7,2,2,7,1,0.812,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.09
+7_HindGuntur-Boldtheme_3 type_3.png,7,3,3,7,1,0.807,94.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.26
+7_HindGuntur-Boldtheme_4 type_3.png,7,4,3,7,1,0.425,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.95
+7_Imprima-Regulartheme_1 type_1.png,7,1,1,7,1,0.777,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.2
+7_Imprima-Regulartheme_2 type_2.png,7,2,2,7,1,0.784,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.34
+7_Imprima-Regulartheme_3 type_3.png,7,3,3,7,1,0.784,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.77
+7_Imprima-Regulartheme_4 type_3.png,7,4,3,7,1,0.331,96.0,otsu axis 45deg <= | closing x1.3,,0,1.9
+7_K2D-Lighttheme_1 type_1.png,7,1,1,7,1,0.762,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.98
+7_K2D-Lighttheme_2 type_2.png,7,2,2,7,1,0.765,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.81
+7_K2D-Lighttheme_3 type_3.png,7,3,3,7,1,0.765,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.75
+7_K2D-Lighttheme_4 type_3.png,7,4,3,7,1,0.301,95.0,otsu axis 45deg <= | closing x0.9,,0,1.98
+7_LiberationMono-Boldtheme_1 type_1.png,7,1,1,7,1,0.819,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.82
+7_LiberationMono-Boldtheme_2 type_2.png,7,2,2,7,1,0.806,96.0,otsu axis 120deg > | closing x1.8,,0,1.84
+7_LiberationMono-Boldtheme_3 type_3.png,7,3,3,7,1,0.797,95.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.91
+7_LiberationMono-Boldtheme_4 type_3.png,7,4,3,7,1,0.391,96.0,otsu axis 0deg (a*) <= | closing x1.8,,0,2.31
+7_Mate-Regulartheme_1 type_1.png,7,1,1,7,1,0.755,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.12
+7_Mate-Regulartheme_2 type_2.png,7,2,2,7,1,0.748,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.84
+7_Mate-Regulartheme_3 type_3.png,7,3,3,7,1,0.751,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.84
+7_Mate-Regulartheme_4 type_3.png,7,4,3,7,1,0.27,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.89
+7_Oldenburg-Regulartheme_1 type_1.png,7,1,1,7,1,0.742,95.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.97
+7_Oldenburg-Regulartheme_2 type_2.png,7,2,2,7,1,0.751,95.0,kmeans k=3 cluster {0} | closing x1.8,,0,1.94
+7_Oldenburg-Regulartheme_3 type_3.png,7,3,3,7,1,0.773,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.51
+7_Oldenburg-Regulartheme_4 type_3.png,7,4,3,7,1,0.289,96.0,otsu axis 45deg <= | closing x0.9,,0,2.5
+7_Phetsarath_OTtheme_1 type_1.png,7,1,1,7,1,0.783,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.39
+7_Phetsarath_OTtheme_2 type_2.png,7,2,2,7,1,0.777,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.91
+7_Phetsarath_OTtheme_3 type_3.png,7,3,3,7,1,0.774,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.45
+7_Phetsarath_OTtheme_4 type_3.png,7,4,3,7,1,0.286,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.39
+7_PlayfairDisplaySC-Italictheme_1 type_1.png,7,1,1,7,1,0.691,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.11
+7_PlayfairDisplaySC-Italictheme_2 type_2.png,7,2,2,7,1,0.708,96.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.95
+7_PlayfairDisplaySC-Italictheme_3 type_3.png,7,3,3,7,1,0.672,95.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.85
+7_PlayfairDisplaySC-Italictheme_4 type_3.png,7,4,3,NULL,0,0.0,44.0,"kmeans k=4 clusters {1,3} | closing x1.3",,0,1.95
+7_PortLligatSlab-Regulartheme_1 type_1.png,7,1,1,7,1,0.771,95.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.1
+7_PortLligatSlab-Regulartheme_2 type_2.png,7,2,2,7,1,0.774,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.87
+7_PortLligatSlab-Regulartheme_3 type_3.png,7,3,3,7,1,0.77,96.0,"otsu PC1(a*,b*) > | closing x0.9",,0,1.74
+7_PortLligatSlab-Regulartheme_4 type_3.png,7,4,3,7,1,0.304,96.0,otsu axis 45deg <= | closing x0.9,,0,1.95
+7_Ramaraja-Regulartheme_1 type_1.png,7,1,1,7,1,0.742,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.81
+7_Ramaraja-Regulartheme_2 type_2.png,7,2,2,7,1,0.754,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.76
+7_Ramaraja-Regulartheme_3 type_3.png,7,3,3,7,1,0.748,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.77
+7_Ramaraja-Regulartheme_4 type_3.png,7,4,3,7,1,0.275,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,2.13
+7_Spectral-Mediumtheme_1 type_1.png,7,1,1,7,1,0.748,94.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.05
+7_Spectral-Mediumtheme_2 type_2.png,7,2,2,7,1,0.77,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,3.12
+7_Spectral-Mediumtheme_3 type_3.png,7,3,3,7,1,0.707,89.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.73
+7_Spectral-Mediumtheme_4 type_3.png,7,4,3,7,1,0.283,92.0,otsu axis 0deg (a*) <= | closing x1.8,,0,2.3
+7_SpectralSC-ExtraBoldItalictheme_1 type_1.png,7,1,1,7,1,0.8,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.29
+7_SpectralSC-ExtraBoldItalictheme_2 type_2.png,7,2,2,7,1,0.795,95.0,otsu axis 120deg > | closing x1.3,,0,2.33
+7_SpectralSC-ExtraBoldItalictheme_3 type_3.png,7,3,3,7,1,0.791,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.14
+7_SpectralSC-ExtraBoldItalictheme_4 type_3.png,7,4,3,7,1,0.372,95.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.88
+7_Tillana-Boldtheme_1 type_1.png,7,1,1,7,1,0.335,71.0,otsu axis 15deg > | closing x1.3,,0,2.47
+7_Tillana-Boldtheme_2 type_2.png,7,2,2,7,1,0.467,93.0,otsu axis 105deg > | closing x1.3,,0,2.11
+7_Tillana-Boldtheme_3 type_3.png,7,3,3,7,1,0.833,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.49
+7_Tillana-Boldtheme_4 type_3.png,7,4,3,7,1,0.434,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.55
+7_TitilliumWeb-SemiBoldItalictheme_1 type_1.png,7,1,1,7,1,0.335,63.0,otsu axis 165deg <= | closing x0.9,,0,2.0
+7_TitilliumWeb-SemiBoldItalictheme_2 type_2.png,7,2,2,7,1,0.682,81.0,otsu axis 120deg > | closing x1.3,,0,2.3
+7_TitilliumWeb-SemiBoldItalictheme_3 type_3.png,7,3,3,7,1,0.507,86.0,kmeans k=4 cluster {1} | closing x1.3,,0,2.36
+7_TitilliumWeb-SemiBoldItalictheme_4 type_3.png,7,4,3,7,1,0.347,95.0,otsu axis 0deg (a*) <= | closing x1.8,,0,3.04
+7_TlwgTypewriter-Obliquetheme_1 type_1.png,7,1,1,7,1,0.717,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.07
+7_TlwgTypewriter-Obliquetheme_2 type_2.png,7,2,2,7,1,0.697,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.66
+7_TlwgTypewriter-Obliquetheme_3 type_3.png,7,3,3,7,1,0.678,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.68
+7_TlwgTypewriter-Obliquetheme_4 type_3.png,7,4,3,7,1,0.233,96.0,otsu axis 45deg <= | closing x1.3,,0,1.95
+7_TlwgTypisttheme_1 type_1.png,7,1,1,7,1,0.688,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.05
+7_TlwgTypisttheme_2 type_2.png,7,2,2,7,1,0.454,63.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.73
+7_TlwgTypisttheme_3 type_3.png,7,3,3,7,1,0.519,70.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.98
+7_TlwgTypisttheme_4 type_3.png,7,4,3,7,1,0.198,94.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.65
+7_Umpush-LightObliquetheme_1 type_1.png,7,1,1,7,1,0.302,93.0,otsu axis 0deg (a*) > | closing x1.8,,0,3.17
+7_Umpush-LightObliquetheme_2 type_2.png,7,2,2,7,1,0.475,86.0,otsu axis 105deg > | closing x1.3,,0,2.52
+7_Umpush-LightObliquetheme_3 type_3.png,7,3,3,7,1,0.12,96.0,otsu axis 30deg > | closing x0.9,,0,1.84
+7_Umpush-LightObliquetheme_4 type_3.png,7,4,3,NULL,0,0.0,62.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.62
+7_Varela-Regulartheme_1 type_1.png,7,1,1,7,1,0.769,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.41
+7_Varela-Regulartheme_2 type_2.png,7,2,2,7,1,0.776,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.82
+7_Varela-Regulartheme_3 type_3.png,7,3,3,7,1,0.775,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.01
+7_Varela-Regulartheme_4 type_3.png,7,4,3,7,1,0.345,96.0,otsu axis 45deg <= | closing x1.3,,0,2.02
+7_VeraMoBItheme_1 type_1.png,7,1,1,7,1,0.437,96.0,otsu axis 0deg (a*) > | closing x1.3,,0,2.24
+7_VeraMoBItheme_2 type_2.png,7,2,2,7,1,0.79,94.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.98
+7_VeraMoBItheme_3 type_3.png,7,3,3,7,1,0.758,90.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.96
+7_VeraMoBItheme_4 type_3.png,7,4,3,7,1,0.39,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.26
+7_Waree-Obliquetheme_1 type_1.png,7,1,1,7,1,0.383,48.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.11
+7_Waree-Obliquetheme_2 type_2.png,7,2,2,7,1,0.707,85.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.09
+7_Waree-Obliquetheme_3 type_3.png,7,3,3,7,1,0.296,82.0,otsu axis 135deg <= | closing x1.8,,0,2.07
+7_Waree-Obliquetheme_4 type_3.png,7,4,3,NULL,0,0.0,52.0,"otsu PC1(a*,b*) > | closing x1.3",,0,2.3
+8_Asap-MediumItalictheme_1 type_1.png,8,1,1,8,1,0.788,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.08
+8_Asap-MediumItalictheme_2 type_2.png,8,2,2,8,1,0.437,94.0,otsu axis 105deg > | closing x1.3,,0,1.93
+8_Asap-MediumItalictheme_3 type_3.png,8,3,3,8,1,0.807,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.95
+8_Asap-MediumItalictheme_4 type_3.png,8,4,3,8,1,0.384,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.24
+8_AveriaLibre-LightItalictheme_1 type_1.png,8,1,1,8,1,0.739,95.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.46
+8_AveriaLibre-LightItalictheme_2 type_2.png,8,2,2,8,1,0.745,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.94
+8_AveriaLibre-LightItalictheme_3 type_3.png,8,3,3,8,1,0.75,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.78
+8_AveriaLibre-LightItalictheme_4 type_3.png,8,4,3,8,1,0.178,94.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.24
+8_BalooThambi-Regulartheme_1 type_1.png,8,1,1,8,1,0.808,94.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.86
+8_BalooThambi-Regulartheme_2 type_2.png,8,2,2,6,0,0.208,59.0,kmeans k=3 cluster {0} | closing x1.8,,0,1.95
+8_BalooThambi-Regulartheme_3 type_3.png,8,3,3,8,1,0.8,91.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.18
+8_BalooThambi-Regulartheme_4 type_3.png,8,4,3,0,0,0.508,91.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.98
+8_Changa-Boldtheme_1 type_1.png,8,1,1,0,0,0.265,80.0,"kmeans k=4 clusters {2,3} | closing x1.8",,0,2.47
+8_Changa-Boldtheme_2 type_2.png,8,2,2,8,1,0.437,95.0,otsu axis 105deg > | closing x1.8,,0,2.52
+8_Changa-Boldtheme_3 type_3.png,8,3,3,0,0,0.775,90.0,kmeans k=2 cluster {0} | closing x1.8,,0,2.24
+8_Changa-Boldtheme_4 type_3.png,8,4,3,8,1,0.53,93.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.51
+8_ChangaOne-Regulartheme_1 type_1.png,8,1,1,0,0,0.788,90.0,"kmeans k=3 clusters {1,2} | closing x0.9",,0,2.4
+8_ChangaOne-Regulartheme_2 type_2.png,8,2,2,0,0,0.791,90.0,"kmeans k=3 clusters {0,1} | closing x1.8",,0,1.97
+8_ChangaOne-Regulartheme_3 type_3.png,8,3,3,0,0,0.787,90.0,kmeans k=2 cluster {0} | closing x0.9,,0,1.94
+8_ChangaOne-Regulartheme_4 type_3.png,8,4,3,0,0,0.466,89.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.52
+8_Chilanka-Regulartheme_1 type_1.png,8,1,1,0,0,0.218,86.0,"kmeans k=4 clusters {0,2} | closing x0.9",,0,1.92
+8_Chilanka-Regulartheme_2 type_2.png,8,2,2,6,0,0.342,72.0,kmeans k=4 cluster {1} | closing x1.8,,0,3.06
+8_Chilanka-Regulartheme_3 type_3.png,8,3,3,26,0,0.198,71.0,otsu axis 135deg <= | closing x1.3,,0,2.73
+8_Chilanka-Regulartheme_4 type_3.png,8,4,3,8,1,0.152,36.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.29
+8_CormorantGaramond-Lighttheme_1 type_1.png,8,1,1,8,1,0.682,95.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.98
+8_CormorantGaramond-Lighttheme_2 type_2.png,8,2,2,8,1,0.443,61.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.98
+8_CormorantGaramond-Lighttheme_3 type_3.png,8,3,3,8,1,0.658,91.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.12
+8_CormorantGaramond-Lighttheme_4 type_3.png,8,4,3,NULL,0,0.0,14.0,"kmeans k=4 clusters {1,2} | closing x1.3",,0,2.19
+8_DejaVuSansCondensed-Obliquetheme_1 type_1.png,8,1,1,8,1,0.777,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.32
+8_DejaVuSansCondensed-Obliquetheme_2 type_2.png,8,2,2,8,1,0.774,96.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,3.15
+8_DejaVuSansCondensed-Obliquetheme_3 type_3.png,8,3,3,8,1,0.762,95.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.84
+8_DejaVuSansCondensed-Obliquetheme_4 type_3.png,8,4,3,8,1,0.391,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.48
+8_DejaVuSanstheme_1 type_1.png,8,1,1,8,1,0.754,95.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.06
+8_DejaVuSanstheme_2 type_2.png,8,2,2,8,1,0.77,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.03
+8_DejaVuSanstheme_3 type_3.png,8,3,3,8,1,0.761,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.92
+8_DejaVuSanstheme_4 type_3.png,8,4,3,8,1,0.386,96.0,otsu axis 45deg <= | closing x1.3,,0,1.98
+8_DejaVuSerifCondensed-Italictheme_1 type_1.png,8,1,1,8,1,0.744,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.49
+8_DejaVuSerifCondensed-Italictheme_2 type_2.png,8,2,2,8,1,0.732,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.99
+8_DejaVuSerifCondensed-Italictheme_3 type_3.png,8,3,3,3,0,0.422,83.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.03
+8_DejaVuSerifCondensed-Italictheme_4 type_3.png,8,4,3,8,1,0.378,96.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.23
+8_Domine-Boldtheme_1 type_1.png,8,1,1,8,1,0.79,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.25
+8_Domine-Boldtheme_2 type_2.png,8,2,2,8,1,0.781,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.14
+8_Domine-Boldtheme_3 type_3.png,8,3,3,8,1,0.784,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.13
+8_Domine-Boldtheme_4 type_3.png,8,4,3,8,1,0.414,96.0,otsu axis 45deg <= | closing x1.3,,0,2.15
+8_EagleLake-Regulartheme_1 type_1.png,8,1,1,NULL,0,0.0,37.0,"kmeans k=4 clusters {1,3} | closing x1.3",,0,2.05
+8_EagleLake-Regulartheme_2 type_2.png,8,2,2,8,1,0.783,95.0,kmeans k=3 cluster {1} | closing x1.8,,0,3.03
+8_EagleLake-Regulartheme_3 type_3.png,8,3,3,8,1,0.784,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.93
+8_EagleLake-Regulartheme_4 type_3.png,8,4,3,8,1,0.43,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,3.28
+8_EncodeSans-Lighttheme_1 type_1.png,8,1,1,5,0,0.44,90.0,otsu axis 165deg <= | closing x1.3,,0,2.43
+8_EncodeSans-Lighttheme_2 type_2.png,8,2,2,8,1,0.71,96.0,kmeans k=3 cluster {1} | closing x1.8,,0,3.25
+8_EncodeSans-Lighttheme_3 type_3.png,8,3,3,8,1,0.637,86.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.34
+8_EncodeSans-Lighttheme_4 type_3.png,8,4,3,8,1,0.323,96.0,"kmeans k=4 clusters {0,2} | closing x0.9",,0,2.92
+8_Exo-BlackItalictheme_1 type_1.png,8,1,1,0,0,0.504,91.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.95
+8_Exo-BlackItalictheme_2 type_2.png,8,2,2,5,0,0.322,74.0,kmeans k=4 cluster {1} | closing x1.3,,0,2.1
+8_Exo-BlackItalictheme_3 type_3.png,8,3,3,8,1,0.829,95.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.43
+8_Exo-BlackItalictheme_4 type_3.png,8,4,3,0,0,0.493,86.0,kmeans k=2 cluster {0} | closing x1.8,,0,2.45
+8_ExpletusSans-Italictheme_1 type_1.png,8,1,1,8,1,0.781,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.42
+8_ExpletusSans-Italictheme_2 type_2.png,8,2,2,5,0,0.424,86.0,kmeans k=4 cluster {1} | closing x1.8,,0,2.14
+8_ExpletusSans-Italictheme_3 type_3.png,8,3,3,8,1,0.764,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.36
+8_ExpletusSans-Italictheme_4 type_3.png,8,4,3,8,1,0.389,96.0,otsu axis 45deg <= | closing x0.9,,0,2.18
+8_Fahkwang-Regulartheme_1 type_1.png,8,1,1,8,1,0.437,95.0,otsu axis 0deg (a*) > | closing x0.9,,0,1.98
+8_Fahkwang-Regulartheme_2 type_2.png,8,2,2,8,1,0.74,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.71
+8_Fahkwang-Regulartheme_3 type_3.png,8,3,3,8,1,0.247,94.0,otsu axis 30deg > | closing x1.3,,0,2.92
+8_Fahkwang-Regulartheme_4 type_3.png,8,4,3,8,1,0.367,93.0,kmeans k=3 cluster {0} | closing x1.8,,0,2.31
+8_Fahkwang-SemiBoldItalictheme_1 type_1.png,8,1,1,8,1,0.779,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.38
+8_Fahkwang-SemiBoldItalictheme_2 type_2.png,8,2,2,8,1,0.765,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.23
+8_Fahkwang-SemiBoldItalictheme_3 type_3.png,8,3,3,8,1,0.778,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.25
+8_Fahkwang-SemiBoldItalictheme_4 type_3.png,8,4,3,8,1,0.457,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.33
+8_FreeSerifBoldItalictheme_1 type_1.png,8,1,1,8,1,0.423,96.0,otsu axis 15deg > | closing x0.9,,0,2.23
+8_FreeSerifBoldItalictheme_2 type_2.png,8,2,2,8,1,0.745,93.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.0
+8_FreeSerifBoldItalictheme_3 type_3.png,8,3,3,8,1,0.78,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.53
+8_FreeSerifBoldItalictheme_4 type_3.png,8,4,3,8,1,0.384,96.0,otsu axis 0deg (a*) <= | closing x1.8,,0,2.47
+8_K2D-Lighttheme_1 type_1.png,8,1,1,8,1,0.742,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.52
+8_K2D-Lighttheme_2 type_2.png,8,2,2,8,1,0.764,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,1.92
+8_K2D-Lighttheme_3 type_3.png,8,3,3,8,1,0.758,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.39
+8_K2D-Lighttheme_4 type_3.png,8,4,3,8,1,0.395,94.0,otsu axis 0deg (a*) <= | closing x0.9,,0,2.33
+8_LiberationMono-Boldtheme_1 type_1.png,8,1,1,8,1,0.759,89.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.63
+8_LiberationMono-Boldtheme_2 type_2.png,8,2,2,8,1,0.421,94.0,kmeans k=4 cluster {0} | closing x0.9,,0,2.98
+8_LiberationMono-Boldtheme_3 type_3.png,8,3,3,8,1,0.56,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,3.33
+8_LiberationMono-Boldtheme_4 type_3.png,8,4,3,0,0,0.456,91.0,kmeans k=2 cluster {0} | closing x1.8,,0,2.43
+8_LikhanNormaltheme_1 type_1.png,8,1,1,8,1,0.231,30.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.09
+8_LikhanNormaltheme_2 type_2.png,8,2,2,0,0,0.172,74.0,kmeans k=2 cluster {0} | closing x1.8,,0,1.93
+8_LikhanNormaltheme_3 type_3.png,8,3,3,NULL,0,0.0,42.0,"otsu PC1(a*,b*) <= | closing x1.8",,0,2.35
+8_LikhanNormaltheme_4 type_3.png,8,4,3,NULL,0,0.0,46.0,"kmeans k=4 clusters {0,1} | closing x1.3",,0,2.95
+8_Mate-Regulartheme_1 type_1.png,8,1,1,8,1,0.755,96.0,otsu axis 15deg > | closing x1.3,,0,2.81
+8_Mate-Regulartheme_2 type_2.png,8,2,2,8,1,0.77,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.26
+8_Mate-Regulartheme_3 type_3.png,8,3,3,8,1,0.761,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.9
+8_Mate-Regulartheme_4 type_3.png,8,4,3,8,1,0.353,96.0,otsu axis 45deg <= | closing x1.3,,0,1.97
+8_Oldenburg-Regulartheme_1 type_1.png,8,1,1,8,1,0.772,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.85
+8_Oldenburg-Regulartheme_2 type_2.png,8,2,2,8,1,0.772,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.64
+8_Oldenburg-Regulartheme_3 type_3.png,8,3,3,8,1,0.686,87.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.08
+8_Oldenburg-Regulartheme_4 type_3.png,8,4,3,8,1,0.405,94.0,"otsu PC1(a*,b*) <= | closing x1.8",,0,2.35
+8_Phetsarath_OTtheme_1 type_1.png,8,1,1,8,1,0.774,96.0,otsu axis 0deg (a*) > | closing x1.3,,0,2.5
+8_Phetsarath_OTtheme_2 type_2.png,8,2,2,8,1,0.768,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.4
+8_Phetsarath_OTtheme_3 type_3.png,8,3,3,8,1,0.768,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.32
+8_Phetsarath_OTtheme_4 type_3.png,8,4,3,8,1,0.381,95.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,2.23
+8_PlayfairDisplaySC-Italictheme_1 type_1.png,8,1,1,8,1,0.701,91.0,kmeans k=3 cluster {2} | closing x1.8,,0,2.15
+8_PlayfairDisplaySC-Italictheme_2 type_2.png,8,2,2,8,1,0.738,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.97
+8_PlayfairDisplaySC-Italictheme_3 type_3.png,8,3,3,5,0,0.57,75.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.19
+8_PlayfairDisplaySC-Italictheme_4 type_3.png,8,4,3,8,1,0.351,95.0,otsu axis 45deg <= | closing x1.3,,0,2.15
+8_PortLligatSlab-Regulartheme_1 type_1.png,8,1,1,8,1,0.772,95.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.89
+8_PortLligatSlab-Regulartheme_2 type_2.png,8,2,2,8,1,0.771,95.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,2.13
+8_PortLligatSlab-Regulartheme_3 type_3.png,8,3,3,8,1,0.773,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.05
+8_PortLligatSlab-Regulartheme_4 type_3.png,8,4,3,8,1,0.409,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.93
+8_Ramaraja-Regulartheme_1 type_1.png,8,1,1,8,1,0.804,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.72
+8_Ramaraja-Regulartheme_2 type_2.png,8,2,2,8,1,0.784,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.0
+8_Ramaraja-Regulartheme_3 type_3.png,8,3,3,8,1,0.793,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.23
+8_Ramaraja-Regulartheme_4 type_3.png,8,4,3,0,0,0.399,90.0,"kmeans k=3 clusters {1,2} | closing x1.3",,0,2.21
+8_Spectral-Mediumtheme_1 type_1.png,8,1,1,8,1,0.778,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.96
+8_Spectral-Mediumtheme_2 type_2.png,8,2,2,8,1,0.771,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.84
+8_Spectral-Mediumtheme_3 type_3.png,8,3,3,8,1,0.772,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.89
+8_Spectral-Mediumtheme_4 type_3.png,8,4,3,8,1,0.413,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.01
+8_SpectralSC-ExtraBoldItalictheme_1 type_1.png,8,1,1,8,1,0.791,94.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.97
+8_SpectralSC-ExtraBoldItalictheme_2 type_2.png,8,2,2,8,1,0.806,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.86
+8_SpectralSC-ExtraBoldItalictheme_3 type_3.png,8,3,3,8,1,0.766,92.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.17
+8_SpectralSC-ExtraBoldItalictheme_4 type_3.png,8,4,3,8,1,0.457,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.11
+8_Tillana-Boldtheme_1 type_1.png,8,1,1,8,1,0.81,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.15
+8_Tillana-Boldtheme_2 type_2.png,8,2,2,8,1,0.823,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.97
+8_Tillana-Boldtheme_3 type_3.png,8,3,3,8,1,0.828,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.16
+8_Tillana-Boldtheme_4 type_3.png,8,4,3,8,1,0.472,96.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.12
+8_TitilliumWeb-SemiBoldItalictheme_1 type_1.png,8,1,1,8,1,0.523,95.0,otsu axis 0deg (a*) > | closing x1.3,,0,1.97
+8_TitilliumWeb-SemiBoldItalictheme_2 type_2.png,8,2,2,8,1,0.799,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.91
+8_TitilliumWeb-SemiBoldItalictheme_3 type_3.png,8,3,3,8,1,0.788,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.35
+8_TitilliumWeb-SemiBoldItalictheme_4 type_3.png,8,4,3,8,1,0.795,95.0,kmeans k=4 cluster {0} | closing x1.3,,0,1.98
+8_TlwgTypewriter-Obliquetheme_1 type_1.png,8,1,1,8,1,0.679,96.0,otsu axis 0deg (a*) > | closing x0.9,,0,2.11
+8_TlwgTypewriter-Obliquetheme_2 type_2.png,8,2,2,8,1,0.696,95.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,1.8
+8_TlwgTypewriter-Obliquetheme_3 type_3.png,8,3,3,8,1,0.692,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.86
+8_TlwgTypewriter-Obliquetheme_4 type_3.png,8,4,3,8,1,0.317,94.0,otsu axis 45deg <= | closing x0.9,,0,1.94
+8_TlwgTypisttheme_1 type_1.png,8,1,1,8,1,0.179,82.0,otsu axis 30deg > | closing x1.3,,0,2.12
+8_TlwgTypisttheme_2 type_2.png,8,2,2,2,0,0.196,59.0,kmeans k=4 cluster {2} | closing x1.3,,0,2.05
+8_TlwgTypisttheme_3 type_3.png,8,3,3,3,0,0.423,93.0,kmeans k=3 cluster {1} | closing x1.8,,0,1.96
+8_TlwgTypisttheme_4 type_3.png,8,4,3,8,1,0.238,81.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.93
+8_Umpush-LightObliquetheme_1 type_1.png,8,1,1,8,1,0.756,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.38
+8_Umpush-LightObliquetheme_2 type_2.png,8,2,2,8,1,0.761,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.0
+8_Umpush-LightObliquetheme_3 type_3.png,8,3,3,8,1,0.745,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.9
+8_Umpush-LightObliquetheme_4 type_3.png,8,4,3,8,1,0.394,95.0,otsu axis 45deg <= | closing x1.3,,0,2.17
+8_Varela-Regulartheme_1 type_1.png,8,1,1,8,1,0.774,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.89
+8_Varela-Regulartheme_2 type_2.png,8,2,2,8,1,0.779,96.0,kmeans k=3 cluster {1} | closing x0.9,,0,2.21
+8_Varela-Regulartheme_3 type_3.png,8,3,3,8,1,0.774,96.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.52
+8_Varela-Regulartheme_4 type_3.png,8,4,3,8,1,0.402,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,1.89
+8_VeraMoBItheme_1 type_1.png,8,1,1,0,0,0.248,91.0,kmeans k=2 cluster {0} | closing x1.8,,0,1.96
+8_VeraMoBItheme_2 type_2.png,8,2,2,8,1,0.796,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.85
+8_VeraMoBItheme_3 type_3.png,8,3,3,8,1,0.795,95.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.04
+8_VeraMoBItheme_4 type_3.png,8,4,3,0,0,0.394,91.0,kmeans k=2 cluster {1} | closing x1.8,,0,2.22
+8_Waree-Obliquetheme_1 type_1.png,8,1,1,8,1,0.773,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.15
+8_Waree-Obliquetheme_2 type_2.png,8,2,2,8,1,0.771,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.38
+8_Waree-Obliquetheme_3 type_3.png,8,3,3,8,1,0.757,95.0,kmeans k=2 cluster {0} | closing x1.3,,0,2.83
+8_Waree-Obliquetheme_4 type_3.png,8,4,3,8,1,0.403,96.0,otsu axis 45deg <= | closing x1.3,,0,1.93
+9_Asap-MediumItalictheme_1 type_1.png,9,1,1,9,1,0.799,96.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.3
+9_Asap-MediumItalictheme_2 type_2.png,9,2,2,3,0,0.281,58.0,otsu axis 105deg > | closing x1.3,,0,1.82
+9_Asap-MediumItalictheme_3 type_3.png,9,3,3,9,1,0.363,61.0,kmeans k=4 cluster {2} | closing x1.3,,0,1.94
+9_Asap-MediumItalictheme_4 type_3.png,9,4,3,NULL,0,0.0,24.0,"kmeans k=4 clusters {1,3} | closing x1.3",,0,2.17
+9_AveriaLibre-LightItalictheme_1 type_1.png,9,1,1,90,0,0.239,41.0,otsu axis 165deg <= | closing x1.8,,0,2.0
+9_AveriaLibre-LightItalictheme_2 type_2.png,9,2,2,9,1,0.376,77.0,kmeans k=4 cluster {2} | closing x0.9,,0,1.76
+9_AveriaLibre-LightItalictheme_3 type_3.png,9,3,3,9,1,0.411,76.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.8
+9_AveriaLibre-LightItalictheme_4 type_3.png,9,4,3,9,1,0.32,95.0,otsu axis 45deg <= | closing x1.8,,0,1.8
+9_AveriaSerifLibre-Regulartheme_1 type_1.png,9,1,1,9,1,0.275,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.03
+9_AveriaSerifLibre-Regulartheme_2 type_2.png,9,2,2,9,1,0.395,84.0,kmeans k=4 cluster {2} | closing x1.3,,0,2.56
+9_AveriaSerifLibre-Regulartheme_3 type_3.png,9,3,3,9,1,0.429,76.0,kmeans k=3 cluster {2} | closing x1.8,,0,2.17
+9_AveriaSerifLibre-Regulartheme_4 type_3.png,9,4,3,9,1,0.427,96.0,otsu axis 45deg <= | closing x1.3,,0,2.08
+9_Changa-Boldtheme_1 type_1.png,9,1,1,9,1,0.789,93.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.19
+9_Changa-Boldtheme_2 type_2.png,9,2,2,9,1,0.747,87.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.14
+9_Changa-Boldtheme_3 type_3.png,9,3,3,9,1,0.782,92.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.01
+9_Changa-Boldtheme_4 type_3.png,9,4,3,3,0,0.435,87.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.18
+9_ChangaOne-Regulartheme_1 type_1.png,9,1,1,0,0,0.351,88.0,kmeans k=3 cluster {1} | closing x1.8,,0,1.9
+9_ChangaOne-Regulartheme_2 type_2.png,9,2,2,9,1,0.768,88.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.88
+9_ChangaOne-Regulartheme_3 type_3.png,9,3,3,9,1,0.543,63.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.9
+9_ChangaOne-Regulartheme_4 type_3.png,9,4,3,0,0,0.775,89.0,"kmeans k=3 clusters {0,1} | closing x1.3",,0,2.08
+9_Chilanka-Regulartheme_1 type_1.png,9,1,1,6,0,0.571,73.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.9
+9_Chilanka-Regulartheme_2 type_2.png,9,2,2,6,0,0.423,90.0,otsu axis 105deg > | closing x1.8,,0,2.19
+9_Chilanka-Regulartheme_3 type_3.png,9,3,3,6,0,0.7,90.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.77
+9_Chilanka-Regulartheme_4 type_3.png,9,4,3,9,1,0.2,60.0,otsu axis 45deg <= | closing x1.8,,0,2.03
+9_CormorantGaramond-Lighttheme_1 type_1.png,9,1,1,9,1,0.131,94.0,"kmeans k=4 clusters {0,2} | closing x1.8",,0,1.75
+9_CormorantGaramond-Lighttheme_2 type_2.png,9,2,2,3,0,0.134,68.0,kmeans k=4 cluster {1} | closing x1.3,,0,1.69
+9_CormorantGaramond-Lighttheme_3 type_3.png,9,3,3,9,1,0.615,88.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.7
+9_CormorantGaramond-Lighttheme_4 type_3.png,9,4,3,9,1,0.141,66.0,otsu axis 45deg <= | closing x1.3,,0,1.93
+9_DejaVuSansCondensed-Obliquetheme_1 type_1.png,9,1,1,6,0,0.771,95.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.31
+9_DejaVuSansCondensed-Obliquetheme_2 type_2.png,9,2,2,9,1,0.455,88.0,otsu axis 105deg > | closing x1.3,,0,2.35
+9_DejaVuSansCondensed-Obliquetheme_3 type_3.png,9,3,3,9,1,0.367,62.0,kmeans k=3 cluster {2} | closing x0.9,,0,3.06
+9_DejaVuSansCondensed-Obliquetheme_4 type_3.png,9,4,3,9,1,0.171,85.0,"kmeans k=4 clusters {1,2} | closing x0.9",,0,1.91
+9_DejaVuSanstheme_1 type_1.png,9,1,1,9,1,0.218,47.0,otsu axis 165deg <= | closing x1.8,,0,1.87
+9_DejaVuSanstheme_2 type_2.png,9,2,2,9,1,0.748,95.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.82
+9_DejaVuSanstheme_3 type_3.png,9,3,3,9,1,0.762,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.76
+9_DejaVuSanstheme_4 type_3.png,9,4,3,9,1,0.379,96.0,kmeans k=3 cluster {2} | closing x0.9,,0,3.03
+9_DejaVuSerifCondensed-Italictheme_1 type_1.png,9,1,1,0,0,0.42,85.0,otsu axis 165deg <= | closing x1.8,,0,1.92
+9_DejaVuSerifCondensed-Italictheme_2 type_2.png,9,2,2,9,1,0.42,89.0,kmeans k=4 cluster {3} | closing x1.8,,0,2.13
+9_DejaVuSerifCondensed-Italictheme_3 type_3.png,9,3,3,0,0,0.491,92.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.69
+9_DejaVuSerifCondensed-Italictheme_4 type_3.png,9,4,3,9,1,0.298,96.0,otsu axis 45deg <= | closing x1.8,,0,2.15
+9_Domine-Boldtheme_1 type_1.png,9,1,1,6,0,0.246,90.0,kmeans k=2 cluster {0} | closing x1.3,,0,1.88
+9_Domine-Boldtheme_2 type_2.png,9,2,2,2,0,0.3,65.0,kmeans k=4 cluster {2} | closing x1.3,,0,1.93
+9_Domine-Boldtheme_3 type_3.png,9,3,3,0,0,0.197,87.0,"otsu PC1(a*,b*) <= | closing x0.9",,0,2.14
+9_Domine-Boldtheme_4 type_3.png,9,4,3,9,1,0.381,79.0,kmeans k=4 cluster {0} | closing x1.8,,0,2.43
+9_EagleLake-Regulartheme_1 type_1.png,9,1,1,9,1,0.334,69.0,otsu axis 165deg <= | closing x0.9,,0,2.31
+9_EagleLake-Regulartheme_2 type_2.png,9,2,2,9,1,0.437,95.0,kmeans k=4 cluster {1} | closing x1.3,,0,1.87
+9_EagleLake-Regulartheme_3 type_3.png,9,3,3,9,1,0.763,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.91
+9_EagleLake-Regulartheme_4 type_3.png,9,4,3,9,1,0.415,96.0,otsu axis 0deg (a*) <= | closing x1.3,,0,2.01
+9_Exo-BlackItalictheme_1 type_1.png,9,1,1,9,1,0.76,88.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.09
+9_Exo-BlackItalictheme_2 type_2.png,9,2,2,9,1,0.81,93.0,kmeans k=3 cluster {2} | closing x0.9,,0,1.97
+9_Exo-BlackItalictheme_3 type_3.png,9,3,3,5,0,0.531,92.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.86
+9_Exo-BlackItalictheme_4 type_3.png,9,4,3,9,1,0.487,92.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.98
+9_ExpletusSans-Italictheme_1 type_1.png,9,1,1,4,0,0.179,69.0,"kmeans k=4 clusters {0,1} | closing x1.3",,0,3.38
+9_ExpletusSans-Italictheme_2 type_2.png,9,2,2,9,1,0.773,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.91
+9_ExpletusSans-Italictheme_3 type_3.png,9,3,3,9,1,0.768,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,2.96
+9_ExpletusSans-Italictheme_4 type_3.png,9,4,3,9,1,0.333,95.0,otsu axis 45deg <= | closing x1.3,,0,2.16
+9_HindGuntur-Boldtheme_1 type_1.png,9,1,1,NULL,0,0.0,0.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.96
+9_HindGuntur-Boldtheme_2 type_2.png,9,2,2,9,1,0.459,92.0,kmeans k=4 cluster {0} | closing x1.3,,0,2.0
+9_HindGuntur-Boldtheme_3 type_3.png,9,3,3,NULL,0,0.0,19.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.86
+9_HindGuntur-Boldtheme_4 type_3.png,9,4,3,9,1,0.462,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.25
+9_Imprima-Regulartheme_1 type_1.png,9,1,1,9,1,0.436,95.0,otsu axis 165deg <= | closing x1.8,,0,1.85
+9_Imprima-Regulartheme_2 type_2.png,9,2,2,3,0,0.421,95.0,kmeans k=4 cluster {2} | closing x1.8,,0,1.8
+9_Imprima-Regulartheme_3 type_3.png,9,3,3,9,1,0.761,95.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.91
+9_Imprima-Regulartheme_4 type_3.png,9,4,3,65,0,0.152,83.0,"otsu PC1(a*,b*) > | closing x0.9",,0,2.05
+9_K2D-Lighttheme_1 type_1.png,9,1,1,9,1,0.741,91.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.21
+9_K2D-Lighttheme_2 type_2.png,9,2,2,0,0,0.393,82.0,otsu axis 105deg > | closing x1.3,,0,1.86
+9_K2D-Lighttheme_3 type_3.png,9,3,3,0,0,0.522,65.0,kmeans k=2 cluster {1} | closing x1.8,,0,2.16
+9_K2D-Lighttheme_4 type_3.png,9,4,3,9,1,0.251,72.0,otsu axis 45deg <= | closing x0.9,,0,2.15
+9_LiberationMono-Boldtheme_1 type_1.png,9,1,1,9,1,0.557,95.0,otsu axis 15deg > | closing x1.3,,0,2.08
+9_LiberationMono-Boldtheme_2 type_2.png,9,2,2,9,1,0.154,32.0,kmeans k=4 cluster {1} | closing x0.9,,0,2.03
+9_LiberationMono-Boldtheme_3 type_3.png,9,3,3,9,1,0.336,95.0,"otsu PC1(a*,b*) > | closing x1.3",,0,2.48
+9_LiberationMono-Boldtheme_4 type_3.png,9,4,3,6,0,0.334,72.0,kmeans k=2 cluster {0} | closing x1.8,,0,2.49
+9_Mate-Regulartheme_1 type_1.png,9,1,1,9,1,0.488,92.0,otsu axis 165deg <= | closing x1.3,,0,2.09
+9_Mate-Regulartheme_2 type_2.png,9,2,2,9,1,0.76,96.0,"otsu PC1(a*,b*) <= | closing x1.8",,0,2.0
+9_Mate-Regulartheme_3 type_3.png,9,3,3,9,1,0.439,81.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.8
+9_Mate-Regulartheme_4 type_3.png,9,4,3,9,1,0.148,94.0,"kmeans k=4 clusters {1,2} | closing x0.9",,0,2.0
+9_Phetsarath_OTtheme_1 type_1.png,9,1,1,0,0,0.245,90.0,kmeans k=2 cluster {0} | closing x1.8,,0,1.82
+9_Phetsarath_OTtheme_2 type_2.png,9,2,2,9,1,0.342,70.0,otsu axis 105deg > | closing x1.8,,0,1.76
+9_Phetsarath_OTtheme_3 type_3.png,9,3,3,3,0,0.119,63.0,otsu axis 135deg <= | closing x1.8,,0,1.79
+9_Phetsarath_OTtheme_4 type_3.png,9,4,3,9,1,0.391,92.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.17
+9_PlayfairDisplaySC-Italictheme_1 type_1.png,9,1,1,9,1,0.683,88.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.82
+9_PlayfairDisplaySC-Italictheme_2 type_2.png,9,2,2,9,1,0.577,76.0,kmeans k=3 cluster {2} | closing x1.8,,0,1.8
+9_PlayfairDisplaySC-Italictheme_3 type_3.png,9,3,3,9,1,0.719,93.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.86
+9_PlayfairDisplaySC-Italictheme_4 type_3.png,9,4,3,9,1,0.328,95.0,"otsu PC1(a*,b*) <= | closing x1.8",,0,2.19
+9_PortLligatSlab-Regulartheme_1 type_1.png,9,1,1,0,0,0.221,88.0,"kmeans k=4 clusters {2,3} | closing x1.8",,0,1.83
+9_PortLligatSlab-Regulartheme_2 type_2.png,9,2,2,9,1,0.444,87.0,otsu axis 105deg > | closing x1.3,,0,1.78
+9_PortLligatSlab-Regulartheme_3 type_3.png,9,3,3,5,0,0.534,68.0,kmeans k=2 cluster {1} | closing x1.8,,0,1.92
+9_PortLligatSlab-Regulartheme_4 type_3.png,9,4,3,NULL,0,0.0,0.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.83
+9_Ramaraja-Regulartheme_1 type_1.png,9,1,1,9,1,0.407,94.0,otsu axis 15deg > | closing x1.3,,0,1.77
+9_Ramaraja-Regulartheme_2 type_2.png,9,2,2,9,1,0.221,83.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.05
+9_Ramaraja-Regulartheme_3 type_3.png,9,3,3,9,1,0.511,85.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.18
+9_Ramaraja-Regulartheme_4 type_3.png,9,4,3,9,1,0.397,96.0,"kmeans k=4 clusters {0,2} | closing x1.3",,0,2.25
+9_Spectral-Mediumtheme_1 type_1.png,9,1,1,9,1,0.775,96.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.08
+9_Spectral-Mediumtheme_2 type_2.png,9,2,2,9,1,0.774,96.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.06
+9_Spectral-Mediumtheme_3 type_3.png,9,3,3,9,1,0.768,96.0,kmeans k=2 cluster {1} | closing x1.3,,0,1.8
+9_Spectral-Mediumtheme_4 type_3.png,9,4,3,9,1,0.225,95.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.96
+9_SpectralSC-ExtraBoldItalictheme_1 type_1.png,9,1,1,9,1,0.819,96.0,kmeans k=3 cluster {0} | closing x0.9,,0,1.87
+9_SpectralSC-ExtraBoldItalictheme_2 type_2.png,9,2,2,9,1,0.814,96.0,otsu axis 45deg <= | closing x0.9,,0,2.11
+9_SpectralSC-ExtraBoldItalictheme_3 type_3.png,9,3,3,9,1,0.81,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,2.02
+9_SpectralSC-ExtraBoldItalictheme_4 type_3.png,9,4,3,9,1,0.435,96.0,kmeans k=2 cluster {1} | closing x0.9,,0,1.99
+9_Tillana-Boldtheme_1 type_1.png,9,1,1,9,1,0.795,94.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.02
+9_Tillana-Boldtheme_2 type_2.png,9,2,2,9,1,0.689,82.0,kmeans k=3 cluster {1} | closing x0.9,,0,1.98
+9_Tillana-Boldtheme_3 type_3.png,9,3,3,9,1,0.577,67.0,kmeans k=2 cluster {0} | closing x1.8,,0,2.02
+9_Tillana-Boldtheme_4 type_3.png,9,4,3,9,1,0.47,95.0,kmeans k=2 cluster {0} | closing x0.9,,0,2.01
+9_TlwgTypewriter-Obliquetheme_1 type_1.png,9,1,1,9,1,0.296,95.0,otsu axis 15deg > | closing x0.9,,0,2.2
+9_TlwgTypewriter-Obliquetheme_2 type_2.png,9,2,2,9,1,0.616,84.0,kmeans k=3 cluster {2} | closing x1.3,,0,2.48
+9_TlwgTypewriter-Obliquetheme_3 type_3.png,9,3,3,9,1,0.7,96.0,kmeans k=2 cluster {0} | closing x1.8,,0,1.86
+9_TlwgTypewriter-Obliquetheme_4 type_3.png,9,4,3,3,0,0.108,95.0,otsu axis 60deg <= | closing x1.8,,0,1.76
+9_TlwgTypisttheme_1 type_1.png,9,1,1,5,0,0.414,57.0,kmeans k=3 cluster {2} | closing x0.9,,0,2.03
+9_TlwgTypisttheme_2 type_2.png,9,2,2,4,0,0.373,78.0,otsu axis 105deg > | closing x1.3,,0,1.68
+9_TlwgTypisttheme_3 type_3.png,9,3,3,NULL,0,0.0,41.0,kmeans k=4 cluster {2} | closing x1.8,,0,2.31
+9_TlwgTypisttheme_4 type_3.png,9,4,3,9,1,0.228,89.0,otsu axis 0deg (a*) <= | closing x0.9,,0,2.14
+9_Umpush-LightObliquetheme_1 type_1.png,9,1,1,9,1,0.345,69.0,otsu axis 165deg <= | closing x1.3,,0,1.96
+9_Umpush-LightObliquetheme_2 type_2.png,9,2,2,9,1,0.368,72.0,otsu axis 105deg > | closing x1.8,,0,1.89
+9_Umpush-LightObliquetheme_3 type_3.png,9,3,3,9,1,0.465,85.0,kmeans k=3 cluster {1} | closing x1.3,,0,1.81
+9_Umpush-LightObliquetheme_4 type_3.png,9,4,3,9,1,0.38,95.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,1.88
+9_Varela-Regulartheme_1 type_1.png,9,1,1,9,1,0.768,95.0,kmeans k=3 cluster {0} | closing x1.3,,0,2.63
+9_Varela-Regulartheme_2 type_2.png,9,2,2,0,0,0.421,89.0,kmeans k=4 cluster {3} | closing x1.3,,0,2.52
+9_Varela-Regulartheme_3 type_3.png,9,3,3,9,1,0.459,87.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.46
+9_Varela-Regulartheme_4 type_3.png,9,4,3,0,0,0.12,58.0,"kmeans k=4 clusters {0,1} | closing x0.9",,0,2.77
+9_VeraMoBItheme_1 type_1.png,9,1,1,9,1,0.444,96.0,otsu axis 15deg > | closing x1.3,,0,3.1
+9_VeraMoBItheme_2 type_2.png,9,2,2,9,1,0.799,95.0,kmeans k=3 cluster {0} | closing x0.9,,0,2.37
+9_VeraMoBItheme_3 type_3.png,9,3,3,9,1,0.41,74.0,kmeans k=3 cluster {1} | closing x1.3,,0,2.53
+9_VeraMoBItheme_4 type_3.png,9,4,3,9,1,0.119,90.0,"otsu PC1(a*,b*) <= | closing x1.3",,0,2.0
+9_Waree-Obliquetheme_1 type_1.png,9,1,1,9,1,0.709,88.0,kmeans k=3 cluster {2} | closing x1.3,,0,1.93
+9_Waree-Obliquetheme_2 type_2.png,9,2,2,6,0,0.38,75.0,otsu axis 105deg > | closing x1.3,,0,1.88
+9_Waree-Obliquetheme_3 type_3.png,9,3,3,9,1,0.457,76.0,otsu axis 75deg > | closing x1.8,,0,1.91
+9_Waree-Obliquetheme_4 type_3.png,9,4,3,9,1,0.386,96.0,otsu axis 0deg (a*) <= | closing x0.9,,0,1.9

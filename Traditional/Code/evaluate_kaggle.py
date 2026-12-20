@@ -70,8 +70,9 @@ def summarise(rows, out: Path):
         return (sum(int(x[key]) for x in r) / len(r) if r else float("nan")), len(r)
 
     L = []
-    a, n = acc(lambda r: True); b, _ = acc(lambda r: True, "base_ok")
-    L.append(f"**Overall: {a:.1%}** (n = {n}) vs raw-Tesseract baseline {b:.1%}\n")
+    a, n = acc(lambda r: True)
+    b, nb = acc(lambda r: str(r.get("base_pred", "")) != "", "base_ok")   # baseline only where it was run
+    L.append(f"**Overall: {a:.1%}** (n = {n})" + (f" vs raw-Tesseract baseline {b:.1%} (n = {nb})" if nb else "") + "\n")
     nulls = sum(r["pred"] == NULL_LABEL for r in rows)
     L.append(f"Plates answered NULL (no digit accepted): {nulls} / {len(rows)}\n")
     L.append("| Digit | n | Accuracy |\n|---|---|---|")
@@ -94,7 +95,7 @@ def summarise(rows, out: Path):
              f"p95 {rt[int(0.95*(len(rt)-1))]:.2f} s")
     wrong = defaultdict(int)
     for r in rows:
-        if r["ok"] == "0":
+        if str(r["ok"]) == "0":
             wrong[(r["digit"], r["pred"])] += 1
     top = sorted(wrong.items(), key=lambda kv: -kv[1])[:12]
     L.append("\nMost common errors (truth -> prediction): " + ", ".join(f"{k[0]}->{k[1]} x{v}" for k, v in top))
