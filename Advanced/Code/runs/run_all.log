@@ -12,3 +12,4 @@
 === 12:51:02 runs/lowdata10/resnet50 --train-frac 0.1 --folds 0 1 2 --skip-robustness
 === 13:08:08 runs/lowdata10/vit_b16 --train-frac 0.1 --folds 0 1 2 --skip-robustness
 === 13:50:09 runs/mm_color/cs_attnnet
+ALL DONE 14:08:15 (stopped here: the remaining MM-Hallu runs were completed on a GPU)

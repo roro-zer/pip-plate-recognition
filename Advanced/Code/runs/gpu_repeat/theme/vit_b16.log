@@ -1,0 +1,75 @@
+device: cuda
+
+=== vit_b16 | fold 0 | train 990 / test 96 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/12  loss 2.4294
+    epoch   2/12  loss 0.8384
+    epoch   3/12  loss 0.5027
+    epoch   4/12  loss 0.4281
+    epoch   5/12  loss 0.3995
+    epoch   6/12  loss 0.3706
+    epoch   7/12  loss 0.3696
+    epoch   8/12  loss 0.3580
+    epoch   9/12  loss 0.3563
+    epoch  10/12  loss 0.3554
+    epoch  11/12  loss 0.3543
+    epoch  12/12  loss 0.3565
+    {'model': 'vit_b16', 'fold': 0, 'n_train': 990, 'n_test': 96, 'acc': 0.9792, 'macro_f1': 0.9779, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 61.3, 'latency_ms': 15.3182}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 1 | 990 | 96.0 ± 0.0 | 97.9 ± 0.0 | 97.8 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 61.3 ± 0.0 | 15.3 ± 0.0 |
+
+=== vit_b16 | fold 1 | train 1031 / test 81 ===
+    epoch   1/12  loss 2.4351
+    epoch   2/12  loss 0.7998
+    epoch   3/12  loss 0.5165
+    epoch   4/12  loss 0.4518
+    epoch   5/12  loss 0.3797
+    epoch   6/12  loss 0.3800
+    epoch   7/12  loss 0.3644
+    epoch   8/12  loss 0.3583
+    epoch   9/12  loss 0.3560
+    epoch  10/12  loss 0.3503
+    epoch  11/12  loss 0.3517
+    epoch  12/12  loss 0.3500
+    {'model': 'vit_b16', 'fold': 1, 'n_train': 1031, 'n_test': 81, 'acc': 0.9877, 'macro_f1': 0.987, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 64.9}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 2 | 990 | 88.5 ± 7.5 | 98.3 ± 0.4 | 98.2 ± 0.5 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 63.1 ± 1.8 | 15.3 ± 0.0 |
+
+=== vit_b16 | fold 2 | train 1047 / test 79 ===
+    epoch   1/12  loss 2.4264
+    epoch   2/12  loss 0.8937
+    epoch   3/12  loss 0.4730
+    epoch   4/12  loss 0.4090
+    epoch   5/12  loss 0.4190
+    epoch   6/12  loss 0.3720
+    epoch   7/12  loss 0.3585
+    epoch   8/12  loss 0.3617
+    epoch   9/12  loss 0.3572
+    epoch  10/12  loss 0.3530
+    epoch  11/12  loss 0.3516
+    epoch  12/12  loss 0.3497
+    {'model': 'vit_b16', 'fold': 2, 'n_train': 1047, 'n_test': 79, 'acc': 0.9873, 'macro_f1': 0.9877, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 68.7}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 3 | 990 | 85.3 ± 7.6 | 98.5 ± 0.4 | 98.4 ± 0.4 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 65.0 ± 3.0 | 15.3 ± 0.0 |
+
+=== vit_b16 | fold 3 | train 1007 / test 87 ===
+    epoch   1/12  loss 2.2721
+    epoch   2/12  loss 0.7293
+    epoch   3/12  loss 0.4462
+    epoch   4/12  loss 0.4101
+    epoch   5/12  loss 0.3869
+    epoch   6/12  loss 0.3807
+    epoch   7/12  loss 0.3652
+    epoch   8/12  loss 0.3524
+    epoch   9/12  loss 0.3579
+    epoch  10/12  loss 0.3509
+    epoch  11/12  loss 0.3496
+    epoch  12/12  loss 0.3510
+    {'model': 'vit_b16', 'fold': 3, 'n_train': 1007, 'n_test': 87, 'acc': 0.977, 'macro_f1': 0.9818, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 109.1}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 4 | 990 | 85.8 ± 6.6 | 98.3 ± 0.5 | 98.4 ± 0.4 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 76.0 ± 19.3 | 15.3 ± 0.0 |

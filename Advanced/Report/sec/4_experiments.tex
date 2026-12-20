@@ -28,7 +28,7 @@ Metrics are top-1 accuracy, macro-F1, the Null false-alarm rate (Null plates rea
 All models see $112\times112$ inputs and are trained for 12 epochs with AdamW~\cite{loshchilov2019adamw} (weight decay 0.05, batch 32), one warm-up epoch and cosine decay, at learning rates $2\cdot10^{-3}$ (CS-AttnNet), $10^{-3}$ (ResNet-50, from scratch, as in the proposal) and $10^{-4}$ (ViT-B/16, ImageNet-pretrained~\cite{deng2009imagenet}; its $14\times14$ position embedding is resized bicubically to $7\times7$).
 The same random rotation ($\pm10^\circ$), scale (0.92--1.08) and shift ($\pm4\%$) is applied to the three aligned inputs.
 There is no early stopping and no model selection: the weights after the last epoch are evaluated.
-Latencies are measured on one 4-core CPU. \TODO{hardware used for ResNet-50 / ViT-B/16 (GPU model) if run there}
+Latencies are measured on one 4-core CPU. P1 and the ablations were trained on that CPU; MM-Hallu was trained on an NVIDIA GeForce RTX GPU. P2 and P3 were run on both; the repeat agreed within one standard deviation (P2: 68.0, 50.6 and 98.3\,\% for CS-AttnNet, ResNet-50 and ViT-B/16; P3: 50.1, 96.5 and 97.3\,\%), and we report the CPU runs.
 
 \subsection{Main results}
 
@@ -109,15 +109,18 @@ The RGB baseline is far more sensitive to the illuminant: ResNet-50 loses 24.2\,
 \toprule
 Model & Unseen palette (\%) & Unseen number (\%) \\
 \midrule
-ResNet-50 & \TODO{} & \TODO{} \\
-ViT-B/16 & \TODO{} & \TODO{} \\
-CS-AttnNet & \TODO{} & \TODO{} \\
+ResNet-50 & 44.4\,$\pm$\,40.8 & 71.8\,$\pm$\,10.6 \\
+ViT-B/16 & \textbf{74.7\,$\pm$\,20.9} & \textbf{74.4\,$\pm$\,4.1} \\
+CS-AttnNet & 33.8\,$\pm$\,30.1 & 14.8\,$\pm$\,9.3 \\
+\midrule
+Traditional, simple (no training) & \multicolumn{2}{c}{70.8 (all 638 plates)} \\
+Traditional, full + EasyOCR & \multicolumn{2}{c}{47.2 (all 638 plates)} \\
 \bottomrule
 \end{tabular}
 \caption{\textbf{MM-Hallu ColorBlindnessEval}, exact-number accuracy. Unseen palette: leave-one-colour-configuration-out (5 runs); unseen number: 5 folds grouped by number.}
 \label{tab:mm}
 \end{table}
-\TODO{Results and discussion of \cref{tab:mm}: palette transfer, compositional generalisation to unseen numbers, and comparison with the traditional pipeline on the same plates.}
+MM-Hallu is where CS-AttnNet fails. On an unseen palette it reads 33.8\,\% of the numbers, below ResNet-50 (44.4\,\%) and far below the pretrained ViT-B/16 (74.7\,\%); all three vary strongly with the held-out palette, and palette 3 is the hardest for every model (4, 1 and 35\,\%). On unseen numbers, whose two digits have each been seen in other numbers, it reaches only 14.8\,\%, against 71.8 and 74.4\,\% for the baselines. The errors are concentrated in the tens slot: CS-AttnNet reads the units digit of 76.7\,\% of these plates but the tens digit of only 25.4\,\% (baselines: 84--88\,\% for both). The tens slot is blank on all 1,400 Kaggle plates and is learned only from about 500 two-digit MM-Hallu training plates, the same small-data regime in which CS-AttnNet already failed in P3. The learning-free pipelines of our companion report, which never see MM-Hallu, read 70.8\,\% (simple variant) and 47.2\,\% (full pipeline) of all 638 plates, more than CS-AttnNet in either protocol.
 
 \subsection{Limitations}
 All plates are synthetic, so the results say nothing yet about real clinical plates under real illumination.

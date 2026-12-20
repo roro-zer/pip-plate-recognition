@@ -1,0 +1,55 @@
+device: cuda
+low-data regime: train-frac 0.1 -> 96 epochs
+
+=== cs_attnnet | fold 0 | train 136 / test 348 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/96  loss 3.5562
+    epoch   9/96  loss 2.0470
+    epoch  18/96  loss 1.3610
+    epoch  27/96  loss 1.0991
+    epoch  36/96  loss 0.5758
+    epoch  45/96  loss 0.4268
+    epoch  54/96  loss 0.3998
+    epoch  63/96  loss 0.3717
+    epoch  72/96  loss 0.3749
+    epoch  81/96  loss 0.3728
+    epoch  90/96  loss 0.3718
+    {'model': 'cs_attnnet', 'fold': 0, 'n_train': 136, 'n_test': 348, 'acc': 0.5201, 'macro_f1': 0.5144, 'null_fa': 0.0, 'null_miss': 0.0032, 'params': 2190442, 'train_s': 30.9, 'latency_ms': 35.9046}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 1 | 136 | 348.0 ± 0.0 | 52.0 ± 0.0 | 51.4 ± 0.0 | 0.0 ± 0.0 | 0.3 ± 0.0 | 2,190,442 | 30.9 ± 0.0 | 35.9 ± 0.0 |
+
+=== cs_attnnet | fold 1 | train 136 / test 346 ===
+    epoch   1/96  loss 3.5320
+    epoch   9/96  loss 2.0510
+    epoch  18/96  loss 1.8408
+    epoch  27/96  loss 1.0479
+    epoch  36/96  loss 0.7347
+    epoch  45/96  loss 0.4504
+    epoch  54/96  loss 0.4055
+    epoch  63/96  loss 0.3719
+    epoch  72/96  loss 0.3681
+    epoch  81/96  loss 0.3661
+    epoch  90/96  loss 0.3644
+    {'model': 'cs_attnnet', 'fold': 1, 'n_train': 136, 'n_test': 346, 'acc': 0.4364, 'macro_f1': 0.4256, 'null_fa': 0.2903, 'null_miss': 0.0032, 'params': 2190442, 'train_s': 28.6}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 2 | 136 | 347.0 ± 1.0 | 47.8 ± 4.2 | 47.0 ± 4.4 | 14.5 ± 14.5 | 0.3 ± 0.0 | 2,190,442 | 29.8 ± 1.1 | 35.9 ± 0.0 |
+
+=== cs_attnnet | fold 2 | train 138 / test 316 ===
+    epoch   1/96  loss 3.4815
+    epoch   9/96  loss 1.9620
+    epoch  18/96  loss 1.4679
+    epoch  27/96  loss 0.9396
+    epoch  36/96  loss 0.5715
+    epoch  45/96  loss 0.4606
+    epoch  54/96  loss 0.3884
+    epoch  63/96  loss 0.3757
+    epoch  72/96  loss 0.3721
+    epoch  81/96  loss 0.3716
+    epoch  90/96  loss 0.3753
+    {'model': 'cs_attnnet', 'fold': 2, 'n_train': 138, 'n_test': 316, 'acc': 0.5475, 'macro_f1': 0.5413, 'null_fa': 0.0, 'null_miss': 0.0104, 'params': 2190442, 'train_s': 28.4}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet | 3 | 136 | 336.7 ± 14.6 | 50.1 ± 4.7 | 49.4 ± 4.9 | 9.7 ± 13.7 | 0.6 ± 0.3 | 2,190,442 | 29.3 ± 1.1 | 35.9 ± 0.0 |

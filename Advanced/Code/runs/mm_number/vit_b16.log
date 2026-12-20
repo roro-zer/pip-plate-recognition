@@ -1,0 +1,42 @@
+
+=== vit_b16 | number split 0 | train 1550 Kaggle + 510 MM / test 128 MM ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_mmhallu.py:89: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch 1/12 loss 2.8604
+    epoch 3/12 loss 1.1532
+    epoch 6/12 loss 0.7794
+    epoch 9/12 loss 0.6581
+    epoch 12/12 loss 0.6220
+    {'model': 'vit_b16', 'fold': 0, 'n_test': 128, 'acc': 0.7266, 'acc_tens': 0.9219, 'acc_units': 0.7969, 'acc_1digit': 1.0, 'acc_2digit': 0.6957, 'params': 85701909, 'train_s': 232.8}
+
+=== vit_b16 | number split 1 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 2.9330
+    epoch 3/12 loss 1.1335
+    epoch 6/12 loss 0.7654
+    epoch 9/12 loss 0.6604
+    epoch 12/12 loss 0.6213
+    {'model': 'vit_b16', 'fold': 1, 'n_test': 128, 'acc': 0.7969, 'acc_tens': 0.8906, 'acc_units': 0.9062, 'acc_1digit': 0.95, 'acc_2digit': 0.7685, 'params': 85701909, 'train_s': 234.5}
+
+=== vit_b16 | number split 2 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 2.8236
+    epoch 3/12 loss 1.1814
+    epoch 6/12 loss 0.7576
+    epoch 9/12 loss 0.6504
+    epoch 12/12 loss 0.6164
+    {'model': 'vit_b16', 'fold': 2, 'n_test': 128, 'acc': 0.7891, 'acc_tens': 0.875, 'acc_units': 0.9062, 'acc_1digit': 0.7692, 'acc_2digit': 0.7913, 'params': 85701909, 'train_s': 234.9}
+
+=== vit_b16 | number split 3 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 2.9953
+    epoch 3/12 loss 1.1619
+    epoch 6/12 loss 0.7758
+    epoch 9/12 loss 0.6455
+    epoch 12/12 loss 0.6180
+    {'model': 'vit_b16', 'fold': 3, 'n_test': 127, 'acc': 0.7087, 'acc_tens': 0.8661, 'acc_units': 0.8346, 'acc_1digit': 0.8462, 'acc_2digit': 0.693, 'params': 85701909, 'train_s': 235.1}
+
+=== vit_b16 | number split 4 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 2.7312
+    epoch 3/12 loss 1.1091
+    epoch 6/12 loss 0.7411
+    epoch 9/12 loss 0.6368
+    epoch 12/12 loss 0.6116
+    {'model': 'vit_b16', 'fold': 4, 'n_test': 127, 'acc': 0.7008, 'acc_tens': 0.8504, 'acc_units': 0.8504, 'acc_1digit': 0.6667, 'acc_2digit': 0.7025, 'params': 85701909, 'train_s': 236.3}

@@ -1,0 +1,42 @@
+
+=== cs_attnnet | number split 0 | train 1550 Kaggle + 510 MM / test 128 MM ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_mmhallu.py:89: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch 1/12 loss 3.3472
+    epoch 3/12 loss 2.8263
+    epoch 6/12 loss 1.8814
+    epoch 9/12 loss 1.2418
+    epoch 12/12 loss 1.0896
+    {'model': 'cs_attnnet', 'fold': 0, 'n_test': 128, 'acc': 0.0703, 'acc_tens': 0.2891, 'acc_units': 0.3047, 'acc_1digit': 0.1538, 'acc_2digit': 0.0609, 'params': 2188378, 'train_s': 62.3}
+
+=== cs_attnnet | number split 1 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 3.3392
+    epoch 3/12 loss 2.9239
+    epoch 6/12 loss 1.7981
+    epoch 9/12 loss 1.3015
+    epoch 12/12 loss 1.1231
+    {'model': 'cs_attnnet', 'fold': 1, 'n_test': 128, 'acc': 0.1094, 'acc_tens': 0.2969, 'acc_units': 0.7266, 'acc_1digit': 0.25, 'acc_2digit': 0.0833, 'params': 2188378, 'train_s': 59.8}
+
+=== cs_attnnet | number split 2 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 3.3291
+    epoch 3/12 loss 2.5394
+    epoch 6/12 loss 1.5359
+    epoch 9/12 loss 1.1020
+    epoch 12/12 loss 1.0015
+    {'model': 'cs_attnnet', 'fold': 2, 'n_test': 128, 'acc': 0.1094, 'acc_tens': 0.125, 'acc_units': 0.9375, 'acc_1digit': 0.8462, 'acc_2digit': 0.0261, 'params': 2188378, 'train_s': 60.3}
+
+=== cs_attnnet | number split 3 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 3.3199
+    epoch 3/12 loss 2.6595
+    epoch 6/12 loss 1.5700
+    epoch 9/12 loss 1.0137
+    epoch 12/12 loss 0.9178
+    {'model': 'cs_attnnet', 'fold': 3, 'n_test': 127, 'acc': 0.1181, 'acc_tens': 0.1811, 'acc_units': 0.9134, 'acc_1digit': 0.5385, 'acc_2digit': 0.0702, 'params': 2188378, 'train_s': 60.1}
+
+=== cs_attnnet | number split 4 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 3.3097
+    epoch 3/12 loss 2.1954
+    epoch 6/12 loss 1.3012
+    epoch 9/12 loss 0.9062
+    epoch 12/12 loss 0.8180
+    {'model': 'cs_attnnet', 'fold': 4, 'n_test': 127, 'acc': 0.3307, 'acc_tens': 0.378, 'acc_units': 0.9528, 'acc_1digit': 0.5, 'acc_2digit': 0.3223, 'params': 2188378, 'train_s': 59.9}

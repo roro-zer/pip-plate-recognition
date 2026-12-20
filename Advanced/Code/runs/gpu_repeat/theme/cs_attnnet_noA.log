@@ -1,0 +1,83 @@
+device: cuda
+
+=== cs_attnnet_noA | fold 0 | train 990 / test 96 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\utils\tensor_numpy.cpp:219.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch   1/12  loss 3.8129
+    epoch   2/12  loss 2.9366
+    epoch   3/12  loss 2.8024
+    epoch   4/12  loss 2.7834
+    epoch   5/12  loss 2.7698
+    epoch   6/12  loss 2.7460
+    epoch   7/12  loss 2.7430
+    epoch   8/12  loss 2.7315
+    epoch   9/12  loss 2.7265
+    epoch  10/12  loss 2.7230
+    epoch  11/12  loss 2.7166
+    epoch  12/12  loss 2.7094
+    {'model': 'cs_attnnet_noA', 'fold': 0, 'n_train': 990, 'n_test': 96, 'acc': 0.1354, 'macro_f1': 0.0217, 'null_fa': 0.0, 'null_miss': 1.0, 'params': 2190442, 'train_s': 29.4, 'latency_ms': 37.2997}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 1 | 990 | 96.0 ± 0.0 | 13.5 ± 0.0 | 2.2 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 29.4 ± 0.0 | 37.3 ± 0.0 |
+
+=== cs_attnnet_noA | fold 1 | train 1031 / test 81 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch   1/12  loss 4.0494
+    epoch   2/12  loss 2.7988
+    epoch   3/12  loss 2.7604
+    epoch   4/12  loss 2.7386
+    epoch   5/12  loss 2.7587
+    epoch   6/12  loss 2.7603
+    epoch   7/12  loss 2.8485
+    epoch   8/12  loss 2.7837
+    epoch   9/12  loss 2.7793
+    epoch  10/12  loss 2.7752
+    epoch  11/12  loss 2.7354
+    epoch  12/12  loss 2.7332
+    {'model': 'cs_attnnet_noA', 'fold': 1, 'n_train': 1031, 'n_test': 81, 'acc': 0.0617, 'macro_f1': 0.0106, 'null_fa': 0.0, 'null_miss': 1.0, 'params': 2190442, 'train_s': 28.5}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 2 | 990 | 88.5 ± 7.5 | 9.9 ± 3.7 | 1.6 ± 0.6 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 28.9 ± 0.4 | 37.3 ± 0.0 |
+
+=== cs_attnnet_noA | fold 2 | train 1047 / test 79 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch   1/12  loss 4.0760
+    epoch   2/12  loss 2.9754
+    epoch   3/12  loss 2.8729
+    epoch   4/12  loss 2.8766
+    epoch   5/12  loss 2.8559
+    epoch   6/12  loss 3.0084
+    epoch   7/12  loss 2.8905
+    epoch   8/12  loss 2.8803
+    epoch   9/12  loss 2.8691
+    epoch  10/12  loss 2.8531
+    epoch  11/12  loss 2.8467
+    epoch  12/12  loss 2.8494
+    {'model': 'cs_attnnet_noA', 'fold': 2, 'n_train': 1047, 'n_test': 79, 'acc': 0.0886, 'macro_f1': 0.0148, 'null_fa': 0.0, 'null_miss': 1.0, 'params': 2190442, 'train_s': 28.8}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 3 | 990 | 85.3 ± 7.6 | 9.5 ± 3.0 | 1.6 ± 0.5 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 28.9 ± 0.4 | 37.3 ± 0.0 |
+
+=== cs_attnnet_noA | fold 3 | train 1007 / test 87 ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_cs_attnnet.py:151: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch   1/12  loss 4.1660
+    epoch   2/12  loss 2.9686
+    epoch   3/12  loss 2.8487
+    epoch   4/12  loss 2.8759
+    epoch   5/12  loss 2.8993
+    epoch   6/12  loss 2.9218
+    epoch   7/12  loss 2.8913
+    epoch   8/12  loss 2.8791
+    epoch   9/12  loss 2.8634
+    epoch  10/12  loss 2.8543
+    epoch  11/12  loss 2.8549
+    epoch  12/12  loss 2.8441
+    {'model': 'cs_attnnet_noA', 'fold': 3, 'n_train': 1007, 'n_test': 87, 'acc': 0.069, 'macro_f1': 0.0117, 'null_fa': 0.0, 'null_miss': 1.0, 'params': 2190442, 'train_s': 27.6}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 4 | 990 | 85.8 ± 6.6 | 8.9 ± 2.9 | 1.5 ± 0.4 | 0.0 ± 0.0 | 100.0 ± 0.0 | 2,190,442 | 28.6 ± 0.6 | 37.3 ± 0.0 |

@@ -1,0 +1,42 @@
+
+=== resnet50 | number split 0 | train 1550 Kaggle + 510 MM / test 128 MM ===
+C:\Users\rosla\OneDrive\Desktop\SJTU\CS7303 Image processing\project 1\pip-plate-recognition\Advanced\Code\train_mmhallu.py:89: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  scaler.step(opt); scaler.update(); sched.step()
+    epoch 1/12 loss 3.7841
+    epoch 3/12 loss 2.0190
+    epoch 6/12 loss 1.1930
+    epoch 9/12 loss 0.7346
+    epoch 12/12 loss 0.6572
+    {'model': 'resnet50', 'fold': 0, 'n_test': 128, 'acc': 0.7188, 'acc_tens': 0.9062, 'acc_units': 0.8125, 'acc_1digit': 0.6923, 'acc_2digit': 0.7217, 'params': 23551061, 'train_s': 83.8}
+
+=== resnet50 | number split 1 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 3.7298
+    epoch 3/12 loss 2.2299
+    epoch 6/12 loss 1.0520
+    epoch 9/12 loss 0.6887
+    epoch 12/12 loss 0.6229
+    {'model': 'resnet50', 'fold': 1, 'n_test': 128, 'acc': 0.875, 'acc_tens': 0.9453, 'acc_units': 0.9297, 'acc_1digit': 1.0, 'acc_2digit': 0.8519, 'params': 23551061, 'train_s': 84.2}
+
+=== resnet50 | number split 2 | train 1550 Kaggle + 510 MM / test 128 MM ===
+    epoch 1/12 loss 3.7739
+    epoch 3/12 loss 2.1962
+    epoch 6/12 loss 1.1180
+    epoch 9/12 loss 0.7365
+    epoch 12/12 loss 0.6651
+    {'model': 'resnet50', 'fold': 2, 'n_test': 128, 'acc': 0.6641, 'acc_tens': 0.8203, 'acc_units': 0.8359, 'acc_1digit': 0.2308, 'acc_2digit': 0.713, 'params': 23551061, 'train_s': 84.4}
+
+=== resnet50 | number split 3 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 3.6209
+    epoch 3/12 loss 2.3484
+    epoch 6/12 loss 1.0723
+    epoch 9/12 loss 0.7024
+    epoch 12/12 loss 0.6326
+    {'model': 'resnet50', 'fold': 3, 'n_test': 127, 'acc': 0.7717, 'acc_tens': 0.9528, 'acc_units': 0.8189, 'acc_1digit': 0.1538, 'acc_2digit': 0.8421, 'params': 23551061, 'train_s': 84.7}
+
+=== resnet50 | number split 4 | train 1550 Kaggle + 511 MM / test 127 MM ===
+    epoch 1/12 loss 3.8617
+    epoch 3/12 loss 2.6732
+    epoch 6/12 loss 1.2067
+    epoch 9/12 loss 0.7747
+    epoch 12/12 loss 0.6601
+    {'model': 'resnet50', 'fold': 4, 'n_test': 127, 'acc': 0.5591, 'acc_tens': 0.7402, 'acc_units': 0.811, 'acc_1digit': 0.0, 'acc_2digit': 0.5868, 'params': 23551061, 'train_s': 85.0}
