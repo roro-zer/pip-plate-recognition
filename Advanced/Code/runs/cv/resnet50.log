@@ -3,3 +3,91 @@ device: cpu
 === resnet50 | fold 0 | train 1352 / test 348 ===
 /home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
   rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/12  loss 2.9615
+    epoch   2/12  loss 2.9887
+    epoch   3/12  loss 2.1426
+    epoch   4/12  loss 1.0924
+    epoch   5/12  loss 0.6262
+    epoch   6/12  loss 0.4947
+    epoch   7/12  loss 0.4253
+    epoch   8/12  loss 0.3961
+    epoch   9/12  loss 0.3760
+    epoch  10/12  loss 0.3662
+    epoch  11/12  loss 0.3649
+    epoch  12/12  loss 0.3617
+    {'model': 'resnet50', 'fold': 0, 'n_train': 1352, 'n_test': 348, 'acc': 0.9943, 'macro_f1': 0.9944, 'null_fa': 0.0, 'null_miss': 0.0032, 'params': 23583845, 'train_s': 378.9, 'acc_clean_raw': 1.0, 'acc_illuminant': 0.73, 'dacc_illuminant': -0.27, 'acc_noise': 1.0, 'dacc_noise': 0.0, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.0, 'acc_downsample': 1.0, 'dacc_downsample': 0.0, 'latency_ms': 24.8673}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 1 | 1,352 | 348.0 ± 0.0 | 99.4 ± 0.0 | 99.4 ± 0.0 | 0.0 ± 0.0 | 0.3 ± 0.0 | 23,583,845 | 378.9 ± 0.0 | 100.0 ± 0.0 | 73.0 ± 0.0 | -27.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 24.9 ± 0.0 |
+
+=== resnet50 | fold 1 | train 1354 / test 346 ===
+    epoch   1/12  loss 2.8554
+    epoch   2/12  loss 2.9353
+    epoch   3/12  loss 2.3020
+    epoch   4/12  loss 1.2248
+    epoch   5/12  loss 0.6939
+    epoch   6/12  loss 0.5262
+    epoch   7/12  loss 0.4881
+    epoch   8/12  loss 0.4199
+    epoch   9/12  loss 0.3764
+    epoch  10/12  loss 0.3679
+    epoch  11/12  loss 0.3644
+    epoch  12/12  loss 0.3621
+    {'model': 'resnet50', 'fold': 1, 'n_train': 1354, 'n_test': 346, 'acc': 0.9538, 'macro_f1': 0.9544, 'null_fa': 0.0, 'null_miss': 0.0095, 'params': 23583845, 'train_s': 370.4, 'acc_clean_raw': 0.96, 'acc_illuminant': 0.73, 'dacc_illuminant': -0.23, 'acc_noise': 0.97, 'dacc_noise': 0.01, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.04, 'acc_downsample': 0.99, 'dacc_downsample': 0.03}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 2 | 1,352 | 347.0 ± 1.0 | 97.4 ± 2.0 | 97.4 ± 2.0 | 0.0 ± 0.0 | 0.6 ± 0.3 | 23,583,845 | 374.6 ± 4.2 | 98.0 ± 2.0 | 73.0 ± 0.0 | -25.0 ± 2.0 | 98.5 ± 1.5 | 0.5 ± 0.5 | 100.0 ± 0.0 | 2.0 ± 2.0 | 99.5 ± 0.5 | 1.5 ± 1.5 | 24.9 ± 0.0 |
+
+=== resnet50 | fold 2 | train 1384 / test 316 ===
+    epoch   1/12  loss 2.8816
+    epoch   2/12  loss 2.6848
+    epoch   3/12  loss 1.2217
+    epoch   4/12  loss 0.7007
+    epoch   5/12  loss 0.5790
+    epoch   6/12  loss 0.4591
+    epoch   7/12  loss 0.4062
+    epoch   8/12  loss 0.3792
+    epoch   9/12  loss 0.3709
+    epoch  10/12  loss 0.3650
+    epoch  11/12  loss 0.3587
+    epoch  12/12  loss 0.3585
+    {'model': 'resnet50', 'fold': 2, 'n_train': 1384, 'n_test': 316, 'acc': 0.962, 'macro_f1': 0.9643, 'null_fa': 0.0, 'null_miss': 0.0382, 'params': 23583845, 'train_s': 390.7, 'acc_clean_raw': 0.98, 'acc_illuminant': 0.83, 'dacc_illuminant': -0.15, 'acc_noise': 1.0, 'dacc_noise': 0.02, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.02, 'acc_downsample': 1.0, 'dacc_downsample': 0.02}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 3 | 1,352 | 336.7 ± 14.6 | 97.0 ± 1.7 | 97.1 ± 1.7 | 0.0 ± 0.0 | 1.7 ± 1.5 | 23,583,845 | 380.0 ± 8.3 | 98.0 ± 1.6 | 76.3 ± 4.7 | -21.7 ± 5.0 | 99.0 ± 1.4 | 1.0 ± 0.8 | 100.0 ± 0.0 | 2.0 ± 1.6 | 99.7 ± 0.5 | 1.7 ± 1.2 | 24.9 ± 0.0 |
+
+=== resnet50 | fold 3 | train 1342 / test 358 ===
+    epoch   1/12  loss 2.9780
+    epoch   2/12  loss 2.6919
+    epoch   3/12  loss 1.3328
+    epoch   4/12  loss 0.7949
+    epoch   5/12  loss 0.5885
+    epoch   6/12  loss 0.4726
+    epoch   7/12  loss 0.4001
+    epoch   8/12  loss 0.3850
+    epoch   9/12  loss 0.3665
+    epoch  10/12  loss 0.3612
+    epoch  11/12  loss 0.3619
+    epoch  12/12  loss 0.3586
+    {'model': 'resnet50', 'fold': 3, 'n_train': 1342, 'n_test': 358, 'acc': 0.9246, 'macro_f1': 0.9283, 'null_fa': 0.0, 'null_miss': 0.0456, 'params': 23583845, 'train_s': 370.9, 'acc_clean_raw': 0.93, 'acc_illuminant': 0.61, 'dacc_illuminant': -0.32, 'acc_noise': 0.95, 'dacc_noise': 0.02, 'acc_jpeg': 0.97, 'dacc_jpeg': 0.04, 'acc_downsample': 0.97, 'dacc_downsample': 0.04}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 4 | 1,352 | 342.0 ± 15.7 | 95.9 ± 2.5 | 96.0 ± 2.4 | 0.0 ± 0.0 | 2.4 ± 1.8 | 23,583,845 | 377.7 ± 8.2 | 96.8 ± 2.6 | 72.5 ± 7.8 | -24.3 ± 6.2 | 98.0 ± 2.1 | 1.2 ± 0.8 | 99.2 ± 1.3 | 2.5 ± 1.7 | 99.0 ± 1.2 | 2.2 ± 1.5 | 24.9 ± 0.0 |
+
+=== resnet50 | fold 4 | train 1368 / test 332 ===
+    epoch   1/12  loss 2.8866
+    epoch   2/12  loss 2.8267
+    epoch   3/12  loss 1.6432
+    epoch   4/12  loss 0.8835
+    epoch   5/12  loss 0.6426
+    epoch   6/12  loss 0.4732
+    epoch   7/12  loss 0.4340
+    epoch   8/12  loss 0.3886
+    epoch   9/12  loss 0.3751
+    epoch  10/12  loss 0.3633
+    epoch  11/12  loss 0.3603
+    epoch  12/12  loss 0.3581
+    {'model': 'resnet50', 'fold': 4, 'n_train': 1368, 'n_test': 332, 'acc': 0.9789, 'macro_f1': 0.9788, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 393.7, 'acc_clean_raw': 0.98, 'acc_illuminant': 0.74, 'dacc_illuminant': -0.24, 'acc_noise': 0.99, 'dacc_noise': 0.01, 'acc_jpeg': 0.99, 'dacc_jpeg': 0.01, 'acc_downsample': 1.0, 'dacc_downsample': 0.02}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 5 | 1,352 | 340.0 ± 14.6 | 96.3 ± 2.4 | 96.4 ± 2.2 | 0.0 ± 0.0 | 1.9 ± 1.9 | 23,583,845 | 380.9 ± 9.7 | 97.0 ± 2.4 | 72.8 ± 7.0 | -24.2 ± 5.6 | 98.2 ± 1.9 | 1.2 ± 0.7 | 99.2 ± 1.2 | 2.2 ± 1.6 | 99.2 ± 1.2 | 2.2 ± 1.3 | 24.9 ± 0.0 |

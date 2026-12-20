@@ -1,0 +1,3 @@
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 5 | 1,352 | 340.0 ± 14.6 | 96.3 ± 2.4 | 96.4 ± 2.2 | 0.0 ± 0.0 | 1.9 ± 1.9 | 23,583,845 | 380.9 ± 9.7 | 97.0 ± 2.4 | 72.8 ± 7.0 | -24.2 ± 5.6 | 98.2 ± 1.9 | 1.2 ± 0.7 | 99.2 ± 1.2 | 2.2 ± 1.6 | 99.2 ± 1.2 | 2.2 ± 1.3 | 24.9 ± 0.0 |

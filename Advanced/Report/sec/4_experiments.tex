@@ -40,7 +40,7 @@ Latencies are measured on one 4-core CPU. \TODO{hardware used for ResNet-50 / Vi
 Model & P1 acc. (\%) & P1 macro-F1 & Null FA (\%) & P2 unseen theme (\%) & P3 10\% data (\%) & Params & Latency (ms) \\
 \midrule
 Tesseract on the raw plate & 2.9 & -- & -- & -- & -- & -- & -- \\
-ResNet-50 (scratch) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 23.6\,M & \TODO{} \\
+ResNet-50 (scratch) & 96.3\,$\pm$\,2.4 & 96.4\,$\pm$\,2.2 & 0.0\,$\pm$\,0.0 & \TODO{} & \TODO{} & 23.6\,M & 25 \\
 ViT-B/16 (ImageNet) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 85.8\,M & \TODO{} \\
 \textbf{CS-AttnNet (ours)} & \textbf{98.0\,$\pm$\,1.4} & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & \TODO{} & \TODO{} & 2.2\,M & 21 \\
 \quad w/o Stream A (chromatic) & 18.1\,$\pm$\,0.5 & 13.1\,$\pm$\,1.7 & 4.7\,$\pm$\,1.7 & \TODO{} & -- & 2.2\,M & 26 \\
@@ -54,7 +54,7 @@ ViT-B/16 (ImageNet) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 85.8\,M 
 \Cref{tab:main} summarises the results. Plain OCR reads almost no plate (2.9\%), which confirms that the task cannot be solved by luminance-based text reading.
 CS-AttnNet reaches \textbf{98.0\,\%} top-1 accuracy under font-grouped cross-validation, with a standard deviation of 1.4 points across folds (95.3--99.1\,\%), and never reads a character on a Null plate.
 It does so with 2.2\,M parameters, $10\times$ fewer than ResNet-50 and $39\times$ fewer than ViT-B/16, and needs 21\,ms per plate on a CPU, most of it in feature extraction.
-\TODO{Compare with ResNet-50 and ViT-B/16 once their runs finish: accuracy gap, and whether the gap grows under P2 and P3, where explicit inductive biases are expected to matter most.}
+A ResNet-50 trained from scratch on the same RGB plates reaches 96.3\,\%: 1.7 points below CS-AttnNet with $10\times$ more parameters, and with a 2.4-point fold-to-fold spread. \TODO{ViT-B/16, and whether the gap grows under P2 and P3, where explicit inductive biases are expected to matter most.}
 
 \begin{figure}[t]
 \centering
@@ -95,7 +95,7 @@ Stream A + B & 45.4 & \textbf{19.2} \\
 \end{figure}
 Sensor noise, JPEG compression and $2\times$ downsampling leave CS-AttnNet essentially unchanged ($\Delta$Acc of 0.0, $-0.6$ and 0.0 points, \cref{fig:robust}): the dot colours survive these corruptions, and the stride-16 encoder never resolves single pixels.
 The warm illuminant cast costs 10.0\,$\pm$\,2.5 points. White balancing should cancel a pure per-channel gain, but it estimates the gain from the white paper, whose red channel is clipped at 255 by the 1.12 gain: the red cast is therefore never measured and every dot keeps it, shifting the red-green opponent axis on which most figures are encoded.
-\TODO{Compare $\Delta$Acc with ResNet-50 and ViT-B/16.}
+The RGB baseline is far more sensitive to the illuminant: ResNet-50 loses 24.2\,$\pm$\,5.6 points under the same cast, more than twice CS-AttnNet's loss, because it must learn colour constancy from 1,350 plates, whereas the opponent residuals of Stream A are measured relative to each plate's own median chroma and normalised by its spread. The other corruptions do not hurt it either (noise, JPEG and downsampling even add 1--2 points, acting as a mild test-time smoothing). \TODO{ViT-B/16.}
 
 \subsection{Multi-digit plates (MM-Hallu)}
 \begin{table}[t]
