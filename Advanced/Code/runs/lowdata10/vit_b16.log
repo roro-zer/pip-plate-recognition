@@ -1,0 +1,55 @@
+device: cpu
+low-data regime: train-frac 0.1 -> 96 epochs
+
+=== vit_b16 | fold 0 | train 136 / test 348 ===
+/home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/96  loss 3.2555
+    epoch   9/96  loss 0.5971
+    epoch  18/96  loss 0.3681
+    epoch  27/96  loss 0.3707
+    epoch  36/96  loss 0.3719
+    epoch  45/96  loss 0.3539
+    epoch  54/96  loss 0.3484
+    epoch  63/96  loss 0.3506
+    epoch  72/96  loss 0.3476
+    epoch  81/96  loss 0.3525
+    epoch  90/96  loss 0.3499
+    {'model': 'vit_b16', 'fold': 0, 'n_train': 136, 'n_test': 348, 'acc': 0.9598, 'macro_f1': 0.9593, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 815.8, 'latency_ms': 44.8937}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 1 | 136 | 348.0 ± 0.0 | 96.0 ± 0.0 | 95.9 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 815.8 ± 0.0 | 44.9 ± 0.0 |
+
+=== vit_b16 | fold 1 | train 136 / test 346 ===
+    epoch   1/96  loss 3.2987
+    epoch   9/96  loss 0.6065
+    epoch  18/96  loss 0.3752
+    epoch  27/96  loss 0.3574
+    epoch  36/96  loss 0.3720
+    epoch  45/96  loss 0.3492
+    epoch  54/96  loss 0.3510
+    epoch  63/96  loss 0.3488
+    epoch  72/96  loss 0.3503
+    epoch  81/96  loss 0.3548
+    epoch  90/96  loss 0.3478
+    {'model': 'vit_b16', 'fold': 1, 'n_train': 136, 'n_test': 346, 'acc': 0.9884, 'macro_f1': 0.9878, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 828.8}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 2 | 136 | 347.0 ± 1.0 | 97.4 ± 1.4 | 97.4 ± 1.4 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 822.3 ± 6.5 | 44.9 ± 0.0 |
+
+=== vit_b16 | fold 2 | train 138 / test 316 ===
+    epoch   1/96  loss 3.2657
+    epoch   9/96  loss 0.8132
+    epoch  18/96  loss 0.4284
+    epoch  27/96  loss 0.4246
+    epoch  36/96  loss 0.3781
+    epoch  45/96  loss 0.3552
+    epoch  54/96  loss 0.3520
+    epoch  63/96  loss 0.3484
+    epoch  72/96  loss 0.3489
+    epoch  81/96  loss 0.3511
+    epoch  90/96  loss 0.3485
+    {'model': 'vit_b16', 'fold': 2, 'n_train': 138, 'n_test': 316, 'acc': 0.9747, 'macro_f1': 0.9743, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 849.8}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 3 | 136 | 336.7 ± 14.6 | 97.4 ± 1.2 | 97.4 ± 1.2 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 831.5 ± 14.0 | 44.9 ± 0.0 |

@@ -9,3 +9,6 @@
 === 12:30:40 runs/theme/cs_attnnet_noB --protocol theme --folds 0 1 2 3 --skip-robustness
 === 12:37:41 runs/theme/cs_attnnet_noA --protocol theme --folds 0 1 2 3 --skip-robustness
 === 12:45:20 runs/lowdata10/cs_attnnet --train-frac 0.1 --folds 0 1 2 --skip-robustness
+=== 12:51:02 runs/lowdata10/resnet50 --train-frac 0.1 --folds 0 1 2 --skip-robustness
+=== 13:08:08 runs/lowdata10/vit_b16 --train-frac 0.1 --folds 0 1 2 --skip-robustness
+=== 13:50:09 runs/mm_color/cs_attnnet

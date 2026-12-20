@@ -1,0 +1,55 @@
+device: cpu
+low-data regime: train-frac 0.1 -> 96 epochs
+
+=== resnet50 | fold 0 | train 136 / test 348 ===
+/home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/96  loss 3.2327
+    epoch   9/96  loss 2.7805
+    epoch  18/96  loss 1.0963
+    epoch  27/96  loss 0.5309
+    epoch  36/96  loss 0.4362
+    epoch  45/96  loss 0.4270
+    epoch  54/96  loss 0.3789
+    epoch  63/96  loss 0.3702
+    epoch  72/96  loss 0.3591
+    epoch  81/96  loss 0.3560
+    epoch  90/96  loss 0.3555
+    {'model': 'resnet50', 'fold': 0, 'n_train': 136, 'n_test': 348, 'acc': 0.9828, 'macro_f1': 0.9834, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 344.4, 'latency_ms': 23.6162}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 1 | 136 | 348.0 ± 0.0 | 98.3 ± 0.0 | 98.3 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 23,583,845 | 344.4 ± 0.0 | 23.6 ± 0.0 |
+
+=== resnet50 | fold 1 | train 136 / test 346 ===
+    epoch   1/96  loss 3.0923
+    epoch   9/96  loss 2.7333
+    epoch  18/96  loss 0.8883
+    epoch  27/96  loss 0.5085
+    epoch  36/96  loss 0.4823
+    epoch  45/96  loss 0.4408
+    epoch  54/96  loss 0.3723
+    epoch  63/96  loss 0.3637
+    epoch  72/96  loss 0.3602
+    epoch  81/96  loss 0.3544
+    epoch  90/96  loss 0.3527
+    {'model': 'resnet50', 'fold': 1, 'n_train': 136, 'n_test': 346, 'acc': 0.9451, 'macro_f1': 0.9474, 'null_fa': 0.0, 'null_miss': 0.0222, 'params': 23583845, 'train_s': 342.1}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 2 | 136 | 347.0 ± 1.0 | 96.4 ± 1.9 | 96.5 ± 1.8 | 0.0 ± 0.0 | 1.1 ± 1.1 | 23,583,845 | 343.2 ± 1.1 | 23.6 ± 0.0 |
+
+=== resnet50 | fold 2 | train 138 / test 316 ===
+    epoch   1/96  loss 3.5227
+    epoch   9/96  loss 2.6625
+    epoch  18/96  loss 0.7997
+    epoch  27/96  loss 0.5401
+    epoch  36/96  loss 0.4463
+    epoch  45/96  loss 0.3952
+    epoch  54/96  loss 0.3706
+    epoch  63/96  loss 0.3616
+    epoch  72/96  loss 0.3594
+    epoch  81/96  loss 0.3566
+    epoch  90/96  loss 0.3515
+    {'model': 'resnet50', 'fold': 2, 'n_train': 138, 'n_test': 316, 'acc': 0.9589, 'macro_f1': 0.9582, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 324.9}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 3 | 136 | 336.7 ± 14.6 | 96.2 ± 1.6 | 96.3 ± 1.5 | 0.0 ± 0.0 | 0.7 ± 1.0 | 23,583,845 | 337.1 ± 8.7 | 23.6 ± 0.0 |
