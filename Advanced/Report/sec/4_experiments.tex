@@ -40,9 +40,9 @@ Latencies are measured on one 4-core CPU. \TODO{hardware used for ResNet-50 / Vi
 Model & P1 acc. (\%) & P1 macro-F1 & Null FA (\%) & P2 unseen theme (\%) & P3 10\% data (\%) & Params & Latency (ms) \\
 \midrule
 Tesseract on the raw plate & 2.9 & -- & -- & -- & -- & -- & -- \\
-ResNet-50 (scratch) & 96.3\,$\pm$\,2.4 & 96.4\,$\pm$\,2.2 & 0.0\,$\pm$\,0.0 & \TODO{} & \TODO{} & 23.6\,M & 25 \\
-ViT-B/16 (ImageNet) & \textbf{99.1\,$\pm$\,1.0} & \textbf{99.2\,$\pm$\,0.9} & \textbf{0.0\,$\pm$\,0.0} & \TODO{} & \TODO{} & 85.8\,M & 44 \\
-\textbf{CS-AttnNet (ours)} & 98.0\,$\pm$\,1.4 & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & \TODO{} & \TODO{} & 2.2\,M & 21 \\
+ResNet-50 (scratch) & 96.3\,$\pm$\,2.4 & 96.4\,$\pm$\,2.2 & 0.0\,$\pm$\,0.0 & 56.2\,$\pm$\,44.3 & \TODO{} & 23.6\,M & 25 \\
+ViT-B/16 (ImageNet) & \textbf{99.1\,$\pm$\,1.0} & \textbf{99.2\,$\pm$\,0.9} & \textbf{0.0\,$\pm$\,0.0} & \textbf{99.2\,$\pm$\,0.9} & \TODO{} & 85.8\,M & 44 \\
+\textbf{CS-AttnNet (ours)} & 98.0\,$\pm$\,1.4 & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & 73.8\,$\pm$\,22.9 & \TODO{} & 2.2\,M & 21 \\
 \quad w/o Stream A (chromatic) & 18.1\,$\pm$\,0.5 & 13.1\,$\pm$\,1.7 & 4.7\,$\pm$\,1.7 & \TODO{} & -- & 2.2\,M & 26 \\
 \quad w/o Stream B (spatial) & 96.3\,$\pm$\,2.9 & 96.4\,$\pm$\,2.9 & 0.0\,$\pm$\,0.0 & \TODO{} & -- & 2.2\,M & 24 \\
 \bottomrule
@@ -54,7 +54,9 @@ ViT-B/16 (ImageNet) & \textbf{99.1\,$\pm$\,1.0} & \textbf{99.2\,$\pm$\,0.9} & \t
 \Cref{tab:main} summarises the results. Plain OCR reads almost no plate (2.9\%), which confirms that the task cannot be solved by luminance-based text reading.
 CS-AttnNet reaches \textbf{98.0\,\%} top-1 accuracy under font-grouped cross-validation, with a standard deviation of 1.4 points across folds (95.3--99.1\,\%), and never reads a character on a Null plate.
 It does so with 2.2\,M parameters, $10\times$ fewer than ResNet-50 and $39\times$ fewer than ViT-B/16, and needs 21\,ms per plate on a CPU, most of it in feature extraction.
-A ResNet-50 trained from scratch on the same RGB plates reaches 96.3\,\%: 1.7 points below CS-AttnNet with $10\times$ more parameters, and with a 2.4-point fold-to-fold spread. The ImageNet-pretrained ViT-B/16 is the most accurate model (99.1\,\%), 1.1 points above CS-AttnNet. It starts from features learned on 1.3\,M natural images, has $39\times$ more parameters and takes twice as long per plate (44\,ms). Among models trained only on the 1,400 plates, CS-AttnNet is the most accurate. \TODO{Whether the ranking changes under P2 and P3.}
+A ResNet-50 trained from scratch on the same RGB plates reaches 96.3\,\%: 1.7 points below CS-AttnNet with $10\times$ more parameters, and with a 2.4-point fold-to-fold spread. The ImageNet-pretrained ViT-B/16 is the most accurate model (99.1\,\%), 1.1 points above CS-AttnNet. It starts from features learned on 1.3\,M natural images, has $39\times$ more parameters and takes twice as long per plate (44\,ms). Among models trained only on the 1,400 plates, CS-AttnNet is the most accurate.
+
+An unseen colour theme (P2) is much harder than an unseen font. CS-AttnNet reads 73.8\,\% of such plates (84.4, 79.0, 96.2 and 35.6\,\% for themes 1--4), against 56.2\,\% for ResNet-50, whose runs are all-or-nothing (3.1, 100, 21.5 and 100\,\%) and which reads a figure on every Null plate when theme 1 is held out (86\,\% for theme 3). The palette normalisation of Stream A thus transfers to new palettes better than raw RGB learned from scratch, but not completely: with theme 4 held out, the model answers Null on a quarter of the real plates, as if the unseen opponent axis looked like a colour-permuted plate. The pretrained ViT-B/16 is unaffected (99.2\,\%): with only three themes to learn from, prior exposure to natural colour variation matters more than any built-in normalisation. \TODO{P3.}
 
 \begin{figure}[t]
 \centering

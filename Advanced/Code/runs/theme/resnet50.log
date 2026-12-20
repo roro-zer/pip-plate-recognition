@@ -1,0 +1,75 @@
+device: cpu
+
+=== resnet50 | fold 0 | train 990 / test 96 ===
+/home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
+  rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/12  loss 2.9470
+    epoch   2/12  loss 2.9985
+    epoch   3/12  loss 1.9437
+    epoch   4/12  loss 0.9816
+    epoch   5/12  loss 0.6386
+    epoch   6/12  loss 0.5626
+    epoch   7/12  loss 0.4381
+    epoch   8/12  loss 0.3954
+    epoch   9/12  loss 0.3765
+    epoch  10/12  loss 0.3685
+    epoch  11/12  loss 0.3652
+    epoch  12/12  loss 0.3652
+    {'model': 'resnet50', 'fold': 0, 'n_train': 990, 'n_test': 96, 'acc': 0.0312, 'macro_f1': 0.0075, 'null_fa': 1.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 311.0, 'latency_ms': 19.7343}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 1 | 990 | 96.0 ± 0.0 | 3.1 ± 0.0 | 0.7 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 23,583,845 | 311.0 ± 0.0 | 19.7 ± 0.0 |
+
+=== resnet50 | fold 1 | train 1031 / test 81 ===
+    epoch   1/12  loss 2.8566
+    epoch   2/12  loss 2.8890
+    epoch   3/12  loss 2.0348
+    epoch   4/12  loss 1.0083
+    epoch   5/12  loss 0.6546
+    epoch   6/12  loss 0.5554
+    epoch   7/12  loss 0.4255
+    epoch   8/12  loss 0.4281
+    epoch   9/12  loss 0.3884
+    epoch  10/12  loss 0.3716
+    epoch  11/12  loss 0.3642
+    epoch  12/12  loss 0.3608
+    {'model': 'resnet50', 'fold': 1, 'n_train': 1031, 'n_test': 81, 'acc': 1.0, 'macro_f1': 1.0, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 307.5}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 2 | 990 | 88.5 ± 7.5 | 51.6 ± 48.4 | 50.4 ± 49.6 | 50.0 ± 50.0 | 0.0 ± 0.0 | 23,583,845 | 309.2 ± 1.8 | 19.7 ± 0.0 |
+
+=== resnet50 | fold 2 | train 1047 / test 79 ===
+    epoch   1/12  loss 2.8650
+    epoch   2/12  loss 2.7931
+    epoch   3/12  loss 1.9465
+    epoch   4/12  loss 1.0041
+    epoch   5/12  loss 0.6173
+    epoch   6/12  loss 0.4934
+    epoch   7/12  loss 0.4634
+    epoch   8/12  loss 0.4106
+    epoch   9/12  loss 0.3812
+    epoch  10/12  loss 0.3680
+    epoch  11/12  loss 0.3645
+    epoch  12/12  loss 0.3624
+    {'model': 'resnet50', 'fold': 2, 'n_train': 1047, 'n_test': 79, 'acc': 0.2152, 'macro_f1': 0.1573, 'null_fa': 0.8571, 'null_miss': 0.0, 'params': 23583845, 'train_s': 281.9}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 3 | 990 | 85.3 ± 7.6 | 41.5 ± 42.0 | 38.8 ± 43.7 | 61.9 ± 44.2 | 0.0 ± 0.0 | 23,583,845 | 300.1 ± 13.0 | 19.7 ± 0.0 |
+
+=== resnet50 | fold 3 | train 1007 / test 87 ===
+    epoch   1/12  loss 3.0668
+    epoch   2/12  loss 2.9501
+    epoch   3/12  loss 2.0122
+    epoch   4/12  loss 1.1063
+    epoch   5/12  loss 0.7182
+    epoch   6/12  loss 0.5749
+    epoch   7/12  loss 0.4367
+    epoch   8/12  loss 0.4386
+    epoch   9/12  loss 0.3827
+    epoch  10/12  loss 0.3719
+    epoch  11/12  loss 0.3642
+    epoch  12/12  loss 0.3706
+    {'model': 'resnet50', 'fold': 3, 'n_train': 1007, 'n_test': 87, 'acc': 1.0, 'macro_f1': 1.0, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 23583845, 'train_s': 278.8}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|
+| resnet50 | 4 | 990 | 85.8 ± 6.6 | 56.2 ± 44.3 | 54.1 ± 46.2 | 46.4 ± 46.7 | 0.0 ± 0.0 | 23,583,845 | 294.8 ± 14.5 | 19.7 ± 0.0 |

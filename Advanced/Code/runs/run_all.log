@@ -4,3 +4,6 @@
 === 09:10:40 runs/cv/resnet50 --robust-n 100
 === 09:43:12 runs/cv/vit_b16 --robust-n 100
 === 11:12:30 runs/theme/cs_attnnet --protocol theme --folds 0 1 2 3 --skip-robustness
+=== 11:19:45 runs/theme/resnet50 --protocol theme --folds 0 1 2 3 --skip-robustness
+=== 11:39:32 runs/theme/vit_b16 --protocol theme --folds 0 1 2 3 --skip-robustness
+=== 12:30:40 runs/theme/cs_attnnet_noB --protocol theme --folds 0 1 2 3 --skip-robustness
