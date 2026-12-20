@@ -12,3 +12,8 @@ pytesseract>=0.3.10
 # --- advanced method (CS-AttnNet, ResNet-50, ViT-B/16); GPU strongly recommended ---
 torch>=2.1
 torchvision>=0.16
+
+# --- traditional OCR alternative + MM-Hallu download ---
+easyocr>=1.7
+pyarrow>=14
+pandas>=2

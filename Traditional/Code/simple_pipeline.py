@@ -33,13 +33,15 @@ DIGITS = "0123456789"
 FILENAME_RE = re.compile(r"^(\d)_(.+)theme_(\d) type_(\d)\.png$")
 
 
-def _ocr(reader, img) -> str:
+def _ocr(reader, img, first_only: bool = True) -> str:
     res = reader.recognize(img, allowlist=DIGITS, detail=1)
-    pred = "".join(r[1] for r in res).strip()
-    return pred[0] if pred else "NONE"
+    pred = "".join(r[1] for r in res).replace(" ", "").strip()
+    if not pred:
+        return "NONE"
+    return pred[0] if first_only else pred
 
 
-def predict_simple(img_bgr: np.ndarray, reader, k: int = 3) -> str:
+def predict_simple(img_bgr: np.ndarray, reader, k: int = 3, first_only: bool = True) -> str:
     # --- Stage a: colour spaces and disc mask (L* and V discarded)
     lab = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2LAB)
     hsv = cv2.cvtColor(img_bgr, cv2.COLOR_BGR2HSV)
@@ -111,7 +113,7 @@ def predict_simple(img_bgr: np.ndarray, reader, k: int = 3) -> str:
     if len(ys) == 0:
         return "NONE"
     crop = cv2.bitwise_not(thick_img[ys.min():ys.max() + 1, xs.min():xs.max() + 1])
-    return _ocr(reader, cv2.copyMakeBorder(crop, 40, 40, 40, 40, cv2.BORDER_CONSTANT, value=255))
+    return _ocr(reader, cv2.copyMakeBorder(crop, 40, 40, 40, 40, cv2.BORDER_CONSTANT, value=255), first_only)
 
 
 def predict_raw_hue(img_bgr: np.ndarray, reader) -> str:

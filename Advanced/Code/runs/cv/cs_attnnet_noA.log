@@ -58,3 +58,5 @@ device: cpu
 
 === cs_attnnet_noA | fold 3 | train 1342 / test 358 ===
     epoch   1/12  loss 3.0588
+    epoch   2/12  loss 2.6912
+    epoch   3/12  loss 2.6052

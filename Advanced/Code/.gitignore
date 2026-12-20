@@ -3,3 +3,5 @@ __pycache__/
 cache
 data
 runs/**/*.pt
+data_mmhallu
+cache_mmhallu
