@@ -14,8 +14,15 @@ The pipeline follows four stages (\cref{fig:stages}).
 The paper background colour is estimated as the median of the four image corners, and every pixel farther than 18 RGB units from it is foreground.
 Dot centres are the local maxima of the Euclidean distance transform of this mask (the value at the maximum is the dot radius); duplicate maxima inside one dot are suppressed greedily.
 Each dot receives the median colour of its inner 60\% (avoiding anti-aliased rims), converted to CIELAB~\cite{fairchild2013color}.
-$L^*$ is discarded: on an isoluminant plate it carries only the adversarial lightness jitter, so all later decisions use $(a^*, b^*)$ only.
+$L^*$ is discarded: on an isoluminant plate it carries only the adversarial lightness jitter, so all later decisions use $(a^*, b^*)$ only (\cref{fig:colour}).
 Working on dots rather than pixels reduces the problem from $\sim\!10^5$ pixels to $\sim\!10^3$ points and removes texture noise.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig/stage_colour.png}
+\caption{\textbf{Luminance detachment.} On this plate, $L^*$ hides the digit under random lightness jitter and is discarded, whereas $a^*$ shows it; the dot colours form separable clusters in the $(a^*, b^*)$ plane.}
+\label{fig:colour}
+\end{figure}
 
 \paragraph{(b) Figure/ground hypotheses.}
 The figure colour is unknown and may consist of several hue families, so instead of committing to one clustering we generate many hypotheses:
@@ -28,7 +35,14 @@ The six best non-redundant hypotheses (IoU $\leq 0.8$) are kept.
 For a hypothesis, isolated selected dots (fewer than two selected neighbours within $1.7\times$ the lattice spacing $s$) are removed as distractors.
 The selected dots are rasterised, and a Delaunay triangulation~\cite{delaunay1934} of their centres is computed; triangles whose longest edge is below $2.2\,s$ are filled, an alpha-shape-like interpolation~\cite{edelsbrunner1983alpha} that bridges the gaps between dots of a stroke while keeping the counters of 0, 6, 8 and 9 open.
 An elliptical morphological closing~\cite{serra1982morphology} of size $1.3\,s$ and a light dilation ($0.35\,s$) smooth the strokes; components smaller than three dots or than 20\% of the largest are removed and only holes smaller than two dots are filled.
-All sizes are expressed in units of $s$, so the pipeline is resolution-independent.
+All sizes are expressed in units of $s$, so the pipeline is resolution-independent (\cref{fig:recon}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig/stage_reconstruction.png}
+\caption{\textbf{Topological reconstruction} of a selected hypothesis: despeckled dots, alpha-filtered Delaunay mesh, filled triangles, then closing and clean-up. The counters of the 8 stay open.}
+\label{fig:recon}
+\end{figure}
 
 \paragraph{(d) OCR and decision.}
 The mask is cropped, rescaled to a glyph height of 120\,px, skeletonised~\cite{zhang1984skeleton}, spur-pruned and re-thickened to a uniform stroke of $0.11\times$ the height, which matches the bold typography OCR engines are trained on.
@@ -39,3 +53,6 @@ The best-scoring reading is returned if its score exceeds 0.10; otherwise the pl
 
 \paragraph{Simple variant.}
 For comparison we also evaluate a minimal version of the same idea: watershed~\cite{vincent1991watershed} dot separation, a \emph{single} hypothesis (the spatially most compact of the $k\!=\!3$ k-means clusters, refined by an Otsu threshold on the dominant opponent axis), Delaunay filling with a fixed edge threshold of $1.75\times$ the median edge, a fixed closing, skeleton and EasyOCR, with no confidence check.
+
+\paragraph{Hybrid variant.}
+We also evaluate an extended version of the full pipeline (notebook \texttt{traditional\_hybrid.ipynb}): dots are additionally separated by a marker-controlled watershed seeded at the distance-transform peaks, the second pass also sweeps shear/rotation angles of $\pm12^\circ$ to straighten italic fonts, and every reading is made by \emph{both} Tesseract (PSM 7 and 10) and EasyOCR, keeping the highest-scoring answer.

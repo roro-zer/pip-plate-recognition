@@ -25,6 +25,7 @@ Pipeline (`pip_traditional.py`, Section 3 of the report):
 | `evaluate_kaggle.py` | Evaluates on the Kaggle plates: stratified dev/test subsets or all 1,400 plates; adds a raw-Tesseract baseline |
 | `simple_pipeline.py` | Our first, simpler pipeline (single k-means hypothesis + EasyOCR), and the *raw-hue* ablation (`--mode raw_hue`) |
 | `traditional_pipeline.ipynb` | Notebook version of the simple pipeline, with step-by-step figures |
+| `traditional_hybrid.ipynb` | *Hybrid* variant of the full pipeline (watershed dot separation, ±12° deskew sweep, Tesseract + EasyOCR together), with a figure for every stage and the evaluation on all 1,400 plates (92.9 %, 6.2 s per plate). Run it from this folder, with the plates in `data/` |
 | `evaluate_mmhallu.py` | Evaluates on MM-Hallu ColorBlindnessEval (638 plates, numbers 0–99), with no tuning on this data |
 | `mmhallu_data.py` | Downloads MM-Hallu from Hugging Face and unpacks it to `img/NNN.png` + `meta.csv` |
 | `benchmark_synthetic.py` | Generates synthetic isoluminant plates (digits, two-digit numbers, null plates, perturbations) and benchmarks on them |
@@ -97,6 +98,8 @@ two hours per configuration.
 | Raw Tesseract on the plate (baseline) | 240 | 2.9 % |
 | Our pipeline + Tesseract, dev subset | 40 | 95.0 % |
 | Our pipeline + Tesseract, held-out test subset | 240 | **88.8 %** |
+| Our pipeline + EasyOCR, all plates | 1,400 | **96.3 %** |
+| Hybrid variant (notebook), all plates | 1,400 | 92.9 % |
 | Synthetic clean plates (digits, numbers, null) | 70 | 77.1 % |
 
 The full-dataset and MM-Hallu numbers are in `results/full/*/summary.md` and `results/mmhallu/*/summary.md`, and in the report.
