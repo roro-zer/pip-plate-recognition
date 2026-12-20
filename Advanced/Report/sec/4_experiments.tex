@@ -10,7 +10,7 @@ Letters never occur, so the 26 letter outputs are never trained; we keep them so
 
 \paragraph{MM-Hallu ColorBlindnessEval~\cite{colorblindnesseval}.}
 638 Ishihara-like plates ($1024\times1024$ px, resized to $531\times531$) showing the numbers 0--99, 573 of them with two digits, in two fonts and five colour configurations with larger dots and different palettes.
-Despite our proposal, this release contains no protan/deutan/tritan simulated views, so we use it as a second, out-of-distribution test set and for multi-digit reading.
+Contrary to what our proposal assumed, this release contains no protan/deutan/tritan simulated views, so we use it as a second, out-of-distribution test set and for multi-digit reading.
 For it, the character head is replaced by a two-slot head (tens $\in\{\text{blank},0..9\}$, units $\in\{0..9\}$); a plate counts as correct only if both slots are.
 The clinical BCGSC plates~\cite{krzywinski_ishihara} are not used in this report.
 
@@ -35,9 +35,10 @@ Latencies are measured on one 4-core CPU. P1 and the ablations were trained on t
 \begin{table*}[t]
 \centering
 \small
+\setlength{\tabcolsep}{4.5pt}
 \begin{tabular}{lccccccc}
 \toprule
-Model & P1 acc. (\%) & P1 macro-F1 & Null FA (\%) & P2 unseen theme (\%) & P3 10\% data (\%) & Params & Latency (ms) \\
+Model & P1 acc. (\%) & P1 macro-F1 & Null FA (\%) & P2 new theme (\%) & P3 10\% data (\%) & Params & Lat. (ms) \\
 \midrule
 Tesseract on the raw plate & 2.9 & -- & -- & -- & -- & -- & -- \\
 ResNet-50 (scratch) & 96.3\,$\pm$\,2.4 & 96.4\,$\pm$\,2.2 & 0.0\,$\pm$\,0.0 & 56.2\,$\pm$\,44.3 & 96.2\,$\pm$\,1.6 & 23.6\,M & 25 \\
@@ -47,7 +48,7 @@ ViT-B/16 (ImageNet) & \textbf{99.1\,$\pm$\,1.0} & \textbf{99.2\,$\pm$\,0.9} & \t
 \quad w/o Stream B (spatial) & 96.3\,$\pm$\,2.9 & 96.4\,$\pm$\,2.9 & 0.0\,$\pm$\,0.0 & 80.8\,$\pm$\,17.9 & -- & 2.2\,M & 24 \\
 \bottomrule
 \end{tabular}
-\caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Latency: one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study.}
+\caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Lat.: latency for one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study.}
 \label{tab:main}
 \end{table*}
 
@@ -99,25 +100,26 @@ Stream A + B & 45.4 & \textbf{19.2} \\
 \end{figure}
 Sensor noise, JPEG compression and $2\times$ downsampling leave CS-AttnNet essentially unchanged ($\Delta$Acc of 0.0, $-0.6$ and 0.0 points, \cref{fig:robust}): the dot colours survive these corruptions, and the stride-16 encoder never resolves single pixels.
 The warm illuminant cast costs 10.0\,$\pm$\,2.5 points. White balancing should cancel a pure per-channel gain, but it estimates the gain from the white paper, whose red channel is clipped at 255 by the 1.12 gain: the red cast is therefore never measured and every dot keeps it, shifting the red-green opponent axis on which most figures are encoded.
-The RGB baseline is far more sensitive to the illuminant: ResNet-50 loses 24.2\,$\pm$\,5.6 points under the same cast, more than twice CS-AttnNet's loss, because it must learn colour constancy from 1,350 plates, whereas the opponent residuals of Stream A are measured relative to each plate's own median chroma and normalised by its spread. The other corruptions do not hurt it either (noise, JPEG and downsampling even add 1--2 points, acting as a mild test-time smoothing). The pretrained ViT-B/16 is almost insensitive to the illuminant ($-0.8$\,$\pm$\,1.0 points): pretraining on natural photographs, taken under every kind of lighting, has already taught it to discount global colour casts, which our model has to infer from 1,400 plates. Making Stream A's normalisation robust to clipped highlights is the obvious fix (\cref{sec:conclusion}).
+The RGB baseline is far more sensitive to the illuminant: ResNet-50 loses 24.2\,$\pm$\,5.6 points under the same cast, more than twice CS-AttnNet's loss, because it must learn colour constancy from the training plates alone, whereas the opponent residuals of Stream A are measured relative to each plate's own median chroma and normalised by its spread. The other corruptions do not hurt ResNet-50 either (noise, JPEG and downsampling even add 1--2 points, acting as a mild test-time smoothing). The pretrained ViT-B/16 is almost insensitive to the illuminant ($-0.8$\,$\pm$\,1.0 points): pretraining on natural photographs, taken under every kind of lighting, has already taught it to discount global colour casts, which our model has to infer from the training plates alone. Making Stream A's normalisation robust to clipped highlights is the obvious fix (\cref{sec:conclusion}).
 
 \subsection{Multi-digit plates (MM-Hallu)}
 \begin{table}[t]
 \centering
 \small
+\setlength{\tabcolsep}{5pt}
 \begin{tabular}{lcc}
 \toprule
-Model & Unseen palette (\%) & Unseen number (\%) \\
+Model & New palette (\%) & New number (\%) \\
 \midrule
 ResNet-50 & 44.4\,$\pm$\,40.8 & 71.8\,$\pm$\,10.6 \\
 ViT-B/16 & \textbf{74.7\,$\pm$\,20.9} & \textbf{74.4\,$\pm$\,4.1} \\
 CS-AttnNet & 33.8\,$\pm$\,30.1 & 14.8\,$\pm$\,9.3 \\
 \midrule
-Traditional, simple (no training) & \multicolumn{2}{c}{70.8 (all 638 plates)} \\
-Traditional, full + EasyOCR & \multicolumn{2}{c}{47.2 (all 638 plates)} \\
+Trad., simple & \multicolumn{2}{c}{70.8 (all 638)} \\
+Trad., full + EasyOCR & \multicolumn{2}{c}{47.2 (all 638)} \\
 \bottomrule
 \end{tabular}
-\caption{\textbf{MM-Hallu ColorBlindnessEval}, exact-number accuracy. Unseen palette: leave-one-colour-configuration-out (5 runs); unseen number: 5 folds grouped by number.}
+\caption{\textbf{MM-Hallu ColorBlindnessEval}, exact-number accuracy. New palette: leave-one-colour-configuration-out (5 runs); new number: 5 folds grouped by number. Trad.: the learning-free pipelines of the companion report.}
 \label{tab:mm}
 \end{table}
 MM-Hallu is where CS-AttnNet fails. On an unseen palette it reads 33.8\,\% of the numbers, below ResNet-50 (44.4\,\%) and far below the pretrained ViT-B/16 (74.7\,\%); all three vary strongly with the held-out palette, and palette 3 is the hardest for every model (4, 1 and 35\,\%). On unseen numbers, whose two digits have each been seen in other numbers, it reaches only 14.8\,\%, against 71.8 and 74.4\,\% for the baselines. The errors are concentrated in the tens slot: CS-AttnNet reads the units digit of 76.7\,\% of these plates but the tens digit of only 25.4\,\% (baselines: 84--88\,\% for both). The tens slot is blank on all 1,400 Kaggle plates and is learned only from about 500 two-digit MM-Hallu training plates, the same small-data regime in which CS-AttnNet already failed in P3. The learning-free pipelines of our companion report, which never see MM-Hallu, read 70.8\,\% (simple variant) and 47.2\,\% (full pipeline) of all 638 plates, more than CS-AttnNet in either protocol.
