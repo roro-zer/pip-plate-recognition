@@ -1,0 +1,41 @@
+\section{Method}
+\label{sec:method}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\linewidth]{fig/traditional_pipeline_figure1_debug.png}
+\caption{\textbf{Pipeline stages on one plate.} Detected dots, chromatic clustering in $(a^*, b^*)$, the selected figure hypothesis, Delaunay/morphological reconstruction, and the OCR input (skeleton re-thickened to a uniform stroke).}
+\label{fig:stages}
+\end{figure*}
+
+The pipeline follows four stages (\cref{fig:stages}).
+
+\paragraph{(a) Dot detection and colour space.}
+The paper background colour is estimated as the median of the four image corners, and every pixel farther than 18 RGB units from it is foreground.
+Dot centres are the local maxima of the Euclidean distance transform of this mask (the value at the maximum is the dot radius); duplicate maxima inside one dot are suppressed greedily.
+Each dot receives the median colour of its inner 60\% (avoiding anti-aliased rims), converted to CIELAB~\cite{fairchild2013color}.
+$L^*$ is discarded: on an isoluminant plate it carries only the adversarial lightness jitter, so all later decisions use $(a^*, b^*)$ only.
+Working on dots rather than pixels reduces the problem from $\sim\!10^5$ pixels to $\sim\!10^3$ points and removes texture noise.
+
+\paragraph{(b) Figure/ground hypotheses.}
+The figure colour is unknown and may consist of several hue families, so instead of committing to one clustering we generate many hypotheses:
+k-means~\cite{lloyd1982kmeans} with $k\in\{2,3,4\}$ (each cluster, and for $k\geq3$ each union of two clusters), and Otsu thresholds~\cite{otsu1979} along the first principal axis of $(a^*,b^*)$ and along 12 directions spaced by $15^\circ$ (the figure/ground direction need not coincide with $a^*$, $b^*$ or the principal axis).
+Hypotheses covering less than 3\% or more than 55\% of the dot area are dropped.
+Each remaining hypothesis $S$ is scored without OCR by its chromatic \emph{Fisher separation} (distance between figure and ground means in units of their pooled standard deviation along the separating direction) times its \emph{chance-corrected spatial coherence}, $(\bar c - f)/(1 - f)$, where $\bar c$ is the mean fraction of a selected dot's 6 nearest neighbours that are also selected and $f$ the selected fraction (the chance level).
+The six best non-redundant hypotheses (IoU $\leq 0.8$) are kept.
+
+\paragraph{(c) Topological reconstruction.}
+For a hypothesis, isolated selected dots (fewer than two selected neighbours within $1.7\times$ the lattice spacing $s$) are removed as distractors.
+The selected dots are rasterised, and a Delaunay triangulation~\cite{delaunay1934} of their centres is computed; triangles whose longest edge is below $2.2\,s$ are filled, an alpha-shape-like interpolation~\cite{edelsbrunner1983alpha} that bridges the gaps between dots of a stroke while keeping the counters of 0, 6, 8 and 9 open.
+An elliptical morphological closing~\cite{serra1982morphology} of size $1.3\,s$ and a light dilation ($0.35\,s$) smooth the strokes; components smaller than three dots or than 20\% of the largest are removed and only holes smaller than two dots are filled.
+All sizes are expressed in units of $s$, so the pipeline is resolution-independent.
+
+\paragraph{(d) OCR and decision.}
+The mask is cropped, rescaled to a glyph height of 120\,px, skeletonised~\cite{zhang1984skeleton}, spur-pruned and re-thickened to a uniform stroke of $0.11\times$ the height, which matches the bold typography OCR engines are trained on.
+We read it with Tesseract~5 (LSTM, digit whitelist; look-alike letters such as O$\to$0 are mapped back to digits) or with the EasyOCR recogniser (detector bypassed, since the glyph is already isolated).
+Each hypothesis receives a final score = OCR confidence $\times$ separation $\times$ coherence $\times$ a glyph prior (stroke width / height ratio, number of components, aspect ratio), because OCR engines confidently hallucinate digits on blobs.
+The two best hypotheses are re-read with closing sizes $\{0.9, 1.3, 1.8\}\,s$ and with the solid (non-skeletonised) mask.
+The best-scoring reading is returned if its score exceeds 0.10; otherwise the plate is labelled \emph{Null} (no visible figure).
+
+\paragraph{Simple variant.}
+For comparison we also evaluate a minimal version of the same idea: watershed~\cite{vincent1991watershed} dot separation, a \emph{single} hypothesis (the spatially most compact of the $k\!=\!3$ k-means clusters, refined by an Otsu threshold on the dominant opponent axis), Delaunay filling with a fixed edge threshold of $1.75\times$ the median edge, a fixed closing, skeleton and EasyOCR, with no confidence check.

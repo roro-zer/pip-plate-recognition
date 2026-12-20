@@ -1,0 +1,9 @@
+\section{Introduction}
+\label{sec:intro}
+Pseudoisochromatic plates (PIPs) such as the Ishihara test~\cite{ishihara1917,birch1997ishihara} hide a numeral in a disc of randomly sized coloured dots.
+Figure and background differ only in hue, while dot lightness is randomised so that the two are nearly isoluminant.
+The glyph therefore has no luminance edge, no continuous stroke and no texture boundary, and edge detectors~\cite{canny1986} or off-the-shelf OCR engines~\cite{smith2007tesseract,baek2019craft} fail on raw plates.
+
+This report describes a fully hand-designed pipeline that undoes the plate construction step by step: it finds the dots, separates figure from background in chromaticity only, reconnects the selected dots into strokes, and hands a clean glyph to an OCR engine.
+No parameter is learned from the evaluation data.
+We evaluate it on all 1,400 plates of a public Ishihara-style dataset~\cite{kaggle_ishihara}, compare two OCR engines (Tesseract~\cite{smith2007tesseract} and the CRNN~\cite{shi2017crnn} recogniser of EasyOCR) and a simpler single-hypothesis variant, and analyse the remaining errors.
