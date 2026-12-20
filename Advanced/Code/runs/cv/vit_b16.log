@@ -3,3 +3,91 @@ device: cpu
 === vit_b16 | fold 0 | train 1352 / test 348 ===
 /home/user/pip-plate-recognition/Advanced/Code/train_cs_attnnet.py:74: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:208.)
   rgb = torch.from_numpy(np.ascontiguousarray(self._arr[0][j])).float() / 255.0
+    epoch   1/12  loss 2.1886
+    epoch   2/12  loss 0.6139
+    epoch   3/12  loss 0.4512
+    epoch   4/12  loss 0.3844
+    epoch   5/12  loss 0.3899
+    epoch   6/12  loss 0.3658
+    epoch   7/12  loss 0.3597
+    epoch   8/12  loss 0.3548
+    epoch   9/12  loss 0.3518
+    epoch  10/12  loss 0.3513
+    epoch  11/12  loss 0.3509
+    epoch  12/12  loss 0.3518
+    {'model': 'vit_b16', 'fold': 0, 'n_train': 1352, 'n_test': 348, 'acc': 0.9943, 'macro_f1': 0.9942, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 1033.8, 'acc_clean_raw': 1.0, 'acc_illuminant': 1.0, 'dacc_illuminant': 0.0, 'acc_noise': 1.0, 'dacc_noise': 0.0, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.0, 'acc_downsample': 1.0, 'dacc_downsample': 0.0, 'latency_ms': 43.9295}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 1 | 1,352 | 348.0 ± 0.0 | 99.4 ± 0.0 | 99.4 ± 0.0 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1033.8 ± 0.0 | 100.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 43.9 ± 0.0 |
+
+=== vit_b16 | fold 1 | train 1354 / test 346 ===
+    epoch   1/12  loss 2.2545
+    epoch   2/12  loss 0.6529
+    epoch   3/12  loss 0.4660
+    epoch   4/12  loss 0.3926
+    epoch   5/12  loss 0.3763
+    epoch   6/12  loss 0.3683
+    epoch   7/12  loss 0.3705
+    epoch   8/12  loss 0.3549
+    epoch   9/12  loss 0.3512
+    epoch  10/12  loss 0.3505
+    epoch  11/12  loss 0.3499
+    epoch  12/12  loss 0.3510
+    {'model': 'vit_b16', 'fold': 1, 'n_train': 1354, 'n_test': 346, 'acc': 1.0, 'macro_f1': 1.0, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 1043.1, 'acc_clean_raw': 1.0, 'acc_illuminant': 1.0, 'dacc_illuminant': 0.0, 'acc_noise': 1.0, 'dacc_noise': 0.0, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.0, 'acc_downsample': 1.0, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 2 | 1,352 | 347.0 ± 1.0 | 99.7 ± 0.3 | 99.7 ± 0.3 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1038.4 ± 4.6 | 100.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 43.9 ± 0.0 |
+
+=== vit_b16 | fold 2 | train 1384 / test 316 ===
+    epoch   1/12  loss 2.2553
+    epoch   2/12  loss 0.6193
+    epoch   3/12  loss 0.4396
+    epoch   4/12  loss 0.3981
+    epoch   5/12  loss 0.3733
+    epoch   6/12  loss 0.3574
+    epoch   7/12  loss 0.3604
+    epoch   8/12  loss 0.3546
+    epoch   9/12  loss 0.3525
+    epoch  10/12  loss 0.3500
+    epoch  11/12  loss 0.3517
+    epoch  12/12  loss 0.3501
+    {'model': 'vit_b16', 'fold': 2, 'n_train': 1384, 'n_test': 316, 'acc': 0.9873, 'macro_f1': 0.9877, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 1044.4, 'acc_clean_raw': 1.0, 'acc_illuminant': 0.98, 'dacc_illuminant': -0.02, 'acc_noise': 1.0, 'dacc_noise': 0.0, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.0, 'acc_downsample': 1.0, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 3 | 1,352 | 336.7 ± 14.6 | 99.4 ± 0.5 | 99.4 ± 0.5 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1040.4 ± 4.7 | 100.0 ± 0.0 | 99.3 ± 0.9 | -0.7 ± 0.9 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 100.0 ± 0.0 | 0.0 ± 0.0 | 43.9 ± 0.0 |
+
+=== vit_b16 | fold 3 | train 1342 / test 358 ===
+    epoch   1/12  loss 2.1648
+    epoch   2/12  loss 0.6146
+    epoch   3/12  loss 0.4473
+    epoch   4/12  loss 0.4119
+    epoch   5/12  loss 0.3669
+    epoch   6/12  loss 0.3730
+    epoch   7/12  loss 0.3532
+    epoch   8/12  loss 0.3533
+    epoch   9/12  loss 0.3516
+    epoch  10/12  loss 0.3504
+    epoch  11/12  loss 0.3502
+    epoch  12/12  loss 0.3496
+    {'model': 'vit_b16', 'fold': 3, 'n_train': 1342, 'n_test': 358, 'acc': 0.9721, 'macro_f1': 0.9765, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 1004.8, 'acc_clean_raw': 0.97, 'acc_illuminant': 0.95, 'dacc_illuminant': -0.02, 'acc_noise': 0.97, 'dacc_noise': 0.0, 'acc_jpeg': 0.95, 'dacc_jpeg': -0.02, 'acc_downsample': 0.97, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 4 | 1,352 | 342.0 ± 15.7 | 98.8 ± 1.0 | 99.0 ± 0.9 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1031.5 ± 16.0 | 99.2 ± 1.3 | 98.2 ± 2.0 | -1.0 ± 1.0 | 99.2 ± 1.3 | 0.0 ± 0.0 | 98.8 ± 2.2 | -0.5 ± 0.9 | 99.2 ± 1.3 | 0.0 ± 0.0 | 43.9 ± 0.0 |
+
+=== vit_b16 | fold 4 | train 1368 / test 332 ===
+    epoch   1/12  loss 2.0133
+    epoch   2/12  loss 0.5680
+    epoch   3/12  loss 0.4507
+    epoch   4/12  loss 0.4023
+    epoch   5/12  loss 0.3704
+    epoch   6/12  loss 0.3675
+    epoch   7/12  loss 0.3640
+    epoch   8/12  loss 0.3574
+    epoch   9/12  loss 0.3563
+    epoch  10/12  loss 0.3500
+    epoch  11/12  loss 0.3513
+    epoch  12/12  loss 0.3501
+    {'model': 'vit_b16', 'fold': 4, 'n_train': 1368, 'n_test': 332, 'acc': 1.0, 'macro_f1': 1.0, 'null_fa': 0.0, 'null_miss': 0.0, 'params': 85714213, 'train_s': 1127.6, 'acc_clean_raw': 1.0, 'acc_illuminant': 1.0, 'dacc_illuminant': 0.0, 'acc_noise': 1.0, 'dacc_noise': 0.0, 'acc_jpeg': 1.0, 'dacc_jpeg': 0.0, 'acc_downsample': 1.0, 'dacc_downsample': 0.0}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 5 | 1,352 | 340.0 ± 14.6 | 99.1 ± 1.0 | 99.2 ± 0.9 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1050.7 ± 41.0 | 99.4 ± 1.2 | 98.6 ± 2.0 | -0.8 ± 1.0 | 99.4 ± 1.2 | 0.0 ± 0.0 | 99.0 ± 2.0 | -0.4 ± 0.8 | 99.4 ± 1.2 | 0.0 ± 0.0 | 43.9 ± 0.0 |

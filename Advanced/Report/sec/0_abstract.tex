@@ -3,5 +3,5 @@ Pseudoisochromatic plates such as the Ishihara test hide a numeral in a field of
 We propose CS-AttnNet, a 2.2\,M-parameter dual-stream network: one stream sees palette-normalised opponent-colour residuals with lightness removed, the other multi-scale edge-density and circular-Hough maps of the dot lattice, and the two are fused by bidirectional cross-attention whose logits are gated by a confidence map predicted by the other stream and biased by a learnable locality prior.
 A Null class, built by colour-permuting real plates with redrawn controls against a rendering shortcut, lets the model refuse plates with no figure.
 Under font-grouped cross-validation on 1,400 plates, CS-AttnNet reads 98.0\,\% of plates with no false alarm on Null plates; removing the chromatic stream drops accuracy to 18.1\,\%.
-\TODO{Comparison with ResNet-50 and ViT-B/16, unseen-theme, low-data and MM-Hallu results.}
+It beats a ResNet-50 trained from scratch (96.3\,\%) with $10\times$ fewer parameters and loses less than half as much accuracy under a colour cast; an ImageNet-pretrained ViT-B/16 reaches 99.1\,\% with $39\times$ more parameters. \TODO{Unseen-theme, low-data and MM-Hallu results.}
 \end{abstract}

@@ -13,9 +13,9 @@
 \backcite {colorblindnesseval}{{1}{2}{section*.2}}
 \backcite {krzywinski_ishihara}{{1}{2}{section*.2}}
 \backcite {kaggle_ishihara}{{1}{2}{section*.2}}
-\backcite {smith2007tesseract}{{1}{2}{section*.3}}
-\backcite {baek2019craft}{{1}{2}{section*.3}}
-\backcite {fairchild2013color}{{1}{2}{section*.3}}
+\backcite {smith2007tesseract}{{2}{2}{section*.3}}
+\backcite {baek2019craft}{{2}{2}{section*.3}}
+\backcite {fairchild2013color}{{2}{2}{section*.3}}
 \backcite {simonyan2014twostream}{{2}{2}{section*.4}}
 \backcite {vaswani2017attention}{{2}{2}{section*.4}}
 \backcite {chen2021crossvit}{{2}{2}{section*.4}}

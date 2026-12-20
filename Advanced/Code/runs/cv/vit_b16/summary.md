@@ -1,0 +1,3 @@
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| vit_b16 | 5 | 1,352 | 340.0 ± 14.6 | 99.1 ± 1.0 | 99.2 ± 0.9 | 0.0 ± 0.0 | 0.0 ± 0.0 | 85,714,213 | 1050.7 ± 41.0 | 99.4 ± 1.2 | 98.6 ± 2.0 | -0.8 ± 1.0 | 99.4 ± 1.2 | 0.0 ± 0.0 | 99.0 ± 2.0 | -0.4 ± 0.8 | 99.4 ± 1.2 | 0.0 ± 0.0 | 43.9 ± 0.0 |
