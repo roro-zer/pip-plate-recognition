@@ -60,3 +60,4 @@ device: cpu
     epoch   1/12  loss 3.0588
     epoch   2/12  loss 2.6912
     epoch   3/12  loss 2.6052
+    epoch   4/12  loss 2.5639
