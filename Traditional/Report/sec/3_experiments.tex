@@ -1,0 +1,58 @@
+\section{Experiments}
+\label{sec:exp}
+
+\paragraph{Data and protocol.}
+We use the 1,400 plates of the Kaggle Ishihara cards~\cite{kaggle_ishihara} (digits 0--9, 140 per digit, 40 fonts, four colour themes, $531\times531$ px) and, as an out-of-distribution test, the 638 plates of MM-Hallu ColorBlindnessEval (numbers 0--99, five palettes, resized to $531\times531$).
+The pipeline was designed on a synthetic generator of our own and on a 40-plate development sample; its thresholds were then frozen.
+The 240-plate held-out sample (24 per digit, stratified by theme and font) and all other test plates were never used for tuning.
+A plate counts as correct only if the full number is read; a \emph{Null} answer is an error on these sets, since every plate holds a number.
+Runtimes are for one CPU core.
+
+\paragraph{Baselines.}
+(i) Tesseract~5 on the raw plate (digit whitelist); (ii) EasyOCR on the contrast-stretched HSV hue channel (\emph{raw hue}); (iii) the simple single-hypothesis variant of \cref{sec:method}.
+The first version of (iii) excluded the digit 0 from the OCR alphabet, which made all 140 zero plates wrong by construction; we report it as it was (49.6\,\%) and corrected.
+
+\begin{table}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lccc}
+\toprule
+Method & Plates & Acc. (\%) & Time (s) \\
+\midrule
+Tesseract, raw plate & 240 & 2.9 & -- \\
+EasyOCR, raw hue & 1,400 & \TODO{} & \TODO{} \\
+Simple variant, 0 excluded (first version) & 1,400 & 49.6 & 1.3 \\
+Simple variant, corrected & 1,400 & \TODO{} & \TODO{} \\
+\textbf{Ours} + EasyOCR & 1,400 & \TODO{} & \TODO{} \\
+\textbf{Ours} + Tesseract (development) & 40 & 95.0 & 3.5 \\
+\textbf{Ours} + Tesseract (held-out) & 240 & \textbf{88.8} & 2.5 \\
+\textbf{Ours} + Tesseract (all plates) & 1,400 & \TODO{} & \TODO{} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Kaggle plates.} Top-1 accuracy; time = median seconds per plate on one CPU core.}
+\label{tab:kaggle}
+\end{table}
+
+\paragraph{Results.}
+\Cref{tab:kaggle} shows that plain OCR reads almost nothing (2.9\,\%), while the full pipeline with Tesseract reads 88.8\,\% of held-out plates at 2.5\,s per plate.
+Accuracy is stable across colour themes (86.7--90.0\,\%), so the chromatic hypotheses transfer between palettes without retuning.
+9 of the 240 plates were answered Null: no hypothesis passed the evidence threshold, which is the intended behaviour on an uncertain plate.
+\TODO{All-plate numbers for both OCR engines, and the gain of the multi-hypothesis search over the simple variant.}
+
+\paragraph{Where it fails.}
+Errors concentrate on digits with closed loops: 9 (62.5\,\% correct), 0 (79.2\,\%), 1 and 8 (83.3\,\%), against 100\,\% for 2, 3 and 5.
+For 8 and 9, the closing that bridges the gaps between dots also fills the small counter of the loop, turning a 9 into a blob that OCR reads as 0 or nothing; a wide 0 is sometimes split into ``00''.
+The simple variant fails more systematically: most of its errors (\TODO{58\,\% on the plates evaluated so far}) are readings of 0, which suggests that with a single hypothesis and a fixed closing the reconstruction often closes into a ring.
+Ranking several hypotheses by chromatic separation, spatial coherence and a glyph prior is what removes most of these failures.
+
+\paragraph{Synthetic stress tests.}
+On our generator (thresholds tuned on it, so the figures are optimistic), the pipeline reads 75\,\% of single digits and 70\,\% of two-digit numbers and answers Null on all 10 figure-free plates, against 0\,\% for raw Tesseract.
+On 10 digit plates, an illuminant cast, sensor noise, JPEG compression and $2\times$ downsampling give 80, 70, 80 and 90\,\% (clean: 70\,\%; one plate = 10 points), \ie no measurable degradation, because every step works on per-dot median colours.
+
+\paragraph{MM-Hallu.}
+\TODO{Accuracy on the 638 MM-Hallu plates (both engines and the simple variant), per palette and for one vs.\ two digits.}
+
+\paragraph{Limitations.}
+The pipeline needs dots on a plain background and depends on about ten hand-set constants (in units of the dot spacing).
+At 2.5\,s per plate it is about 100 times slower than the neural network of our companion report, and on the same plates it is \TODO{} points less accurate.

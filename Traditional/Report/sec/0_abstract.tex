@@ -1,0 +1,6 @@
+\begin{abstract}
+Ishihara-style plates encode a numeral only in the hue of scattered dots of random lightness, so OCR engines, which expect dark continuous strokes, read 2.9\,\% of them.
+We present a learning-free pipeline that undoes the plate construction: it detects the dots, generates many figure/ground hypotheses in CIELAB chromaticity alone (k-means and Otsu thresholds along 13 opponent axes), ranks them by chromatic separation and chance-corrected spatial coherence, reconnects the selected dots into strokes with an alpha-shape-style Delaunay filling and adaptive morphology, and reads the skeletonised glyph with Tesseract or EasyOCR, refusing plates with weak evidence.
+On 240 held-out plates it reads 88.8\,\% of numbers at 2.5\,s per plate on one CPU core, with errors concentrated on digits whose loops are closed by the reconstruction.
+\TODO{All-plate and MM-Hallu results.}
+\end{abstract}

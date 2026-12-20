@@ -1,0 +1,121 @@
+\section{Experiments}
+\label{sec:exp}
+
+\subsection{Datasets}
+\paragraph{Kaggle Ishihara cards~\cite{kaggle_ishihara}.}
+1,400 procedurally generated plates ($531\times531$ px): digits 0--9, 140 per digit, rendered in 40 fonts and four colour themes.
+Themes and plate types are confounded in this set (theme $1\to$ type 1, $2\to2$, $3,4\to3$), so the auxiliary head has three outputs.
+We add 150 synthetic Null plates and their 150 redrawn controls (\cref{sec:method}), for 1,700 samples in total.
+Letters never occur, so the 26 letter outputs are never trained; we keep them so that the label space matches the proposal.
+
+\paragraph{MM-Hallu ColorBlindnessEval~\cite{colorblindnesseval}.}
+638 Ishihara-like plates ($1024\times1024$ px, resized to $531\times531$) showing the numbers 0--99, 573 of them with two digits, in two fonts and five colour configurations with larger dots and different palettes.
+Despite our proposal, this release contains no protan/deutan/tritan simulated views, so we use it as a second, out-of-distribution test set and for multi-digit reading.
+For it, the character head is replaced by a two-slot head (tens $\in\{\text{blank},0..9\}$, units $\in\{0..9\}$); a plate counts as correct only if both slots are.
+The clinical BCGSC plates~\cite{krzywinski_ishihara} are not used in this report.
+
+\subsection{Protocols}
+\begin{itemize}
+\item \textbf{P1, font-grouped 5-fold CV} on Kaggle, stratified by class and plate type. All plates of a font, and the synthetic plates made from them, are in the same fold, so test glyph shapes are never seen.
+\item \textbf{P2, unseen colour theme}: run $k$ trains on the three other themes and tests on theme $k$, restricted to the fonts of CV fold $k$ (both palette and glyphs unseen; 4 runs).
+\item \textbf{P3, low data}: P1 with a class-stratified 10\% of each training fold; epochs are scaled so that every run makes the same number of updates (folds 0--2).
+\item \textbf{P4, corruptions}: 100 held-out real plates per fold are corrupted \emph{before} feature extraction: a warm illuminant cast (RGB gains 1.12/0.95/0.80), Gaussian sensor noise ($\sigma=8$), JPEG at quality 30, and $2\times$ downsampling.
+\item \textbf{P5, MM-Hallu}: leave-one-colour-configuration-out (5 runs) and 5-fold CV grouped by number (test numbers never seen whole). Training uses all non-Null Kaggle plates plus the MM-Hallu training split.
+\end{itemize}
+Metrics are top-1 accuracy, macro-F1, the Null false-alarm rate (Null plates read as a character; the costliest clinical error), robustness as the accuracy change $\Delta$Acc, and latency per plate at batch size 1, \emph{including} feature extraction.
+
+\subsection{Implementation}
+All models see $112\times112$ inputs and are trained for 12 epochs with AdamW~\cite{loshchilov2019adamw} (weight decay 0.05, batch 32), one warm-up epoch and cosine decay, at learning rates $2\cdot10^{-3}$ (CS-AttnNet), $10^{-3}$ (ResNet-50, from scratch, as in the proposal) and $10^{-4}$ (ViT-B/16, ImageNet-pretrained~\cite{deng2009imagenet}; its $14\times14$ position embedding is resized bicubically to $7\times7$).
+The same random rotation ($\pm10^\circ$), scale (0.92--1.08) and shift ($\pm4\%$) is applied to the three aligned inputs.
+There is no early stopping and no model selection: the weights after the last epoch are evaluated.
+Latencies are measured on one 4-core CPU. \TODO{hardware used for ResNet-50 / ViT-B/16 (GPU model) if run there}
+
+\subsection{Main results}
+
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lccccccc}
+\toprule
+Model & P1 acc. (\%) & P1 macro-F1 & Null FA (\%) & P2 unseen theme (\%) & P3 10\% data (\%) & Params & Latency (ms) \\
+\midrule
+Tesseract on the raw plate & 2.9 & -- & -- & -- & -- & -- & -- \\
+ResNet-50 (scratch) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 23.6\,M & \TODO{} \\
+ViT-B/16 (ImageNet) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 85.8\,M & \TODO{} \\
+\textbf{CS-AttnNet (ours)} & \textbf{98.0\,$\pm$\,1.4} & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & \TODO{} & \TODO{} & 2.2\,M & 21 \\
+\quad w/o Stream A (chromatic) & 17.7\,$\pm$\,0.4$^\dagger$ & 12.3\,$\pm$\,1.5$^\dagger$ & 4.3\,$\pm$\,1.5$^\dagger$ & \TODO{} & -- & 2.2\,M & 26 \\
+\quad w/o Stream B (spatial) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & -- & 2.2\,M & \TODO{} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Latency: one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study. $^\dagger$\TODO{3 of 5 folds so far.}}
+\label{tab:main}
+\end{table*}
+
+\Cref{tab:main} summarises the results. Plain OCR reads almost no plate (2.9\%), which confirms that the task cannot be solved by luminance-based text reading.
+CS-AttnNet reaches \textbf{98.0\,\%} top-1 accuracy under font-grouped cross-validation, with a standard deviation of 1.4 points across folds (95.3--99.1\,\%), and never reads a character on a Null plate.
+It does so with 2.2\,M parameters, $10\times$ fewer than ResNet-50 and $39\times$ fewer than ViT-B/16, and needs 21\,ms per plate on a CPU, most of it in feature extraction.
+\TODO{Compare with ResNet-50 and ViT-B/16 once their runs finish: accuracy gap, and whether the gap grows under P2 and P3, where explicit inductive biases are expected to matter most.}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\linewidth]{fig/confusion_cs_attnnet.pdf}
+\caption{\textbf{Confusion matrix of CS-AttnNet} (P1, all folds pooled, row-normalised). Off-diagonal counts in red; $\varnothing$ = Null.}
+\label{fig:confusion}
+\end{figure}
+
+\subsection{Ablation: what each stream contributes}
+Removing the chromatic stream collapses accuracy from 98.0\,\% to 17.7\,\% (\cref{tab:main}): the dot layout alone barely beats chance (9.1\,\% for 11 classes), because the glyph is encoded only by colour.
+This agrees with a linear probe on the raw inputs (\cref{tab:probe}): the palette-normalised Stream A features are linearly far more informative than raw RGB (67.4 vs.\ 39.0\,\%), whereas Stream B alone carries little (20.7\,\%).
+\TODO{w/o Stream B: if its accuracy stays close to 98\,\%, Stream B mainly helps robustness or the Null decision rather than clean accuracy; discuss with the P2 and P4 numbers.}
+The probe also revealed a shortcut that motivated the redrawn controls: without them, a classifier can label any re-rendered plate as Null from rendering artefacts.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Input ($16\times16$, linear) & Acc. (\%) & Null FA (\%) \\
+\midrule
+Raw RGB & 39.0 & 51.9 \\
+Stream A (chromatic) & \textbf{67.4} & 29.0 \\
+Stream B (spatial) & 20.7 & 37.9 \\
+Stream A + B & 45.4 & \textbf{19.2} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{Linear probe} of the input representations (logistic regression on $16\times16$ inputs, font-grouped 5-fold CV, chance 9.1\,\%).}
+\label{tab:probe}
+\end{table}
+
+\subsection{Robustness}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig/robustness.pdf}
+\caption{\textbf{Accuracy under corruptions} (P4, 100 held-out plates per fold, mean $\pm$ std over folds).}
+\label{fig:robust}
+\end{figure}
+Sensor noise, JPEG compression and $2\times$ downsampling leave CS-AttnNet essentially unchanged ($\Delta$Acc of 0.0, $-0.6$ and 0.0 points, \cref{fig:robust}): the dot colours survive these corruptions, and the stride-16 encoder never resolves single pixels.
+The warm illuminant cast costs 10.0\,$\pm$\,2.5 points. White balancing should cancel a pure per-channel gain, but it estimates the gain from the white paper, whose red channel is clipped at 255 by the 1.12 gain: the red cast is therefore never measured and every dot keeps it, shifting the red-green opponent axis on which most figures are encoded.
+\TODO{Compare $\Delta$Acc with ResNet-50 and ViT-B/16.}
+
+\subsection{Multi-digit plates (MM-Hallu)}
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lcc}
+\toprule
+Model & Unseen palette (\%) & Unseen number (\%) \\
+\midrule
+ResNet-50 & \TODO{} & \TODO{} \\
+ViT-B/16 & \TODO{} & \TODO{} \\
+CS-AttnNet & \TODO{} & \TODO{} \\
+\bottomrule
+\end{tabular}
+\caption{\textbf{MM-Hallu ColorBlindnessEval}, exact-number accuracy. Unseen palette: leave-one-colour-configuration-out (5 runs); unseen number: 5 folds grouped by number.}
+\label{tab:mm}
+\end{table}
+\TODO{Results and discussion of \cref{tab:mm}: palette transfer, compositional generalisation to unseen numbers, and comparison with the traditional pipeline on the same plates.}
+
+\subsection{Limitations}
+All plates are synthetic, so the results say nothing yet about real clinical plates under real illumination.
+Letters are never trained, and Kaggle's four themes share three plate types, so the auxiliary head is weaker than planned.
+Null plates are synthesised from real ones; real vanishing or transformation plates may look different.

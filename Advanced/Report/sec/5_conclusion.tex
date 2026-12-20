@@ -1,0 +1,7 @@
+\section{Conclusion}
+\label{sec:conclusion}
+Reading pseudoisochromatic plates requires grouping dots by hue while ignoring a deliberately misleading lightness channel.
+CS-AttnNet builds this into its inputs and its fusion: a palette-normalised chromatic stream, a dot-layout stream, and cross-attention in which each stream gates the other.
+With 2.2\,M parameters it reads 98.0\,\% of unseen-font plates and never hallucinates a figure on a Null plate, and its ablation shows that the chromatic stream carries the glyph.
+\TODO{One sentence on the comparison with ResNet-50 / ViT-B/16 and on MM-Hallu.}
+Future work includes real clinical plates~\cite{krzywinski_ishihara}, plates rendered as seen by colour-deficient observers~\cite{machado2009cvd}, and letters and paths.
