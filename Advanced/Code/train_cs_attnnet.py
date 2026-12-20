@@ -300,7 +300,7 @@ def main():
     print("device:", device)
     out = Path(args.out); out.mkdir(parents=True, exist_ok=True)
     rows_meta, y, t, group = load_meta(args.cache, args.size)
-    folds = make_folds(y, t, group, args.n_folds, args.seed)
+    folds = make_folds(y, t, group, args.n_folds, args.seed, fonts=sorted({r['font'] for r in rows_meta}))
     theme = np.array([int(r["theme"]) for r in rows_meta])
     if args.protocol == "theme":                   # run k: unseen theme k+1 AND unseen fonts of fold k
         folds = [(tr[theme[tr] != k + 1], te[theme[te] == k + 1]) for k, (tr, te) in enumerate(folds[:4])]

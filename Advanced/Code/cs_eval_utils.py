@@ -18,7 +18,8 @@ CLASS_TO_IDX = {c: i for i, c in enumerate(CLASSES)}
 
 
 def load_meta(cache: Path, size: int = 224):
-    """Rows of meta_<S>.csv plus integer arrays: y (class index), t (plate type 0..), group (font)."""
+    """Rows of meta_<S>.csv plus integer arrays: y (class index), t (plate type 0..), group (index into the sorted
+    font names, which make_folds takes as `fonts`)."""
     rows = list(csv.DictReader(open(Path(cache) / f"meta_{size}.csv")))
     y = np.array([CLASS_TO_IDX[r["label"]] for r in rows])
     t = np.array([int(r["type"]) - 1 for r in rows])
@@ -27,13 +28,35 @@ def load_meta(cache: Path, size: int = 224):
     return rows, y, t, group
 
 
-def make_folds(y, t, group, k: int = 5, seed: int = 0):
+# Test fold of every font for the report's default split (k = 5, seed = 0), as produced by scikit-learn 1.10.
+# StratifiedGroupKFold assigns groups differently in other versions (e.g. 1.7), so the split is pinned here to keep
+# every run of the report on the same folds whatever scikit-learn is installed.
+FONT_FOLD = {
+    'Tillana-Bold': 0, 'TitilliumWeb-SemiBoldItalic': 0, 'Umpush-LightOblique': 0, 'VeraMoBI': 0, 'DejaVuSans': 0,
+    'K2D-Light': 0, 'LikhanNormal': 0, 'Spectral-Medium': 0,
+    'ChangaOne-Regular': 1, 'DejaVuSansCondensed-Oblique': 1, 'EncodeSans-Light': 1, 'FreeSerifBoldItalic': 1,
+    'Imprima-Regular': 1, 'Mate-Regular': 1, 'Ramaraja-Regular': 1, 'SpectralSC-ExtraBoldItalic': 1,
+    'AveriaLibre-LightItalic': 2, 'TlwgTypewriter-Oblique': 2, 'CormorantGaramond-Light': 2, 'Waree-Oblique': 2,
+    'Domine-Bold': 2, 'Exo-BlackItalic': 2, 'LiberationMono-Bold': 2,
+    'AveriaSerifLibre-Regular': 3, 'TlwgTypist': 3, 'Changa-Bold': 3, 'EagleLake-Regular': 3, 'ExpletusSans-Italic': 3,
+    'Fahkwang-Regular': 3, 'Oldenburg-Regular': 3, 'PlayfairDisplaySC-Italic': 3, 'PortLligatSlab-Regular': 3,
+    'Asap-MediumItalic': 4, 'BalooThambi-Regular': 4, 'Varela-Regular': 4, 'Chilanka-Regular': 4,
+    'DejaVuSerifCondensed-Italic': 4, 'Fahkwang-SemiBoldItalic': 4, 'HindGuntur-Bold': 4, 'Phetsarath_OT': 4,
+}
+
+
+def make_folds(y, t, group, k: int = 5, seed: int = 0, fonts=None):
     """Stratified (class x plate type), GROUPED (font) k-fold.  Plates of the same font - hence of the same
     glyph shapes, in every colour theme, plus their Null / redrawn variants - never straddle train and test,
     which is the proposal's 'split by plate category to avoid leakage between visually similar plates'."""
-    strat = y * 10 + t
-    cv = StratifiedGroupKFold(n_splits=k, shuffle=True, random_state=seed)
-    folds = list(cv.split(np.zeros(len(y)), strat, group))
+    if fonts is not None and k == 5 and seed == 0 and set(fonts) == set(FONT_FOLD):   # pinned default split
+        fold_of = np.array([FONT_FOLD[fonts[g]] for g in group])
+        idx = np.arange(len(y))
+        folds = [(idx[fold_of != f], idx[fold_of == f]) for f in range(k)]
+    else:
+        strat = y * 10 + t
+        cv = StratifiedGroupKFold(n_splits=k, shuffle=True, random_state=seed)
+        folds = list(cv.split(np.zeros(len(y)), strat, group))
     for tr, te in folds:                                   # leakage guard
         assert not (set(group[tr]) & set(group[te])), "font leaked across train/test"
     return folds
