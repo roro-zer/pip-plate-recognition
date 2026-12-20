@@ -43,11 +43,11 @@ Tesseract on the raw plate & 2.9 & -- & -- & -- & -- & -- & -- \\
 ResNet-50 (scratch) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 23.6\,M & \TODO{} \\
 ViT-B/16 (ImageNet) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & \TODO{} & 85.8\,M & \TODO{} \\
 \textbf{CS-AttnNet (ours)} & \textbf{98.0\,$\pm$\,1.4} & 98.1\,$\pm$\,1.3 & \textbf{0.0\,$\pm$\,0.0} & \TODO{} & \TODO{} & 2.2\,M & 21 \\
-\quad w/o Stream A (chromatic) & 17.7\,$\pm$\,0.4$^\dagger$ & 12.3\,$\pm$\,1.5$^\dagger$ & 4.3\,$\pm$\,1.5$^\dagger$ & \TODO{} & -- & 2.2\,M & 26 \\
+\quad w/o Stream A (chromatic) & 18.1\,$\pm$\,0.5 & 13.1\,$\pm$\,1.7 & 4.7\,$\pm$\,1.7 & \TODO{} & -- & 2.2\,M & 26 \\
 \quad w/o Stream B (spatial) & \TODO{} & \TODO{} & \TODO{} & \TODO{} & -- & 2.2\,M & \TODO{} \\
 \bottomrule
 \end{tabular}
-\caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Latency: one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study. $^\dagger$\TODO{3 of 5 folds so far.}}
+\caption{\textbf{Kaggle plates.} Mean $\pm$ std over folds. P1: font-grouped 5-fold CV; P2: unseen colour theme (4 runs); P3: 10\% of the training data (3 folds). Null FA: Null plates read as a character. Latency: one plate on a 4-core CPU, feature extraction included. The Tesseract row is measured on 240 plates by the companion traditional study.}
 \label{tab:main}
 \end{table*}
 
@@ -64,7 +64,7 @@ It does so with 2.2\,M parameters, $10\times$ fewer than ResNet-50 and $39\times
 \end{figure}
 
 \subsection{Ablation: what each stream contributes}
-Removing the chromatic stream collapses accuracy from 98.0\,\% to 17.7\,\% (\cref{tab:main}): the dot layout alone barely beats chance (9.1\,\% for 11 classes), because the glyph is encoded only by colour.
+Removing the chromatic stream collapses accuracy from 98.0\,\% to 18.1\,\% (\cref{tab:main}): the dot layout alone barely beats chance (9.1\,\% for 11 classes), because the glyph is encoded only by colour.
 This agrees with a linear probe on the raw inputs (\cref{tab:probe}): the palette-normalised Stream A features are linearly far more informative than raw RGB (67.4 vs.\ 39.0\,\%), whereas Stream B alone carries little (20.7\,\%).
 \TODO{w/o Stream B: if its accuracy stays close to 98\,\%, Stream B mainly helps robustness or the Null decision rather than clean accuracy; discuss with the P2 and P4 numbers.}
 The probe also revealed a shortcut that motivated the redrawn controls: without them, a classifier can label any re-rendered plate as Null from rendering artefacts.

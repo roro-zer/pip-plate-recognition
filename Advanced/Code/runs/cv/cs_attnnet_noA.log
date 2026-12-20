@@ -61,3 +61,33 @@ device: cpu
     epoch   2/12  loss 2.6912
     epoch   3/12  loss 2.6052
     epoch   4/12  loss 2.5639
+    epoch   5/12  loss 2.5100
+    epoch   6/12  loss 2.4725
+    epoch   7/12  loss 2.4671
+    epoch   8/12  loss 2.3749
+    epoch   9/12  loss 2.3596
+    epoch  10/12  loss 2.3270
+    epoch  11/12  loss 2.3072
+    epoch  12/12  loss 2.2735
+    {'model': 'cs_attnnet_noA', 'fold': 3, 'n_train': 1342, 'n_test': 358, 'acc': 0.1872, 'macro_f1': 0.1556, 'null_fa': 0.0345, 'null_miss': 0.0669, 'params': 2190442, 'train_s': 4190.3, 'acc_clean_raw': 0.19, 'acc_illuminant': 0.12, 'dacc_illuminant': -0.07, 'acc_noise': 0.14, 'dacc_noise': -0.05, 'acc_jpeg': 0.09, 'dacc_jpeg': -0.1, 'acc_downsample': 0.12, 'dacc_downsample': -0.07}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 4 | 1,352 | 342.0 ± 15.7 | 18.0 ± 0.5 | 13.1 ± 1.9 | 4.1 ± 1.4 | 7.7 ± 1.4 | 2,190,442 | 1159.0 ± 1750.3 | 13.0 ± 4.5 | 12.0 ± 0.7 | -1.0 ± 4.7 | 11.8 ± 2.8 | -1.2 ± 2.6 | 11.0 ± 2.4 | -2.0 ± 6.2 | 11.0 ± 1.2 | -2.0 ± 4.6 | 26.4 ± 0.0 |
+
+=== cs_attnnet_noA | fold 4 | train 1368 / test 332 ===
+    epoch   1/12  loss 3.0662
+    epoch   2/12  loss 2.7041
+    epoch   3/12  loss 2.6071
+    epoch   4/12  loss 2.6053
+    epoch   5/12  loss 2.5604
+    epoch   6/12  loss 2.5154
+    epoch   7/12  loss 2.4929
+    epoch   8/12  loss 2.4274
+    epoch   9/12  loss 2.3896
+    epoch  10/12  loss 2.3435
+    epoch  11/12  loss 2.3456
+    epoch  12/12  loss 2.3273
+    {'model': 'cs_attnnet_noA', 'fold': 4, 'n_train': 1368, 'n_test': 332, 'acc': 0.1837, 'macro_f1': 0.1321, 'null_fa': 0.0714, 'null_miss': 0.0822, 'params': 2190442, 'train_s': 126.4, 'acc_clean_raw': 0.1, 'acc_illuminant': 0.1, 'dacc_illuminant': 0.0, 'acc_noise': 0.08, 'dacc_noise': -0.02, 'acc_jpeg': 0.13, 'dacc_jpeg': 0.03, 'acc_downsample': 0.12, 'dacc_downsample': 0.02}
+| model | folds | n_train | n_test | acc | macro_f1 | null_fa | null_miss | params | train_s | acc_clean_raw | acc_illuminant | dacc_illuminant | acc_noise | dacc_noise | acc_jpeg | dacc_jpeg | acc_downsample | dacc_downsample | latency_ms |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| cs_attnnet_noA | 5 | 1,352 | 340.0 ± 14.6 | 18.1 ± 0.5 | 13.1 ± 1.7 | 4.7 ± 1.7 | 7.8 ± 1.2 | 2,190,442 | 952.5 ± 1619.1 | 12.4 ± 4.2 | 11.6 ± 1.0 | -0.8 ± 4.3 | 11.0 ± 2.9 | -1.4 ± 2.3 | 11.4 ± 2.3 | -1.0 ± 5.9 | 11.2 ± 1.2 | -1.2 ± 4.4 | 26.4 ± 0.0 |
